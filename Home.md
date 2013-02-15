@@ -1,5 +1,3 @@
 Welcome to the 6lbr wiki!
 
-![6LBR High-Level Overview](images/6lbr-top-full.png)
-
-
+![temp](https://github.com/cetic/6lbr/wiki/images/6lbr-top-full.png)
