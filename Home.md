@@ -9,7 +9,3 @@
 ![temp](https://github.com/cetic/6lbr/wiki/images/6lbr-top-full.png)
 
 ### section
-
-
-
-
