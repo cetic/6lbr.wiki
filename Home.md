@@ -8,6 +8,6 @@
 
 6LBR is a Contiki application which can be built for a variety of platforms provided they are properly equipped with ethernet and IEEE 802.15.4 interfaces. The role of a 6LoWPAN Border Router is to handle the interconnection of 6LoWPAN Wireless Sensor Network to the Internet. 
 
-![temp](https://github.com/cetic/6lbr/wiki/images/6lbr-top-full.png)
+![temp](https://github.com/cetic/6lbr/wiki/images/6lbr-top-medium.png)
 
 ### section
