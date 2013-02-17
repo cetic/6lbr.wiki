@@ -11,18 +11,25 @@ The [**RaspberryPi**](http://www.raspberrypi.org/faqs) (RPi) is a low-cost ARM b
 
 The [**Nooliberry**](https://github.com/Noolitic/Nooliberry/wiki) is a RPi GPIO extension board equipped with an 802.15.4 radio, designed to fit neatly within commercially available RPi cases.
 
-<!--TODO:picture-->
+![The Nooliberry GPIO extension board](images/nooliberry-small.jpg)
+![The Nooliberry on the RPi](images/rpi-nooliberry-small.jpg)
 
 The Nooliberry ships with the Contiki Slip-Radio application built for the **nooliberry** target of Contiki. If you would like to reprogram the Slip-Radio application on the Nooliberry, the Contiki platform definitions for the Nooliberry target are [**available here**](https://github.com/Noolitic/Nooliberry) and instructions on how to integrate this platform in your Contiki tree are detailed in the [**nooliberry wiki**](https://github.com/Noolitic/Nooliberry/wiki).
 
 ### The RPi + Slip-Radio mote
 
-6LBR can run on any Linux host
+A second way to add an 802.15.4 interface to the RPi is using a USB mote, such as TelosB.
+
+![A TelosB mote on the RPi](images/rpi-telosb.jpg)
 
 ## Econotag
 
 The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an attached ethernet chip development kit ([**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/))
 
+TODO: photos
+
 ## Other Linux Hosts
 
 Any other Linux host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
+
+TODO: photos
