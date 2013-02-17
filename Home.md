@@ -18,5 +18,5 @@
 
 These examples will guide you through your first steps with 6LBR. They require one of the supported border router platforms, and assume that you have already gone through the **installation guide**.
 
-* [**First Steps: Hello 6LBR!**](Example-1:-Hello-6LBR!)
-* [**Prefix Propagation**](Example-2:-Prefix-Propagation)
+* [**First Steps: Hello 6LBR!**](wiki/Example-1:-Hello-6LBR!)
+* [**Prefix Propagation**](wiki/Example-2:-Prefix-Propagation)
