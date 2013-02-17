@@ -12,4 +12,11 @@
 
 ![temp](https://github.com/cetic/6lbr/wiki/images/6lbr-top-medium.png)
 
-### section
+### todo
+
+## Getting started with 6LBR
+
+These examples will guide you through your first steps with 6LBR. They require one of the supported border router platforms, and assume that you have already gone through the **installation guide**.
+
+* [**First Steps: Hello 6LBR!**](Example-1:-Hello-6LBR!)
+* [**Prefix Propagation**](Example-2:-Prefix-Propagation)
