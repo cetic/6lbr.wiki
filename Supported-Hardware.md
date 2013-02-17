@@ -13,7 +13,7 @@ The [**Nooliberry**](https://github.com/Noolitic/Nooliberry/wiki) is a RPi GPIO 
 
 <!--TODO:picture-->
 
-The Nooliberry ships with the Contiki Slip-Radio application built for the **nooliberry** target of Contiki. If you would like to reprogram the Slip-Radio application on the Nooliberry, the Contiki platform definitions for the Nooliberry targer are [**available here**](https://github.com/Noolitic/Nooliberry) and instructions on how to integrate this platform in you r Contiki tree are detailed in the [**nooliberry wiki**](https://github.com/Noolitic/Nooliberry/wiki).
+The Nooliberry ships with the Contiki Slip-Radio application built for the **nooliberry** target of Contiki. If you would like to reprogram the Slip-Radio application on the Nooliberry, the Contiki platform definitions for the Nooliberry target are [**available here**](https://github.com/Noolitic/Nooliberry) and instructions on how to integrate this platform in your Contiki tree are detailed in the [**nooliberry wiki**](https://github.com/Noolitic/Nooliberry/wiki).
 
 ### The RPi + Slip-Radio mote
 
