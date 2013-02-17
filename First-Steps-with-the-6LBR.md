@@ -61,7 +61,7 @@ Again, when using the Nooliberry on the RPi's GPIO, that line should be commente
 
 ![Example 1 Webserver](https://github.com/cetic/6lbr/wiki/example1/example1-summary.png)
 
-h2. A second example: prefix autoconfiguration
+## A second example: prefix autoconfiguration
 
 In this example, we will add an IPv6 Router and a network switch on the LAN to showcase one of the unique features of 6LBR: prefix handling. When the border router boots in auto-configuration mode, it will start a RPL network without a prefix and nodes will use the DAG ID as destination for their UDP traffic. When the border router receives a RA message from the IPv6 Router, it will autoconfigure its own global IPv6 address using this prefix, and propagate the prefix on the WSN side using the PIO option in DIO messages. When nodes receive this PIO, they configure a new global IPv6 address for themselves, and change their UDP destination using the new prefix.
 
