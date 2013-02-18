@@ -36,3 +36,15 @@ The transparent Bridge Mode allows you to :
 * bridge a one-hop mesh with an IPv6 network using NDP. This mode requires that NDP filtering is deactivated
 * bridge a statically routed mesh with an IPv6 network.
 * ...
+
+
+ [1] images/bridge-mode-highlevel-large.png
+ [2] images/bridge-mode-highlevel-medium.png
+ [3] images/router-mode-details-large.png
+ [4] images/router-mode-details-medium.png
+ [5] images/router-mode-highlevel-large.png
+ [6] images/router-mode-highlevel-medium.png
+ [7] images/smartbridge-mode-details-large.png
+ [8] images/smartbridge-mode-details-medium.png
+ [9] images/transparentbridge-mode-details-large.png
+ [10] images/transparentbridge-mode-details-medium.png
