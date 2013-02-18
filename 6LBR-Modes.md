@@ -2,7 +2,7 @@
 
 ### Bridge
 
-[![Bridge Mode][1]][2]
+[![Bridge Mode][2]][1]
 
 ### Router
 
@@ -28,6 +28,8 @@ The Router moder allows you to :
 
 Note: Node mobility across different WSN subnets is supported thanks to the prefix switching capability. In that case the nodes will get a new address, based on the prefix of the new WSN.
 
+[![Detailed Router Mode][4]][3]
+
 ### Transparent Bridge Mode
 
 In this mode, the CETIC 6LBR acts as a standalone bridge, providing basic switching capabilities. All incoming packets targeting a 802.15.4 interface or incoming multicast packets on the Ethernet interface are forwarded to the WSN segment. Conversely, all incoming packets targeting an Ethernet interface or incoming multicast packets on the 802.15.4 interface are forwarded to the Ethernet segment. The CETIC 6LBR has its own address and act as a host.
@@ -38,6 +40,7 @@ The transparent Bridge Mode allows you to :
 * bridge a statically routed mesh with an IPv6 network.
 * ...
 
+[![Detailed Transparent Bridge Mode][10]][9]
 
  [1]: images/bridge-mode-highlevel-large.png
  [2]: images/bridge-mode-highlevel-medium.png
