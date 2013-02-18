@@ -19,6 +19,7 @@ The [**RaspberryPi**](http://www.raspberrypi.org/faqs) (RPi) is a low-cost ARM b
 The [**Nooliberry**](https://github.com/Noolitic/Nooliberry/wiki) is a RPi GPIO extension board equipped with an 802.15.4 radio, designed to fit neatly within commercially available RPi cases.
 
 [![The Nooliberry GPIO extension board][8]][7]
+
 [![The Nooliberry on the RPi][6]][5]
 
 The Nooliberry ships with the Contiki Slip-Radio application built for the **nooliberry** target of Contiki. If you would like to reprogram the Slip-Radio application on the Nooliberry, the Contiki platform definitions for the Nooliberry target are [**available here**](https://github.com/Noolitic/Nooliberry) and instructions on how to integrate this platform in your Contiki tree are detailed in the [**nooliberry wiki**](https://github.com/Noolitic/Nooliberry/wiki).
@@ -55,8 +56,8 @@ TODO: photos
  [3]: images/rpi-telosb.jpg
  [4]: images/rpi-telosb.jpg
 <!-- Nooliberry -->
- [7]: images/images/nooliberry-medium.jpg
- [8]: images/images/nooliberry-small.jpg
+ [7]: images/nooliberry-medium.jpg
+ [8]: images/nooliberry-small.jpg
 <!-- Beaglebone -->
- [9]: images/images/beaglebone-telosb-large.jpg
- [10]: images/images/beaglebone-telosb-small.jpg
+ [9]: images/beaglebone-telosb-large.jpg
+ [10]: images/beaglebone-telosb-small.jpg
