@@ -1,4 +1,4 @@
-We decided to start developing 6LBR in Contiki to reduce the learning curve for companies wanting to design their Internet of Things products based on Contiki. Here, we review existing solutions at the time 6LBR was initiated to explain the motivations behind the project.
+We decided to start developing 6LBR in Contiki to reduce the learning curve for companies wanting to design their Contiki-based Internet of Things products. Here is a review of the existing solutions at the time 6LBR was initiated to clarify the motivations behind the project.
 
 h2. Existing solutions overview
 
