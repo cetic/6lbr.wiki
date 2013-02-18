@@ -73,5 +73,3 @@ make tools
 h2. Instant Border Router (coming soon)
 
 TODO
-
-*[[wiki|Back]]*
