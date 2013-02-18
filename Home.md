@@ -38,3 +38,11 @@ These examples will guide you through your first steps with 6LBR. They require o
 
 * [**First Steps: Hello 6LBR!**](wiki/Example-1:-Hello-6LBR!)
 * [**Prefix Propagation**](wiki/Example-2:-Prefix-Propagation)
+
+## More Information
+
+* [Configuration Parameters](https://github.com/cetic/6lbr/wiki/6LBR-Configuration)
+
+## Contact
+
+The [**6LBR issue tracker**](https://github.com/cetic/6lbr/issues) is open to all. Also, feel free to contact us for feedback or bugfixes at 6lbr@cetic.be
