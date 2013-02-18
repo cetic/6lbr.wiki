@@ -1,0 +1,52 @@
+We are developing a Python framework for 6LBR functional tests. The tests can be run on a Linux or Mac Host, with a slip-radio mote. 6LBR will run natively on the test PC.
+
+h2. Configuration
+
+The file _test/config.py_ contains the configuration used by the test script to set up the test environment and communicate with the 6LBR and the test mote.
+
+h3. Platform
+
+Parameter _platform_ must be an instance of one of the supported platforms :
+
+* Linux
+* MacOSX
+* Windows (Not implemented yet)
+
+h3. 6LBR
+
+Parameter _br_ must be an instance of one of the supported 6LBR setup :
+
+* LocalNativeBR
+* RemoteNativeBR (Not implemented yet)
+* EconotagBR (Not implemented yet)
+
+h3. Mote
+
+Parameter _mote_ must be an instance of one of the supported mote setup :
+
+* InteractiveMote
+* TelosMote (Not implemented yet)
+
+h3. Identification
+
+The following parameters contains the identity of the 6LBR and mote used :
+
+* _lladdr_6lbr_ : Last 4 words of the 6LBR IPv6 local address
+* _lladdr_mote_ : Last 4 words of the mote IPv6 local address
+* _radio_dev_ : Slip radio device to use in LocalNativeBR mode
+
+h2. Execution
+
+h3. Local 6LBR
+
+# Go to 6LBR source top directory
+# Build 6LBR binaries
+<pre>make all_native</pre>
+# Go to test directory
+<pre>cd test</pre>
+# Launch test script as root
+<pre>sudo python2.7 test.py</pre>
+
+h2. Documentation
+
+for now, read the sources (test.py) :)
