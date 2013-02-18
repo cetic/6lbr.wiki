@@ -1,5 +1,7 @@
 ## Modes Overview
 
+6LBR runs in two categories of modes: bridge and router.
+
 ### Bridge
 
 [![Bridge Mode][2]][1]
