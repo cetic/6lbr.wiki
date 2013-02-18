@@ -3,7 +3,7 @@
 * Installing 6LBR on:
     * [RaspberryPi](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration)
     * Econotag
-    * BeagleBone
+    * [BeagleBone](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
     * Linux PC
 * [6LBR Configuration Parameters](https://github.com/cetic/6lbr/wiki/6LBR-Configuration)
 * Examples
