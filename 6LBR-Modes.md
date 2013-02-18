@@ -1,13 +1,3 @@
-## Transparent Bridge Mode
-
-In this mode, the CETIC 6LBR acts as a standalone bridge, providing basic switching capabilities. All incoming packets targeting a 802.15.4 interface or incoming multicast packets on the Ethernet interface are forwarded to the WSN segment. Conversely, all incoming packets targeting an Ethernet interface or incoming multicast packets on the 802.15.4 interface are forwarded to the Ethernet segment. The CETIC 6LBR has its own address and act as a host.
-Source and destination MAC addresses are translated and addresses present in ICMPv6 packets are also translated.
-The transparent Bridge Mode allows you to :
-* aggregate sub-WSN meshes into one global DODAG, managed by an external RPL Root node. This mode requires that RPL filtering is deactivated.
-* bridge a one-hop mesh with an IPv6 network using NDP. This mode requires that NDP filtering is deactivated
-* bridge a statically routed mesh with an IPv6 network.
-* ...
-
 ## Smart Bridge Mode
 
 In this mode, the CETIC 6LBR acts as a Smart bridge, allowing to interconnect a standard IPv6 based network with a RPL based WSN mesh. The SmartBridge is acting as a NDP proxy on the Ethernet side and is using NDP parameters to configure the WSN mesh. Source and destination MAC addresses are translated and addresses present in ICMPv6 packets are also translated.
@@ -24,3 +14,13 @@ The Router moder allows you to :
 * ...
 
 Note: Node mobility across different WSN subnets is supported thanks to the prefix switching capability. In that case the nodes will get a new address, based on the prefix of the new WSN.
+
+## Transparent Bridge Mode
+
+In this mode, the CETIC 6LBR acts as a standalone bridge, providing basic switching capabilities. All incoming packets targeting a 802.15.4 interface or incoming multicast packets on the Ethernet interface are forwarded to the WSN segment. Conversely, all incoming packets targeting an Ethernet interface or incoming multicast packets on the 802.15.4 interface are forwarded to the Ethernet segment. The CETIC 6LBR has its own address and act as a host.
+Source and destination MAC addresses are translated and addresses present in ICMPv6 packets are also translated.
+The transparent Bridge Mode allows you to :
+* aggregate sub-WSN meshes into one global DODAG, managed by an external RPL Root node. This mode requires that RPL filtering is deactivated.
+* bridge a one-hop mesh with an IPv6 network using NDP. This mode requires that NDP filtering is deactivated
+* bridge a statically routed mesh with an IPv6 network.
+* ...
