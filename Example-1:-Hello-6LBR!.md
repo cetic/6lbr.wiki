@@ -1,6 +1,6 @@
 ## Hello 6LBR!: RaspberryPi in manual router mode and a couple motes
 
-Our first example is very simple, and will allow to check that your configuration is working. We will use a RaspberryPi as Border Router platform, and extend it with a TelosB (sky) mote for the 802.15.4 radio interface. On the ethernet side of the RaspberryPi, we connect the RPi ethernet port directly to a development PC. A USB-to-serial cable is used to open a console on the RPi through the UART. Conceptually, the network we are setting up will look like this:
+Our first example is very simple, and will allow to check that your configuration is working. We will use a RaspberryPi as Border Router platform, and extend it with a TelosB (sky) mote for the 802.15.4 radio interface. On the ethernet side of the RaspberryPi, we connect the RPi ethernet port directly to a development PC. A USB-to-serial cable is used to open a console on the RPi through the UART. Finally, we will use an extra TelosB mote to join the border router over a 802.15.4 network. Conceptually, the network we are setting up will look like this:
 
 ![Example 1](https://github.com/cetic/6lbr/wiki/example1/6lbr-example1-a.png)
 
@@ -22,7 +22,7 @@ One of the sky motes will serve as a 802.15.4 interface for the RaspberryPi. Con
 <pre>cd $CONTIKI_HOME/examples/6lbr-demo/slip-radio
 make TARGET=sky slip-radio.upload</pre>
 * **sky-websense**.
-Remove the slip-radio mote and connect the remaining mote(s). These need to be configured to run as nodes of a wireless sensor network. We will use the provided 6lbr-demo application, which is the same as Contiki's sky-websense application with an additional periodic UDP message sent by each node to the sink. In this example, we will be using nullrdc and CSMA on channel 26, so make sure the **CONTIKI_HOME/examples/6lbr-demo/project-conf.h** file contains the following lines: 
+Remove the slip-radio mote and connect 1 or more TelosB motes. These need to be configured to run as nodes of a wireless sensor network. In the above diagram, we depict two sky-websense nodes, but any number will do (even 1, as shown in the photograph below). We will use the provided 6lbr-demo application, which is the same as Contiki's sky-websense application with an additional periodic UDP message sent by each node to the sink. In this example, we will be using nullrdc and CSMA on channel 26, so make sure the **CONTIKI_HOME/examples/6lbr-demo/project-conf.h** file contains the following lines: 
 <pre>
  #define NETSTACK_CONF_MAC   csma_driver
  #define NETSTACK_CONF_RDC   nullrdc_driver
