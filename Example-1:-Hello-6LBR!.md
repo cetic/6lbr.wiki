@@ -45,4 +45,6 @@ make TARGET=sky 6lbr-demo.upload</pre>
 
 ### Run the example
 
-![Example 1 Webserver](https://github.com/cetic/6lbr/wiki/example1/example1-summary.png)
+[![Example 1 Webserver][1]][1]
+
+[1]: https://github.com/cetic/6lbr/wiki/example1/example1-summary.png
