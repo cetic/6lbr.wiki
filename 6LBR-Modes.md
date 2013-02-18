@@ -2,11 +2,11 @@
 
 ### Bridge
 
-
+[![Bridge Mode][1]][2]
 
 ### Router
 
-
+[![Router Mode][6]][5]
 
 ## The three mode in more detail
 
@@ -38,13 +38,13 @@ The transparent Bridge Mode allows you to :
 * ...
 
 
- [1] images/bridge-mode-highlevel-large.png
- [2] images/bridge-mode-highlevel-medium.png
- [3] images/router-mode-details-large.png
- [4] images/router-mode-details-medium.png
- [5] images/router-mode-highlevel-large.png
- [6] images/router-mode-highlevel-medium.png
- [7] images/smartbridge-mode-details-large.png
- [8] images/smartbridge-mode-details-medium.png
- [9] images/transparentbridge-mode-details-large.png
- [10] images/transparentbridge-mode-details-medium.png
+ [1]: images/bridge-mode-highlevel-large.png
+ [2]: images/bridge-mode-highlevel-medium.png
+ [3]: images/router-mode-details-large.png
+ [4]: images/router-mode-details-medium.png
+ [5]: images/router-mode-highlevel-large.png
+ [6]: images/router-mode-highlevel-medium.png
+ [7]: images/smartbridge-mode-details-large.png
+ [8]: images/smartbridge-mode-details-medium.png
+ [9]: images/transparentbridge-mode-details-large.png
+ [10]: images/transparentbridge-mode-details-medium.png
