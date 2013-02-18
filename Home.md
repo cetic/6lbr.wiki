@@ -41,7 +41,7 @@ These examples will guide you through your first steps with 6LBR. They require o
 
 ## More Information
 
-* [Configuration Parameters](https://github.com/cetic/6lbr/wiki/6LBR-Configuration)
+* [**Configuration Parameters**](https://github.com/cetic/6lbr/wiki/6LBR-Configuration)
 
 ## Contact
 
