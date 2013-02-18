@@ -1,5 +1,10 @@
 * [Home](https://github.com/cetic/6lbr/wiki)
 * [Supported Hardware](https://github.com/cetic/6lbr/wiki/Supported-Hardware)
+* Installating 6LBR on:
+    * [RaspberryPi](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration)
+    * BeagleBone
+    * Linux PC
+* [6LBR Configuration Parameters](https://github.com/cetic/6lbr/wiki/6LBR-Configuration)
 * Examples
     * [Hello 6LBR!](https://github.com/cetic/6lbr/wiki/Example-1:-Hello-6LBR!)
     * [Prefix Propagation](https://github.com/cetic/6lbr/wiki/Example-2:-Prefix-Propagation)
