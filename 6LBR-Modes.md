@@ -44,6 +44,8 @@ The transparent Bridge Mode allows you to :
 
 [![Detailed Transparent Bridge Mode][10]][9]
 
+Note that we intentionally omitted labelling the type of control traffic, as both RPL and NDP are mentionned in the possible use cases.
+
  [1]: images/bridge-mode-highlevel-large.png
  [2]: images/bridge-mode-highlevel-medium.png
  [3]: images/router-mode-details-large.png
