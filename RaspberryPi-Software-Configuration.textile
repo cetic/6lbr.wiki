@@ -5,7 +5,7 @@
 
 h2. Manual Installation using .deb packages
 
-6LBR can be installed using .deb packages. You can either build the packages yourself, or *download the .deb file hosted on the 6LBR project website*.
+6LBR can be installed using .deb packages. You can either build the packages yourself, or download the .deb file hosted on the 6LBR project website.
 
 h3. Download binaries package
 
