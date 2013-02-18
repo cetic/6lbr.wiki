@@ -1,6 +1,6 @@
 * [Home](https://github.com/cetic/6lbr/wiki)
 * [Supported Hardware](https://github.com/cetic/6lbr/wiki/Supported-Hardware)
-* Installating 6LBR on:
+* Installing 6LBR on:
     * [RaspberryPi](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration)
     * BeagleBone
     * Linux PC
