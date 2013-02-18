@@ -68,7 +68,6 @@ make tools
 <pre>make rpi_deb</pre>
 
 5. The new .deb package should be created 
-6. Follow the installation instructions of the previous section using the newly created .deb packages instead of downloading them.
 
 h2. Instant Border Router (coming soon)
 
