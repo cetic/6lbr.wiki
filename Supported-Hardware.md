@@ -1,6 +1,6 @@
-* [RaspberryPi](#RaspberryPi)
-* [Econotag](#Econotag)
-* [Other Linux Hosts](#Other-Linux-Hosts)
+* **RaspberryPi**
+* **Econotag**
+* **Other Linux Hosts**
 
 ## RaspberryPi
 
