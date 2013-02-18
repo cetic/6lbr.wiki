@@ -50,7 +50,7 @@ If you would rather build the packages yourself,
 <pre>apt-get update
 apt-get install git
 git clone https://github.com/cetic/6lbr
-cd 6lbr</pre>
+cd 6lbr/examples/6lbr</pre>
 
 2. In 6lbr source directory, do the following commands (you have time for a coffee):
 
