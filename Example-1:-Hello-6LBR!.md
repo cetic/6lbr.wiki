@@ -57,6 +57,10 @@ At this time, we can send requests to the Border Router's integrated web applica
 
 <pre>http://[bbbb::100]</pre>
 
+This will bring up a multi-tab web interface largely based on the httpd/webserver of Contiki, with extra information such as a graph of the DAG topology, some info on RPL and a configuration page where some parameters can be modified directly through the web interface.
+
 [![Example 1 Webserver][1]][1]
+
+Note that the information on the topology is made possible by the periodic UDP packets sent by each node of the wireless sensor network to the border router. It serves mostly as a demonstration. This could also be done with [rplinfo](https://github.com/malvira/rplinfo), which also announced RPL information to the sink using a JSON format over CoAP.
 
 [1]: https://github.com/cetic/6lbr/wiki/example1/example1-summary.png
