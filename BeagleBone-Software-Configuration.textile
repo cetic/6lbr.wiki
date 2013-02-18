@@ -30,23 +30,16 @@ h2. Binaries and package creation from sources
 If you would rather build the packages yourself,
 
 # On your Beaglebone, obtain the latest version of 6LBR:
-<pre>
-git clone https://github.com/cetic/6lbr
+<pre>git clone https://github.com/cetic/6lbr
 cd 6lbr
 </pre>
 # In 6lbr source directory, do the following commands :
-<pre>
-make all_native
-make tools
-</pre>
+<pre>make all_native
+make tools</pre>
 # Install it directly
-<pre>
-make install
-</pre>
+<pre>make install</pre>
 # Or build an .ipk package
-<pre>
-make ipk
-</pre>
+<pre>make ipk</pre>
 # The new .ipk package should be created 
 
 h2. Instant Border Router (coming soon)
