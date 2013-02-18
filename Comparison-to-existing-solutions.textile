@@ -14,7 +14,7 @@ The "*Grinch*":http://sixpinetrees.blogspot.be/2011/06/grinch-simple-6lowpan-rpl
 
 h3. 6LP-GW
 
-The "6LP-GW":http://code.google.com/p/6lp-gw/ is a Border Router bridging IPv6 network with 6LoWPAN-ND based WSN. It requires that all the nodes implement 6LoWPAN-ND and as far as we know it does not use RPL to support multi-hop WSN meshes.
+The "*6LP-GW*":http://code.google.com/p/6lp-gw/ is a Border Router bridging IPv6 network with 6LoWPAN-ND based WSN. It requires that all the nodes implement 6LoWPAN-ND and as far as we know it does not use RPL to support multi-hop WSN meshes.
 
 h3. Contiki Bridge
 
