@@ -53,5 +53,5 @@ These examples will guide you through your first steps with 6LBR. They require o
 
 ## Contact
 
-* Questions and bug reports can be submitted in the "*6lbr issue tracker on Github*":https://github.com/cetic/6lbr/issues, or sent by email to <a href="mailto:6lbr@cetic.be?subject=6LBR GitHub Request">Contact us</a><a href="mailto:6lbr@cetic.be?subject=6LBR GitHub Request">Contact us</a>
+* Questions and bug reports can be submitted in the [**6lbr issue tracker on Github**](https://github.com/cetic/6lbr/issues), or sent by email to <a href="mailto:6lbr@cetic.be?subject=6LBR GitHub Request">Contact us</a>
 * Github pull requests can also be used if you would like to contribute to the project. Project maintainers are @laurentderu and @sdawans
