@@ -1,0 +1,113 @@
+h2. 6lbr.conf file
+
+h3. Overview
+
+This file is used by the 6lbr script to invoke the right 6LBR executable and to give it the right parameters
+The default static configuration file is/etc/6lbr/6lbr.conf.
+
+<pre>MODE=<ROUTER | SMART-BRIDGE | TRANSPARENT-BRIDGE>
+RAW_ETH=<0|1>
+DEV_ETH=<interface>
+DEV_TAP=<TAP ethernet device>
+BRIDGE=<0|1>
+DEV_BRIDGE=<Bridge device>
+DEV_RADIO=<SLIP Radio tty>
+BAUDRATE=<tty baudrate>
+NVM=<NVM file to use>
+[RAW_ETH_FCS=<0|1>]
+[LIB_6LBR=<path to 6lbr installation>]
+[IFUP=<if-up script>]
+[IFDOWN=<if-down script>]
+[EXTRA_PARAMS=<parameters>]
+</pre>
+
+h3. Ethernet configuration
+
+The following parameters are mandatory :
+* MODE is used to select the run-time mode of 6LBR
+* RAW_ETH selects the mode of the Ethernet-side interface :
+** 0 : TAP mode, Ethernet-side interface is using a pseudo TAP interface
+** 1 : RAW mode, Ethernet-side interface is an existing Ethernet interface
+* DEV_ETH : Ethernet interface to use in Raw Ethernet mode
+* DEV_TAP : TAP device to use in TAP mode
+* RAW_ETH_FCS : Indicates if the Raw Ethernet frames contain the FCS field
+On some platform, the Ethernet driver when configured in promiscuous mode provides the FCS field along with the raw Ethernet packet, in that case the flag RAW_ETH_FCS must be set to 1 to tell the 6LBR to strip off the extra data.
+
+h3. SLIP Radio configuration
+
+* DEV_RADIO is the device on which the SLIP radio is connected
+* BAUDRATE is the baudrate to be used to communicate with the SLIP radio
+
+h3. TAP bridging
+
+If you are using the TAP device, the 6LBR allows you to bridge it with an existing interface
+* BRIDGE :
+** 0 : No interface bridging is performed
+** 1 : The TAP interface is bridged with the given Ethernet interface (This is not supported in Raw mode)
+* DEV_BRIDGE : Name of the bridge interface to be created
+
+Note: TAP bridging is not related to SmartBridge or TransparentBridge 6LBR mode !
+
+h3. Other
+
+* NVM is the name of the file used to store the persistent configuration, in NVM format
+* LIB_6LBR is the top directory of the 6LBR installation, by default /usr/lib/6lbr
+* IFUP is the script to be called when the Ethernet interface is up, it can be used to do additional configuration, by default it's $LIB_6LBR/6lbr-up
+* IFDOWN is the script to be called when the Ethernet interface is down, it can be used to do additional cleanup, by default it's $LIB_6LBR/6lbr-down
+* EXTRA_PARAMS may be used to transmit extra parameters to 6LBR executable
+
+h2. NVM data
+
+The "NVM" contains the runtime configuration of the 6LBR
+Depending on the platform and the application linked into the 6LBR, the NVM can be updated via the webserver configuration page, via the nvm file editor or via the flashing tool.
+
+h3. 802.15.4 configuration
+
+* Channel (*) : 802.15.4 channel, from 11 to 26 (Note, value is not validated)
+
+h3. WSN IP Configuration
+
+* *IP Prefix configuration* (*) : manual | autoconfigured (Bridge mode only)
+Default value: autoconfigured
+* *IP Prefix* (*) : manual | autoconfigured (Bridge mode only)
+Default value: aaaa::
+* *IP Address configuration* (*) : manual | autoconfigured
+Default value: autoconfigured
+* *IP Address* (*)
+Default value: aaaa::100
+
+h3. Ethernet IP Configuration
+
+Bridge mode only :
+
+* *Default router address* (*)
+Default value: bbbb::1
+
+Router mode only :
+
+* *IP Prefix* (*)
+Default value: bbbb::
+* *IP Address configuration* (*) : manual | autoconfigured
+Default value: manual
+* *IP Address* (*)
+Default value: bbbb::100
+* *Peer router address* (*)
+Default value: bbbb::1
+* *RA daemon* (*) : active | inactive
+Default value: active
+
+h3. Packet filtering and modification
+
+Bridge mode :
+* *RPL filtering* : active | inactive
+Default value: active
+* *NDP filtering* : active | inactive
+Default value: active
+
+Router mode :
+* *Address rewrite* : active | inactive
+Default value: active
+
+(*) : 6LBR will be restarted if modified
+
+*TODO: update default router et RA daemon ne devraient pas provoquer un restart du 6LBR*
