@@ -31,7 +31,7 @@ If you would rather build the packages yourself,
 
 # On your BeagleBone, obtain the latest version of 6LBR:
 <pre>git clone https://github.com/cetic/6lbr
-cd 6lbr
+cd 6lbr/examples/6lbr
 </pre>
 # In 6lbr source directory, do the following commands :
 <pre>make all_native
