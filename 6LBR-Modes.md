@@ -8,7 +8,7 @@
 
 [![Router Mode][6]][5]
 
-## The three mode in more detail
+## The three modes in more detail
 
 ### Smart Bridge Mode
 
@@ -16,7 +16,8 @@ In this mode, the CETIC 6LBR acts as a Smart bridge, allowing to interconnect a 
 The SmartBridge mode allows you to :
 * seamlessly integrate a WSN mesh into an existing NDP based IPv6 network, the SmartBridge will use the NDP provided configuration to set up the WSN mesh accordingly.
 * aggregate several WSN meshes with their own DODAG into one virtual IPv6 subnet. Node mobility is supported, in the case of two WSN overlaps, one node can switch from one WSN to the other if it gets a better link, as seen from the virtual IPv6 subnet, this switch will be almost invisible thanks to the NDP proxy.
-* ...
+
+[![Detailed Smart Bridge Mode][8]][7]
 
 ### Router mode
 
