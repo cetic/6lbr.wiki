@@ -45,6 +45,18 @@ make TARGET=sky 6lbr-demo.upload</pre>
 
 ### Run the example
 
+Assuming you have a [properly installed 6LBR for RPi](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration), the 6lbr daemon will start automatically at boot. If it has stopped or if you didn't restart your RPi after the installation, launch the service manually:
+
+<pre>sudo /etc/init.d/6lbr start</pre>
+
+As we are in router mode, the border router will listen on the ethernet side with the bbbb:100 address. Since we have not yet deployed an IPv6 network on the LAN (our PC is connected directly to the 6LBR), let's cheat for the sake of this example and define an IPv6 address with the same prefix manually.
+
+<pre>sudo inet6 addr add bbbb::100/64 dev eth0</pre> 
+
+At this time, we can send requests to the Border Router's integrated web application. Open a browser on the Linux PC, and access the border router as would any other IPv6 host on the network:
+
+<pre>http://[bbbb::100]</pre>
+
 [![Example 1 Webserver][1]][1]
 
 [1]: https://github.com/cetic/6lbr/wiki/example1/example1-summary.png
