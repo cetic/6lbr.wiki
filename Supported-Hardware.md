@@ -44,8 +44,6 @@ The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an at
 
 Any other Linux host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
 
-TODO: photos
-
 <!-- Econotag -->
  [1]: images/econotag-enc28j60-large.jpg
  [2]: images/econotag-enc28j60-small.jpg
