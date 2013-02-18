@@ -5,6 +5,8 @@ h3. Overview
 This file is used by the 6lbr script to invoke the right 6LBR executable and to give it the right parameters
 The default static configuration file is **/etc/6lbr/6lbr.conf**.
 
+The configuration parameters are :
+
 <pre>MODE=<ROUTER | SMART-BRIDGE | TRANSPARENT-BRIDGE>
 RAW_ETH=<0|1>
 DEV_ETH=<interface>
@@ -109,5 +111,3 @@ Router mode :
 Default value: active
 
 (*) : 6LBR will be restarted if modified
-
-*TODO: update default router et RA daemon ne devraient pas provoquer un restart du 6LBR*
