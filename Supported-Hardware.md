@@ -38,7 +38,7 @@ The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an at
 
 ## BeagleBone
 
-[!A TelosB Mote on the BeagleBone][10]][9]
+[![A TelosB Mote on the BeagleBone][10]][9]
 
 ## Other Linux Hosts
 
