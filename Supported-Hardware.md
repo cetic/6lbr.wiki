@@ -3,7 +3,7 @@ This page enumerates the known working hardware configurations for 6LBR.
 * **RaspberryPi**
 * **Econotag**
 * **BeagleBone**
-* **Other Linux Hosts**
+* **Other Linux/MacOS-X Hosts**
 
 ## RaspberryPi
 
@@ -38,11 +38,13 @@ The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an at
 
 ## BeagleBone
 
+The [**BeagleBone**](http://beagleboard.org/bone) is a low-cost ARM based computer the size of a credit card. The BeagleBone ships with a 100Mbit ethernet interface, and a 802.15.4 interface can be added using a USB mote,such as a TelosB
+
 [![A TelosB Mote on the BeagleBone][10]][9]
 
 ## Other Linux Hosts
 
-Any other Linux host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
+Any other Linux or MacOS-X host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
 
 <!-- Econotag -->
  [1]: images/econotag-enc28j60-large.jpg
