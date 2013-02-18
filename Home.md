@@ -1,9 +1,11 @@
 6LBR is an enhanced version of Contiki's 6LoWPAN Border Router solution. Compared to existing border router solutions, 6LBR is the only stand-alone router which doesn't require a Linux host for routing while smartly interconnecting IPv6/NDP mechanisms and RPL.
 
-6LBR focuses on ease of deployment in an industrial environment, auto-configuration and support of low-cost embedded platforms. In particular, it runs out-of-the-box on the following hardware configurations:
+
+
+6LBR is deployment-ready for industrial use-cases; you don't need to be a Contiki expert to get started with it. It runs out-of-the-box on low-cost and open hardware platforms:
 
 * The [**RaspberryPi**](http://www.raspberrypi.org/faqs) coupled with a [**Nooliberry daughter board**](https://github.com/Noolitic/Nooliberry/wiki) by [**NooliTIC**](http://www.noolitic.com).
-* The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an attached ethernet chip development kit ([**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/))
+* The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an attached ethernet chip.
 * Any other Linux host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
 
 See the [**Supported Hardware page**](wiki/Supported-Hardware) for more details.
