@@ -37,7 +37,7 @@ h3. Installation
 
 * Install it :
 <pre>dpkg -i cetic-6lbr-1.0-0_armhf.deb </pre>
-* Update the [[6lbr-conf|configuration files]] as needed
+* Update the [[configuration files|6lbr-configuration]] as needed
 * Start the daemon
 <pre>/etc/init.d/6lbr start</pre>
 
