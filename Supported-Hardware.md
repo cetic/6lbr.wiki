@@ -1,6 +1,8 @@
+This page enumerates the known working hardware configurations for 6LBR.
+
 * **RaspberryPi**
-* **BeagleBone**
 * **Econotag**
+* **BeagleBone**
 * **Other Linux Hosts**
 
 ## RaspberryPi
@@ -31,10 +33,15 @@ A second way to add an 802.15.4 interface to the RPi is using a USB mote, such a
 
 The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an attached ethernet chip development kit ([**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/))
 
-TODO: photos
+[![Econotag and ENC28J60-H][2]][1]
+
+
 
 ## Other Linux Hosts
 
 Any other Linux host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
 
 TODO: photos
+
+ [1]: images/econotag-enc28j60-large.jpg
+ [2]: images/econotag-enc28j60-small.jpg
