@@ -46,7 +46,8 @@ h2. Binaries and package creation from sources (optional)
 If you would rather build the packages yourself,
 
 # On your RPi, obtain the latest version of 6LBR:
-<pre>apt-get install git
+<pre>apt-get update
+apt-get install git
 git clone https://github.com/cetic/6lbr
 cd 6lbr
 </pre>
