@@ -54,7 +54,7 @@ Any other Linux host with ethernet and USB interfaces, coupled with a USB mote r
  [3]: images/rpi-telosb.jpg
  [4]: images/rpi-telosb.jpg
 <!-- Nooliberry -->
- [7]: images/nooliberry-medium.jpg
+ [7]: images/nooliberry-large.jpg
  [8]: images/nooliberry-small.jpg
 <!-- Beaglebone -->
  [9]: images/beaglebone-telosb-large.jpg
