@@ -9,7 +9,7 @@ h2. Manual Installation using .ipk packages
 
 h3. Download packaged binaries
 
-Download the 6lbr package on the RPI if you have not build it yourself:
+Download the 6lbr package on the BeagleBone if you have not build it yourself:
 <pre>wget ........cetic-6lbr-1.0-0_armv7a.ipk</pre>
 
 h3. Dependencies
@@ -29,7 +29,7 @@ h2. Binaries and package creation from sources (optional)
 
 If you would rather build the packages yourself,
 
-# On your Beaglebone, obtain the latest version of 6LBR:
+# On your BeagleBone, obtain the latest version of 6LBR:
 <pre>git clone https://github.com/cetic/6lbr
 cd 6lbr
 </pre>
