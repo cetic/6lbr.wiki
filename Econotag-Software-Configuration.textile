@@ -52,5 +52,5 @@ Your parameters should be now present in the NVM and will be used at 6LBR restar
 
 h3. Rebuild 
 
-The 6lbr_nvm_flasher binary can be rebuild using the following command in 6lbr/tools/econotag :
+The 6lbr_nvm_flasher binary can be rebuilt using the following command in 6lbr/tools/econotag :
 <pre>make MC1322X=<path to your copy of libmc1322x) BOARD=redbee-econotag</pre>
