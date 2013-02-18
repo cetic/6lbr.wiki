@@ -25,6 +25,13 @@ The CETIC 6LBR can act as a Bridge or as a Router. Each of these modes is more s
 
 ## 6LBR Installation Instructions
 
+6LBR is deployment-focused. We provide packages and installation instructions for several platforms:
+
+* [**The RaspberryPi**](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration)
+* [**The Econotag**](https://github.com/cetic/6lbr/wiki/Econotag-Software-Configuration)
+* [**The BeagleBone**](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
+* [**Other Linux platforms**](https://github.com/cetic/6lbr/wiki/Other-Linux-Software-Configuration)
+
 ## Getting started with 6LBR
 
 These examples will guide you through your first steps with 6LBR. They require one of the supported border router platforms, and assume that you have already gone through the **installation guide**.
