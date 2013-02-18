@@ -12,7 +12,7 @@ The [**RaspberryPi**](http://www.raspberrypi.org/faqs) (RPi) is a low-cost ARM b
 1. using a [**Nooliberry daughter board**](https://github.com/Noolitic/Nooliberry/wiki) by [**NooliTIC**](http://www.noolitic.com)
 1. using a USB mote running the Contiki Slip-Radio Application.
 
-6LBR requires running the Raspbian operating system, which is a Debian distribution for the RaspberryPi. To get started with a RaspberryPi Border Router, follow the [**RaspberryPi software configuration documentation**](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration).
+6LBR requires running the Raspbian operating system, which is a Debian distribution for the RaspberryPi.
 
 
 ### The RPi + Nooliberry
@@ -25,11 +25,15 @@ The [**Nooliberry**](https://github.com/Noolitic/Nooliberry/wiki) is a RPi GPIO 
 
 The Nooliberry ships with the Contiki Slip-Radio application built for the **nooliberry** target of Contiki. If you would like to reprogram the Slip-Radio application on the Nooliberry, the Contiki platform definitions for the Nooliberry target are [**available here**](https://github.com/Noolitic/Nooliberry) and instructions on how to integrate this platform in your Contiki tree are detailed in the [**nooliberry wiki**](https://github.com/Noolitic/Nooliberry/wiki).
 
+To get started with a RaspberryPi Border Router, follow the [**RaspberryPi software configuration documentation**](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration).
+
 ### The RPi + Slip-Radio mote
 
 A second way to add an 802.15.4 interface to the RPi is using a USB mote, such as TelosB.
 
 [![A TelosB mote on the RPi][4]][3]
+
+To get started with a RaspberryPi Border Router, follow the [**RaspberryPi software configuration documentation**](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration).
 
 ## Econotag
 
