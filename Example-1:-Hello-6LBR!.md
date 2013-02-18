@@ -7,7 +7,7 @@ Our first example is very simple, and will allow to check that your configuratio
 ### Required hardware:
 
 * A RaspberryPi
-* An SD Card, with an installation of Raspbian and 6LBR. See the **installation page** for details.
+* An SD Card, with an installation of Raspbian and 6LBR. See the [**installation page**](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration) for details.
 * A Linux or MacOSX computer with a Contiki Toolchain installed. This computer will be used:
     * To compile and upload the required applications to the motes
     * As an IPv6 host to interact with the border router and the WSN motes
