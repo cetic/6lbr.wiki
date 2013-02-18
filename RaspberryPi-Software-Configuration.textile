@@ -41,7 +41,7 @@ h3. Installation
 * Start the daemon
 <pre>/etc/init.d/6lbr start</pre>
 
-h2. Binaries and package creation from sources
+h2. Binaries and package creation from sources (optional)
 
 If you would rather build the packages yourself,
 
