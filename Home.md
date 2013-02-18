@@ -1,4 +1,4 @@
-6LBR is an enhanced version of Contiki's 6LoWPAN Border Router solution. Compared to existing border router solutions, 6LBR is the only stand-alone router which doesn't require a Linux host for routing while smartly interconnecting IPv6/NDP mechanisms and RPL.
+6LBR is an enhanced version of Contiki's 6LoWPAN Border Router solution. Compared to [existing border router solutions](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions), 6LBR is the only stand-alone router which doesn't require a Linux host for routing while smartly interconnecting IPv6/NDP mechanisms and RPL.
 
 
 
