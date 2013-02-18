@@ -57,7 +57,7 @@ At this time, we can send requests to the Border Router's integrated web applica
 
 <pre>http://[bbbb::100]</pre>
 
-This will bring up a multi-tab web interface largely based on the httpd/webserver of Contiki, with extra information such as a graph of the DAG topology, some info on RPL and a configuration page where some parameters can be modified directly through the web interface.
+This will bring up a multi-tab web interface largely based on the httpd/webserver of Contiki, with extra information such as a graph of the DAG topology, some info on RPL and a configuration page where some parameters can be modified directly through the web interface (click to enlarge).
 
 [![Example 1 Webserver][1]][1]
 
