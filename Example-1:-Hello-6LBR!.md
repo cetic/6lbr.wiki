@@ -1,4 +1,4 @@
-## Hello 6LBR!: 2 motes and a RaspberryPi in manual configuration, router mode
+## Hello 6LBR!: RaspberryPi in manual router mode and a couple motes
 
 Our first example is very simple, and will allow to check that your configuration is working. We will use a RaspberryPi as Border Router platform, and extend it with a TelosB (sky) mote for the 802.15.4 radio interface. On the ethernet side of the RaspberryPi, we connect the RPi ethernet port directly to a development PC. A USB-to-serial cable is used to open a console on the RPi through the UART. Conceptually, the network we are setting up will look like this:
 
