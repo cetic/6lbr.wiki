@@ -1,4 +1,5 @@
 * **RaspberryPi**
+* **BeagleBone**
 * **Econotag**
 * **Other Linux Hosts**
 
