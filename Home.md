@@ -14,9 +14,7 @@ See the [**Supported Hardware page**](wiki/Supported-Hardware) for more details.
 
 ![temp](https://github.com/cetic/6lbr/wiki/images/6lbr-top-medium.png)
 
-### todo
-
-
+## 6LBR Installation Instructions
 
 ## Getting started with 6LBR
 
