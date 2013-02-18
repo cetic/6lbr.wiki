@@ -41,29 +41,34 @@ h3. Installation
 * Start the daemon
 <pre>/etc/init.d/6lbr start</pre>
 
-h2. Binaries and package creation from sources
+h2. Binaries and package creation from sources (optional)
 
 If you would rather build the packages yourself,
 
-# On your RPi, obtain the latest version of 6LBR:
-<pre>git clone https://github.com/cetic/6lbr
-cd 6lbr
-</pre>
-# In 6lbr source directory, do the following commands (you have time for a coffee):
+1. On your RPi, obtain the latest version of 6LBR:
+
+<pre>apt-get update
+apt-get install git
+git clone https://github.com/cetic/6lbr
+cd 6lbr/examples/6lbr</pre>
+
+2. In 6lbr source directory, do the following commands (you have time for a coffee):
+
 <pre>make all_native
 make tools
 </pre>
-# Install directly using the following command :
+
+3. Install directly using the following command :
+
 <pre>make install
 </pre>
-# Or build and install using a .deb package :
-<pre>make rpi_deb
-</pre>
-# The new .deb package should be created 
-# Follow the installation instructions of the previous section using the newly created .deb packages instead of downloading them.
+
+4. Or build and install using a .deb package :
+
+<pre>make rpi_deb</pre>
+
+5. The new .deb package should be created 
 
 h2. Instant Border Router (coming soon)
 
 TODO
-
-*[[wiki|Back]]*
