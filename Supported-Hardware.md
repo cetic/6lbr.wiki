@@ -7,7 +7,7 @@
 The [**RaspberryPi**](http://www.raspberrypi.org/faqs) (RPi) is a low-cost ARM based computer the size of a credit card. The RPi ships with a 100Mbit ethernet interface, and a 802.15.4 interface can be added in two ways: 
 
 1. using a [**Nooliberry daughter board**](https://github.com/Noolitic/Nooliberry/wiki) by [**NooliTIC**](http://www.noolitic.com)
-1. a USB mote running the Contiki Slip-Radio Application.
+1. using a USB mote running the Contiki Slip-Radio Application.
 
 6LBR requires running the Raspbian operating system, which is a Debian distribution for the RaspberryPi.
 
