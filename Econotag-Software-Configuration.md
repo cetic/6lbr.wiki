@@ -62,5 +62,5 @@ The 6lbr_nvm_flasher binary can be rebuilt using the following command in 6lbr/t
  [2]: images/econotag-enc28j60-small.jpg
 
 <!-- Wiring -->
- [3]: images/econotag-enc28j60-wiring-large.jpg
- [4]: images/econotag-enc28j60-wiring-medium.jpg
+ [3]: images/econotag-enc28j60-wiring-large.png
+ [4]: images/econotag-enc28j60-wiring-medium.png
