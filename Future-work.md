@@ -1,6 +1,6 @@
 # Future work on the 6LBR
 
-In the upcoming releases of 6LBR, we will improve the integration between the Native Border Router and the Linux host, externalize some part of the IPv6 services towards the Linux stack, and improve the user configuration, ...
+In the upcoming releases of 6LBR, we will improve the integration between the Native Border Router and the Linux host, externalize some part of the IPv6 services towards the Linux stack, improve the user configuration, provide tools to perform RPL live debugging, ...
 
 Also, the 6LBR will serve a platform to investigate more advanced topics like :
 
