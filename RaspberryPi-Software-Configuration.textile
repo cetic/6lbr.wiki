@@ -9,7 +9,7 @@ h2. Manual Installation using .deb packages
 
 h3. Download binaries package
 
-Download the 6lbr package on the RPI if you do not plan to build it yourself. Check the "*releases page*":https://github.com/cetic/6lbr/wiki/Releases for the existing packages.
+Download the 6lbr package on the RPI if you do not plan to build it yourself. Check the "*releases page*":https://github.com/cetic/6lbr/wiki/Releases for the latest packages.
 <pre>wget https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armhf.deb</pre>
 
 h3. Dependencies
