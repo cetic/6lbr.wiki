@@ -65,37 +65,37 @@ Depending on the platform and the application linked into the 6LBR, the NVM can 
 
 h3. 802.15.4 configuration
 
-* Channel (*) : 802.15.4 channel, from 11 to 26 (Note, value is not validated)
+* Channel (x) : 802.15.4 channel, from 11 to 26 (Note, value is not validated)
 
 h3. WSN IP Configuration
 
-* *IP Prefix configuration* (*) : manual | autoconfigured (Bridge mode only)
+* *IP Prefix configuration* (x) : manual | autoconfigured (Bridge mode only)
 Default value: autoconfigured
-* *IP Prefix* (*) : manual | autoconfigured (Bridge mode only)
+* *IP Prefix* (x) : manual | autoconfigured (Bridge mode only)
 Default value: aaaa::
-* *IP Address configuration* (*) : manual | autoconfigured
+* *IP Address configuration* (x) : manual | autoconfigured
 Default value: autoconfigured
-* *IP Address* (*)
+* *IP Address* (x)
 Default value: aaaa::100
 
 h3. Ethernet IP Configuration
 
 Bridge mode only :
 
-* *Default router address* (*)
+* *Default router address* (x)
 Default value: bbbb::1
 
 Router mode only :
 
-* *IP Prefix* (*)
+* *IP Prefix* (x)
 Default value: bbbb::
-* *IP Address configuration* (*) : manual | autoconfigured
+* *IP Address configuration* (x) : manual | autoconfigured
 Default value: manual
-* *IP Address* (*)
+* *IP Address* (x)
 Default value: bbbb::100
-* *Peer router address* (*)
+* *Peer router address* (x)
 Default value: bbbb::1
-* *RA daemon* (*) : active | inactive
+* *RA daemon* (x) : active | inactive
 Default value: active
 
 h3. Packet filtering and modification
@@ -110,4 +110,4 @@ Router mode :
 * *Address rewrite* : active | inactive
 Default value: active
 
-(*) : 6LBR will be restarted if modified
+(x) : 6LBR will be restarted if modified
