@@ -17,11 +17,11 @@ Note that we do not use the interrupt pin (INT) as the 6LBR driver is using poll
 
 ### Build
 
-# Obtain the latest version of 6LBR:
+1. Obtain the latest version of 6LBR:
 <pre>git clone https://github.com/cetic/6lbr
 cd 6lbr/examples/6lbr
 </pre>
-# In 6lbr source directory, do the following commands :
+1. In 6lbr source directory, do the following commands :
 <pre>make all_econotag
 make tools</pre>
 
@@ -42,7 +42,7 @@ Due to the limited size of the Econotag RAM, it is not possible to update config
 
 A flashing script is available to help flashing the configuration parameters into the NVM without erasing the whole NVM.
 
-<pre>tools/econotag/flasher.sh <nvm conf file> <device> [<additional parameters>]</pre>
+<pre>tools/econotag/flasher.sh &lt;nvm conf file&gt; &lt;device&gt; [&lt;additional parameters&gt;]</pre>
 
 For example, il you want to use the channel 24, with "cccc::" as WSN prefix, you will do :
 
@@ -55,7 +55,7 @@ Your parameters should be now present in the NVM and will be used at 6LBR restar
 ### Rebuild 
 
 The 6lbr_nvm_flasher binary can be rebuilt using the following command in 6lbr/tools/econotag :
-<pre>make MC1322X=<path to your copy of libmc1322x> BOARD=redbee-econotag</pre>
+<pre>make MC1322X=&lt;path to your copy of libmc1322x&gt; BOARD=redbee-econotag</pre>
 
 <!-- Econotag -->
  [1]: images/econotag-enc28j60-large.jpg

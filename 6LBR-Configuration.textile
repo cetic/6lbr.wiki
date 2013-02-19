@@ -61,7 +61,7 @@ h3. Other
 h2. NVM data
 
 The "NVM" contains the runtime configuration of the 6LBR
-Depending on the platform and the application linked into the 6LBR, the NVM can be updated via the webserver configuration page, via the nvm file editor or via the flashing tool.
+Depending on the platform and the application linked into the 6LBR, the NVM can be updated via the webserver configuration page ([[Webserver-Overview]]), via the nvm file editor or via the flashing tool.
 
 h3. 802.15.4 configuration
 
