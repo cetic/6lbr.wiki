@@ -1,0 +1,27 @@
+6LBR should work with any Debian-like Linux distribution or with MacOS-X. If your distribution is not Debian-like, you might have to manually update the startup scripts.
+
+h2. Installation from sources
+
+h3. Dependencies
+
+If you intent to use the tap-bridging mode, you need the bridge-utils package (to be installed using your favorite package management tool)
+
+On MacOS-X, bridging is only supported from Lion onwards
+
+h3. Binaries creation from sources
+
+# Obtain the latest version of 6LBR:
+<pre>git clone https://github.com/cetic/6lbr
+cd 6lbr/examples/6lbr
+</pre>
+# In 6lbr source directory, do the following commands :
+<pre>make all_native
+make tools</pre>
+
+h3. Installation and configuration
+
+# Install it directly (as root)
+<pre>make install</pre>
+# Update the [[configuration files|6LBR-Configuration]] as needed
+# Start the daemon
+<pre>/etc/init.d/6lbr start</pre>
