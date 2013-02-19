@@ -12,23 +12,27 @@ The configuration page lets the user change some parameteres of 6lbr directly vi
 
 ### Information Page
 
-[![Configuration Page in Router mode][3]][3]
+This page shows general information on the currently running 6LBR and information on the WSN and Ethernet interfaces.
+
+[![Information Page][3]][3]
 
 ### Network Page
 
-[![Configuration Page in Router mode][4]][4]
+The network page is similar to the original Contiki Border Router example. A list of 1-hop neighbors is shown, as well as all the known destinations and the routes to reach each one.
+
+[![Network Page][4]][4]
 
 ### RPL Page
 
 In Router and SmartBridge modes, the Border Router maintains a RPL DAG. Information on that DAG is shown in the RPL page.
 
-[![Configuration Page in Router mode][5]][5]
+[![RPL Page][5]][5]
 
 ### Sensors Page
 
 The sensors page offers a graphical view of the RPL topology for the WSN formed by the Border Router RPL root. This is available for the Router and SmartBridge modes. The information necessary to reconstruct the DAG is sent periodically by each node to the sink by UDP, using the sky-websense demo application in the **/examples/6lbr-demo/** folder. See the [**Hello 6LBR! example**](https://github.com/cetic/6lbr/wiki/Example-1:-Hello-6LBR!) for more information on how to accomplish this.
 
-[![Configuration Page in Router mode][6]][6]
+[![Sensors Page][6]][6]
 
 [1]: https://github.com/cetic/6lbr/wiki/images/webserver/Configuration-bridge.png
 [2]: https://github.com/cetic/6lbr/wiki/images/webserver/Configuration-router.png
