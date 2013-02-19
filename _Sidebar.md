@@ -2,7 +2,7 @@
 * [Supported Hardware](https://github.com/cetic/6lbr/wiki/Supported-Hardware)
 * Installing 6LBR on:
     * [RaspberryPi](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration)
-    * [Econotag](https://github.com/cetic/6lbr/wiki/Econotag-Software-Configuration)
+    * [Econotag](https://github.com/cetic/6lbr/wiki/Econotag-Configuration)
     * [BeagleBone](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
     * [Linux PC](https://github.com/cetic/6lbr/wiki/Other-Linux-Software-Configuration)
 * 6LBR Documentation

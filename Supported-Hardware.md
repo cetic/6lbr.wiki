@@ -41,7 +41,7 @@ The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an at
 
 [![Econotag and ENC28J60-H][2]][1]
 
-To use the Econotag as a Border Router, follow the [**Econotag software configuration documentation**](https://github.com/cetic/6lbr/wiki/Econotag-Software-Configuration).
+To use the Econotag as a Border Router, follow the [**Econotag configuration documentation**](https://github.com/cetic/6lbr/wiki/Econotag-Configuration).
 
 ## BeagleBone
 
