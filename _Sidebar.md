@@ -10,9 +10,11 @@
     * [Modes of Operation](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
     * [Webserver Overview](https://github.com/cetic/6lbr/wiki/Webserver-Overview)
     * [Implementation Details](https://github.com/cetic/6lbr/wiki/Implementation-Details)
-    * [NVM Tool](https://github.com/cetic/6lbr/wiki/Nvm-Tool)
     * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
     * [Future Work](https://github.com/cetic/6lbr/wiki/Future-work)
+* Tools
+    * [Test Framework](https://github.com/cetic/6lbr/wiki/6LBR-Test-Environment)
+    * [NVM Tool](https://github.com/cetic/6lbr/wiki/Nvm-Tool)
 * Examples
     * [Hello 6LBR!](https://github.com/cetic/6lbr/wiki/Example-1:-Hello-6LBR)
     * [Prefix Propagation](https://github.com/cetic/6lbr/wiki/Example-2:-Prefix-Propagation)
