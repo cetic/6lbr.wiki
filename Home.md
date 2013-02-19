@@ -41,6 +41,7 @@ These examples will guide you through your first steps with 6LBR. They require o
 
 ## More Information
 
+* [**Embedded Webserver Overview**](https://github.com/cetic/6lbr/wiki/Webserver-Overview)
 * [**Configuration Parameters**](https://github.com/cetic/6lbr/wiki/6LBR-Configuration)
 
 ## Acknowledgements
