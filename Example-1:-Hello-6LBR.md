@@ -51,7 +51,7 @@ Assuming you have a [properly installed 6LBR for RPi](https://github.com/cetic/6
 
 As we are in router mode, the border router will listen on the ethernet side with the bbbb:100 address. Since we have not yet deployed an IPv6 network on the LAN (our PC is connected directly to the 6LBR), let's cheat for the sake of this example and define an IPv6 address with the same prefix manually.
 
-<pre>sudo inet6 addr add bbbb::100/64 dev eth0</pre> 
+<pre>sudo ip -6 addr add bbbb::101/64 dev eth0</pre> 
 
 At this time, we can send requests to the Border Router's integrated web application. Open a browser on the Linux PC, and access the border router as would any other IPv6 host on the network:
 
