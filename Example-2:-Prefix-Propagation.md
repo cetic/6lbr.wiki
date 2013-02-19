@@ -7,3 +7,5 @@ The required hardware is the same as [the previous example](https://github.com/c
 * An IPv6 Router. This can be another PC with radvd, or a real router.
 
 If you don't have a router or a second computer, you can run radvd on the host 
+
+(under construction)
