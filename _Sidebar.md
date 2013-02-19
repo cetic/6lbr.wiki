@@ -10,6 +10,7 @@
     * [Modes of Operation](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
     * [Webserver Overview](https://github.com/cetic/6lbr/wiki/Webserver-Overview)
     * [Implementation Details](https://github.com/cetic/6lbr/wiki/Implementation-Details)
+    * [NVM Tool](https://github.com/cetic/6lbr/wiki/Nvm-Tool)
     * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
     * [Future Work](https://github.com/cetic/6lbr/wiki/Future-work)
 * Examples
