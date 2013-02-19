@@ -4,9 +4,13 @@
 
 The configuration page lets the user change some parameteres of 6lbr directly via the webserver. This page adapts itself to the current mode (bridge or router)
 
+See the [**6LBR Configuration page**](https://github.com/cetic/6lbr/wiki/6LBR-Configuration) for a description of each parameter
+
 [![Configuration Page in Bridge mode][1]][1]
 
 ### Configuration Page in Router Mode
+
+The screenshot below shows the configuration page in Router Mode.
 
 [![Configuration Page in Router mode][2]][2]
 
