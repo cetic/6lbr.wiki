@@ -14,6 +14,6 @@
     * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
     * [Future Work](https://github.com/cetic/6lbr/wiki/Future-work)
 * Examples
-    * [Hello 6LBR!](https://github.com/cetic/6lbr/wiki/Example-1:-Hello-6LBR!)
+    * [Hello 6LBR!](https://github.com/cetic/6lbr/wiki/Example-1:-Hello-6LBR)
     * [Prefix Propagation](https://github.com/cetic/6lbr/wiki/Example-2:-Prefix-Propagation)
 
