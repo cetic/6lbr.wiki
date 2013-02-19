@@ -7,10 +7,6 @@ The packet filter module is at the core of the CETIC 6LBR, it provides several f
 ** MAC address translation, based on sicslow-ethernet
 ** ICMPv6 packet translation, base on sicslow-ethernet
 ** FF-FF (MAC-48 <-> EUI-64) extension is used to not conflict with 6LoWPAN address compression
-
-* Contiki ne supporte qu'une interface (plus le fallback)
-* Le fallback a des limitations (pas de routage possible si Econotag ou Raw Ethernet)
-* Pas de bridging possible avec le fallback
 * ...
 
 h2. ND Proxy

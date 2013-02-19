@@ -1,4 +1,4 @@
-6LBR on the RaspberryPi should work with any Linux distribution, but it has been extensively tested with "*Raspbian*":http://www.raspbian.org/ distribution, which is a debian-based operating system optimized for the RaspberryPi. We provide several ways to get started with 6LBR on the RPi:
+6LBR on the RaspberryPi should work with any Linux distribution, but it has been extensively tested with the "*Raspbian*":http://www.raspbian.org/ distribution, which is a debian-based operating system optimized for the RaspberryPi. We provide several ways to get started with 6LBR on the RPi:
 
 * Method 1: Install 6LBR on an existing Raspbian image following the instructions on this page. This supposes that you already have an existing installation of Raspbian on an SD card, or that you would like to install one from the official Raspbian repository. In any case, refer to the "*Raspbian documentation*":http://www.raspbian.org/ for information on how to install raspbian. 
 * Method 2: Use *The Instant Border Router* a full SD Card image based on Raspbian already with 6LBR already pre-installed
@@ -37,7 +37,7 @@ h3. Installation
 
 * Install it :
 <pre>dpkg -i cetic-6lbr-1.0-0_armhf.deb </pre>
-* Update the [[6lbr-conf|configuration files]] as needed
+* Update the [[configuration files|6lbr-configuration]] as needed
 * Start the daemon
 <pre>/etc/init.d/6lbr start</pre>
 

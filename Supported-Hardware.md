@@ -3,7 +3,7 @@ This page enumerates the known working hardware configurations for 6LBR.
 * **RaspberryPi**
 * **Econotag**
 * **BeagleBone**
-* **Other Linux Hosts**
+* **Other Linux/MacOS-X Hosts**
 
 ## RaspberryPi
 
@@ -13,6 +13,7 @@ The [**RaspberryPi**](http://www.raspberrypi.org/faqs) (RPi) is a low-cost ARM b
 1. using a USB mote running the Contiki Slip-Radio Application.
 
 6LBR requires running the Raspbian operating system, which is a Debian distribution for the RaspberryPi.
+
 
 ### The RPi + Nooliberry
 
@@ -24,11 +25,15 @@ The [**Nooliberry**](https://github.com/Noolitic/Nooliberry/wiki) is a RPi GPIO 
 
 The Nooliberry ships with the Contiki Slip-Radio application built for the **nooliberry** target of Contiki. If you would like to reprogram the Slip-Radio application on the Nooliberry, the Contiki platform definitions for the Nooliberry target are [**available here**](https://github.com/Noolitic/Nooliberry) and instructions on how to integrate this platform in your Contiki tree are detailed in the [**nooliberry wiki**](https://github.com/Noolitic/Nooliberry/wiki).
 
+To get started with a RaspberryPi Border Router, follow the [**RaspberryPi software configuration documentation**](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration).
+
 ### The RPi + Slip-Radio mote
 
 A second way to add an 802.15.4 interface to the RPi is using a USB mote, such as TelosB.
 
 [![A TelosB mote on the RPi][4]][3]
+
+To get started with a RaspberryPi Border Router, follow the [**RaspberryPi software configuration documentation**](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration).
 
 ## Econotag
 
@@ -36,13 +41,21 @@ The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an at
 
 [![Econotag and ENC28J60-H][2]][1]
 
+To use the Econotag as a Border Router, follow the [**Econotag software configuration documentation**](https://github.com/cetic/6lbr/wiki/Econotag-Software-Configuration).
+
 ## BeagleBone
+
+The [**BeagleBone**](http://beagleboard.org/bone) is a low-cost ARM based computer the size of a credit card. The BeagleBone ships with a 100Mbit ethernet interface, and a 802.15.4 interface can be added using a USB mote,such as a TelosB
 
 [![A TelosB Mote on the BeagleBone][10]][9]
 
+See the [**BeagleBone software configuration documentation**](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration) to get started right away with your BeagleBone Border Router.
+
 ## Other Linux Hosts
 
-Any other Linux host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
+Any other Linux or MacOS-X host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
+
+A generic installation procedure is [**described here**](https://github.com/cetic/6lbr/wiki/Other-Linux-Software-Configuration).
 
 <!-- Econotag -->
  [1]: images/econotag-enc28j60-large.jpg

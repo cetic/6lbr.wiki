@@ -1,4 +1,4 @@
-6LBR is an enhanced version of Contiki's 6LoWPAN Border Router solution. Compared to existing border router solutions, 6LBR is the only stand-alone router which doesn't require a Linux host for routing while smartly interconnecting IPv6/NDP mechanisms and RPL.
+6LBR is an enhanced version of Contiki's 6LoWPAN Border Router solution. Compared to [existing border router solutions](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions), 6LBR is the only stand-alone router which doesn't require a Linux host for routing while smartly interconnecting IPv6/NDP mechanisms and RPL.
 
 
 
@@ -19,7 +19,7 @@ The purpose of the 6LBR is to interconnect a WSN network, based on 802.15.4 and 
 
 ![temp](https://github.com/cetic/6lbr/wiki/images/6lbr-top-medium.png)
 
-One should not keep in mind that this OSI classification is fairly academic and not really sensible; modern equipment takes into accounts several layers in order to perform efficient network interconnection. The CETIC 6LBR uses layer 2 (Ethernet and 802.15.4), layer 3 (IPv6/6LowPAN) and "layer 4" (ICMPv6/RPL) to switch and route packets.
+One should keep in mind that this OSI classification is fairly academic and not really sensible; modern equipment takes into accounts several layers in order to perform efficient network interconnection. The CETIC 6LBR uses layer 2 (Ethernet and 802.15.4), layer 3 (IPv6/6LowPAN) and "layer 4" (ICMPv6/RPL) to switch and route packets.
 
 The CETIC 6LBR can act as a Bridge or as a Router. Each of these modes is more suitable in given situation than the others, please refer to the [**6LBR Modes Documentation**](https://github.com/cetic/6lbr/wiki/6LBR-Modes) for more information.
 
