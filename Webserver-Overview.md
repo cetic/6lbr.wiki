@@ -1,4 +1,4 @@
-6LBR comes with an embedded webserver
+6LBR comes with an embedded webserver to configuration the Border Router and view some status information.
 
 ### Configuration Page in Bridge Mode
 
@@ -20,9 +20,13 @@ The configuration page lets the user change some parameteres of 6lbr directly vi
 
 ### RPL Page
 
+In Router and SmartBridge modes, the Border Router maintains a RPL DAG. Information on that DAG is shown in the RPL page.
+
 [![Configuration Page in Router mode][5]][5]
 
 ### Sensors Page
+
+The sensors page offers a graphical view of the RPL topology for the WSN formed by the Border Router RPL root. This is available for the Router and SmartBridge modes.
 
 [![Configuration Page in Router mode][6]][6]
 
