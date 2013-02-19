@@ -8,6 +8,7 @@
 * 6LBR Documentation
     * [Configuration Parameters](https://github.com/cetic/6lbr/wiki/6LBR-Configuration)
     * [Modes of Operation](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
+    * [Webserver Overview](https://github.com/cetic/6lbr/wiki/Webserver-Overview)
     * [Implementation Details](https://github.com/cetic/6lbr/wiki/Implementation-Details)
     * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
 * Examples
