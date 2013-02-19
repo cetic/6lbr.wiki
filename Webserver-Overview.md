@@ -16,11 +16,11 @@ The configuration page lets the user change some parameteres of 6lbr directly vi
 
 [![Configuration Page in Router mode][4]][4]
 
-### Sensors Page
+### RPL Page
 
 [![Configuration Page in Router mode][5]][5]
 
-### RPL Page
+### Sensors Page
 
 [![Configuration Page in Router mode][6]][6]
 
