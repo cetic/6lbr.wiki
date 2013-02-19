@@ -36,7 +36,7 @@ The CETIC 6LBR can act as a Bridge or as a Router. Each of these modes is more s
 
 These examples will guide you through your first steps with 6LBR. They require one of the supported border router platforms, and assume that you have already gone through the **installation guide**.
 
-* [**First Steps: Hello 6LBR!**](wiki/Example-1:-Hello-6LBR!)
+* [**First Steps: Hello 6LBR!**](wiki/Example-1:-Hello-6LBR)
 * [**Prefix Propagation**](wiki/Example-2:-Prefix-Propagation)
 
 ## More Information
