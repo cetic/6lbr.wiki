@@ -41,6 +41,6 @@ The sensors page offers a graphical view of the RPL topology for the WSN formed 
 [1]: https://github.com/cetic/6lbr/wiki/images/webserver/Configuration-bridge.png
 [2]: https://github.com/cetic/6lbr/wiki/images/webserver/Configuration-router.png
 [3]: https://github.com/cetic/6lbr/wiki/images/webserver/Info.png
-[4]: https://github.com/cetic/6lbr/wiki/images/webserver/Network.png
+[4]: https://github.com/cetic/6lbr/wiki/images/webserver/Network-multi.png
 [5]: https://github.com/cetic/6lbr/wiki/images/webserver/RPL.png
-[6]: https://github.com/cetic/6lbr/wiki/images/webserver/Sensors.png
+[6]: https://github.com/cetic/6lbr/wiki/images/webserver/Sensors-multi.png
