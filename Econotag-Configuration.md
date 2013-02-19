@@ -38,7 +38,7 @@ You can program the Econotag NVM with the flasher tool provided with libmc322x :
 
 ### Configuration update
 
-Due to the limited size of the Econotag RAM, it is not possible to update configuration parameters of the 6LBR directly. In order to modify these configuration parameters, one has to create a NVM configuration file using [**NVM Tools**](https://github.com/cetic/6lbr/wiki/Nvm-Tool) and flash the Econotag NVM with it.
+Due to the limited size of the Econotag RAM, it is not possible to update configuration parameters of the 6LBR directly. In order to modify these configuration parameters, one has to create a NVM configuration file using [**NVM Tool**](https://github.com/cetic/6lbr/wiki/Nvm-Tool) and flash the Econotag NVM with it.
 
 A flashing script is available to help flashing the configuration parameters into the NVM without erasing the whole NVM.
 
