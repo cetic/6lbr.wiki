@@ -1,11 +1,11 @@
 h2. Introduction
 
-The "*Econotag*":http://redwirellc.com/store/node/1 is an open hardware development kit based on the FreeScale MC13224 ARM7 802.15.4 System on Chip. Amongst other things, it provides 96KB of RAM and 128KB of flash and a variety of I/O, which makes it a great platform to develop a standalone Border Router.
-In order to connect the Econotag to the Ethernet network without relying on an additional host, we need to add an Ethernet controller. We choose to use a development kit based on the ENC28J60 controller chip, the Olimex "ENC28J60-H":https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/ using the SPI bus to communicate with the Econotag platform.
+The [**Econotag**](http://redwirellc.com/store/node/1) is an open hardware development kit based on the FreeScale MC13224 ARM7 802.15.4 System on Chip. Amongst other things, it provides 96KB of RAM and 128KB of flash and a variety of I/O, which makes it a great platform to develop a standalone Border Router.
+In order to connect the Econotag to the Ethernet network without relying on an additional host, we need to add an Ethernet controller. We choose to use a development kit based on the ENC28J60 controller chip, the Olimex [ENC28J60-H](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/) using the SPI bus to communicate with the Econotag platform.
 
 [![Econotag and ENC28J60-H][2]][1]
 
-This document does not describe how to set up a cross-compilation environment for mc1322x, for a good starter check "*libmc1322x*":https://github.com/malvira/libmc1322x/wiki
+This document does not describe how to set up a cross-compilation environment for mc1322x, for a good starter check [**libmc1322x**](https://github.com/malvira/libmc1322x/wiki)
 
 h2. Wiring
 
