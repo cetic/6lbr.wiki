@@ -13,7 +13,5 @@ Also, the 6LBR will serve a platform to investigate more advanced topics like :
 
 1. Mote mobility across WSNs : Although the basic mechanism are available in version 1.0 of 6LBR, there are many ways to improve the mote mobility and the reactivity of the system as a whole.
 1. Border Router redundancy : Industrial deployment requires reliability, and as single point of failure the 6LBR is a critical point of a network. We will investigate and develop mechanism to to easily deploy and interconnect redundant Border Routers.
-1. Multi-instance RPL : Multi-instance is an underdeveloped area of RPL. Providing multiple DAGs and Instances will allow:
-    1. the support of applications with different types of QoS on the same infrastructure
-    1. traffic balancing between Border Routers
+1. Multi-instance RPL : Multi-instance is an underdeveloped area of RPL. Providing multiple DAGs and Instances will allow the support of applications with different types of QoS on the same infrastructure and traffic balancing between Border Routers
 
