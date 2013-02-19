@@ -1,10 +1,12 @@
 6LBR comes with an embedded webserver
 
-### Configuration Page
+### Configuration Page in Bridge Mode
 
 The configuration page lets the user change some parameteres of 6lbr directly via the webserver. This page adapts itself to the current mode (bridge or router)
 
 [![Configuration Page in Bridge mode][1]][1]
+
+### Configuration Page in Router Mode
 
 [![Configuration Page in Router mode][2]][2]
 
