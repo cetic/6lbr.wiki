@@ -52,8 +52,9 @@ These examples will guide you through your first steps with 6LBR. They require o
 * The Contiki Native Border Router solution forms the basis of 6LBR
 * The ENC28J60 code is derived from the Microchip example code and [**Maciej Wasilak's Grinch Border Router**](http://sixpinetrees.blogspot.be/2011/11/grinch-border-router-routing-in-lan.html)
 * The code handling RIO emissions is also derived from the Grinch Border Router source code
+* Maxime Denis from UMons contributed to 6LBR during his internship at CETIC.
 
 ## Contact
 
 * Questions and bug reports can be submitted in the [**6lbr issue tracker on Github**](https://github.com/cetic/6lbr/issues), or <a href="mailto:6lbr@cetic.be?subject=6LBR GitHub Request - ">by email</a>
-* Github pull requests can also be used if you would like to contribute to the project. Project maintainers are [Laurent Deru](https://github.com/laurentderu) and [Sébastien Dawans](https://github.com/sdawans)
+* We welcome Github pull requests if you would like to contribute to the project. Project maintainers are [Laurent Deru](https://github.com/laurentderu) and [Sébastien Dawans](https://github.com/sdawans)
