@@ -29,7 +29,7 @@ To get started with a RaspberryPi Border Router, follow the [**RaspberryPi softw
 
 ### The RPi + Slip-Radio mote
 
-A second way to add an 802.15.4 interface to the RPi is using a USB mote, such as TelosB.
+A second way to add an 802.15.4 interface to the RPi is using a USB mote, such as TelosB and Econotag.
 
 [![A TelosB mote on the RPi][4]][3]
 
