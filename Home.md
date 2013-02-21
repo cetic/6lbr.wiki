@@ -1,7 +1,5 @@
 6LBR is an enhanced version of Contiki's 6LoWPAN Border Router solution. Compared to [existing border router solutions](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions), 6LBR is the only stand-alone router which doesn't require a Linux host for routing while smartly interconnecting IPv6/NDP mechanisms and RPL.
 
-
-
 6LBR is deployment-ready for industrial use-cases; you don't need to be a Contiki expert to get started with it. It runs out-of-the-box on low-cost and open hardware platforms:
 
 * The [**RaspberryPi**](http://www.raspberrypi.org/faqs) coupled with a [**Nooliberry daughter board**](https://github.com/Noolitic/Nooliberry/wiki) by [**NooliTIC**](http://www.noolitic.com).
@@ -53,6 +51,10 @@ These examples will guide you through your first steps with 6LBR. They require o
 * The ENC28J60 code is derived from the Microchip example code and [**Maciej Wasilak's Grinch Border Router**](http://sixpinetrees.blogspot.be/2011/11/grinch-border-router-routing-in-lan.html)
 * The code handling RIO emissions is also derived from the Grinch Border Router source code
 * Maxime Denis from UMons contributed to 6LBR during his internship at CETIC.
+
+## Licence
+
+All source code provided in 6LBR is released under [the same licence as Contiki](http://www.contiki-os.org/license.html): a permissive 3-clause BSD-style open source license. Any part of 6LBR can be freely reused in a commercial or non-commercial application, provided that the copywright header in the source code is preserved. It does not impose any specific type of licence on your own code.
 
 ## Contact
 
