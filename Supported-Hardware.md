@@ -37,7 +37,7 @@ To get started with a RaspberryPi Border Router, follow the [**RaspberryPi softw
 
 ## Econotag
 
-The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an attached ethernet chip development kit ([**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/))
+The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) can also be use as the 6lbr platform itself, with an attached ethernet chip development kit ([**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/))
 
 [![Econotag and ENC28J60-H][2]][1]
 
