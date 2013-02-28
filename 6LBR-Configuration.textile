@@ -14,6 +14,7 @@ DEV_TAP=<TAP ethernet device>
 BRIDGE=<0|1>
 DEV_BRIDGE=<Bridge device>
 DEV_RADIO=<SLIP Radio tty>
+SOCK_RADIO=<addr[:port]>
 BAUDRATE=<tty baudrate>
 NVM=<NVM file to use>
 [RAW_ETH_FCS=<0|1>]
@@ -37,7 +38,9 @@ On some platform, the Ethernet driver when configured in promiscuous mode provid
 
 h3. SLIP Radio configuration
 
-* DEV_RADIO is the device on which the SLIP radio is connected
+* The device on which the SLIP radio is connected is selected with either DEV_RADIO or SOCK_RADIO. If you include both parameters, the DEV_RADIO option will be ignored.
+** DEV_RADIO specifies a device for example: <code>DEV_RADIO=/dev/ttyUSB0</code>
+** SOCK_RADIO specifies that the slip connection is made through a socket listening on host:port. This allows you to communicate with a simulated slip-radio mote in COOJA. Example: <code>SOCK_RADIO=localhost:12345</code>. If you do not include the port number, port 60001 is assumed, which is what COOJA uses by default when you open a socket server on node ID 1: <code>SOCK_RADIO=localhost</code>.
 * BAUDRATE is the baudrate to be used to communicate with the SLIP radio
 
 h3. TAP bridging
