@@ -40,8 +40,9 @@ h2. Execution
 h3. Local 6LBR
 
 # Go to 6LBR source top directory
-# Build 6LBR binaries
-<pre>make all_native</pre>
+# Build 6LBR binaries and test tools
+<pre>make all_native
+make tools</pre>
 # Go to test directory
 <pre>cd test</pre>
 # Launch test script as root
