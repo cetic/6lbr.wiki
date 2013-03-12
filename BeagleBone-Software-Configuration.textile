@@ -21,7 +21,7 @@ h3. Installation procedure
 
 * Install it :
 <pre>opkg install cetic-6lbr-1.0-0_armv7a.ipk </pre>
-* Update the [[configuration files|6LBR-Configuration]] as needed
+* Update the configuration files as needed. The **/etc/6lbr** folder will contain a list of sample configuration files. Take the one closest to your setup, rename it to **6lbr.conf**, and tweak its settings *[[using the documentation as reference|https://github.com/cetic/6lbr/wiki/6LBR-Configuration]]*.
 * Start the daemon
 <pre>/etc/init.d/6lbr start</pre>
 
