@@ -4,7 +4,7 @@ h2. Installation from sources
 
 h3. Dependencies
 
-If you intent to use the tap-bridging mode, you need the bridge-utils package (to be installed using your favorite package management tool)
+If you intent to use the tap-bridging mode, **you need the bridge-utils package** (to be installed using your favorite package management tool)
 
 On MacOS-X, bridging is only supported from Lion onwards
 
