@@ -19,7 +19,7 @@ Our first example is very simple, and will allow to check that your configuratio
 
 * **slip-radio**.
 One of the sky motes will serve as a 802.15.4 interface for the RaspberryPi. Connect it (alone) to the Linux/Mac computer, and program it with the **slip-radio** application. 
-<pre>cd $CONTIKI_HOME/examples/6lbr-demo/slip-radio
+<pre>cd $CONTIKI_HOME/examples/ipv6/slip-radio
 make TARGET=sky slip-radio.upload</pre>
 * **sky-websense**.
 Remove the slip-radio mote and connect 1 or more other TelosB motes. These need to be configured to run as nodes of a wireless sensor network. We will use the provided 6lbr-demo application, which is the same as Contiki's sky-websense application with an additional periodic UDP message sent by each node to the sink. In the above diagram, we depict two sky-websense nodes, but any number will do (even 1, as shown in the photograph below). In this example, we will be using nullrdc and CSMA on channel 26, so make sure the **CONTIKI_HOME/examples/6lbr-demo/project-conf.h** file contains the following lines: 
