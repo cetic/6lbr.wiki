@@ -1,0 +1,22 @@
+6LBR is a deployment-ready platform for interconnecting IPv6 and 6LoWPAN networks. It assumes an ethernet interface on the IPv6 side and an 802.15.4 interface on the 6LoWPAN side.
+
+### IPv6 / 6LoWPAN Interconnection
+
+* Integration of RPL with IPv6 NDP mechanisms
+* Supports a variety of architectures with [**3 modes (more details)**](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
+    * **Router**: Real routing between IPv6 and 6LoWPAN, treated as independant subnetworks. A RPL root grounded in 6LBR handles the WSN network.
+    * **SmartBridge**: Bridged deployment between the 802.15.4 and ethernet interfaces while keeping a RPL root
+    * **TransparentBridge**: 802.15.4 interface fully-bridged with the ethernet interface
+
+### Easy Deployment
+
+* Reconfiguration without recompiling
+* An enhanced webserver with configuration commands and RPL DAG visualisation
+* Runs as a Linux daemon, starts at system boot
+* Scripted ifup/ifdown
+* Ethernet interface:
+    * Automatic bridging between a tap0 and eth0
+    * Supports raw-ethernet
+* 802.15.4 interface:
+    * Runs with any Contiki USB mote
+    * Runs on the Raspberry Pi with the [**Nooliberry**](https://github.com/Noolitic/Nooliberry/wiki), a low-cost 802.15.4 daughter board
