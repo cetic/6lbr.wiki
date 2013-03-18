@@ -15,7 +15,7 @@
 
 * Provides deployment-ready packages and installation scripts
 * Reconfiguration without recompiling
-* An enhanced webserver with configuration commands and RPL DAG visualisation
+* An enhanced [**webserver**](https://github.com/cetic/6lbr/wiki/Webserver-Overview) with configuration commands and RPL DAG visualisation
 * Runs as a Linux daemon, starts at system boot
 * Scripted ifup/ifdown
 * Ethernet interface:
