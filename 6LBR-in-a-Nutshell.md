@@ -9,6 +9,7 @@
     * **TransparentBridge**: 802.15.4 interface fully-bridged with the ethernet interface
 * Supports prefix reconfiguration & propagation at runtime
 * Supports prefix-less RPL DAGs
+* No manual operations, such as hardcoding mac addresses in NDP
 
 ### Easy Deployment
 
