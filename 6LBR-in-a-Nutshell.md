@@ -2,7 +2,7 @@
 
 ### IPv6 / 6LoWPAN Interconnection
 
-* Integration of RPL with IPv6 NDP mechanisms
+* Synchronize a RPL-based WSN with an IPv6 network
 * Supports a variety of architectures with [**3 modes (more details)**](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
     * **Router**: Real routing between IPv6 and 6LoWPAN, treated as independant subnetworks. A RPL root grounded in 6LBR handles the WSN network.
     * **SmartBridge**: Bridged deployment between the 802.15.4 and ethernet interfaces while keeping a RPL root
