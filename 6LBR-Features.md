@@ -10,6 +10,7 @@
 
 ### Easy Deployment
 
+* Provides deployment-ready packages and installation scripts
 * Reconfiguration without recompiling
 * An enhanced webserver with configuration commands and RPL DAG visualisation
 * Runs as a Linux daemon, starts at system boot
