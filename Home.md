@@ -6,7 +6,9 @@
 * The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an attached ethernet chip.
 * Any other Linux host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
 
-See the [**Supported Hardware page**](wiki/Supported-Hardware) for more details.
+For a concise overview of 6LBR see,
+* the [**Supported Hardware page**](wiki/Supported-Hardware)
+* a short feature-list: [**6LBR in a Nutshell**](https://github.com/cetic/6lbr/wiki/6LBR-in-a-Nutshell)
 
 ## Overview
 
