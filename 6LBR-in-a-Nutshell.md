@@ -7,6 +7,8 @@
     * **Router**: Real routing between IPv6 and 6LoWPAN, treated as independant subnetworks. A RPL root grounded in 6LBR handles the WSN network.
     * **SmartBridge**: Bridged deployment between the 802.15.4 and ethernet interfaces while keeping a RPL root
     * **TransparentBridge**: 802.15.4 interface fully-bridged with the ethernet interface
+* Supports prefix reconfiguration & propagation at runtime
+* Supports prefix-less RPL DAGs
 
 ### Easy Deployment
 
