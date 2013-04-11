@@ -60,8 +60,12 @@ make tools
 
 3. Install directly using the following command :
 
-<pre>make install
+This deploys a 6LBR daemon on the native Linux, which will start at boot, using the configuration file in **/etc/6lbr/6lbr.conf**.
+
+<pre>sudo make install
 </pre>
+
+The /etc/6lbr/6lbr.conf file must be configured by hand using one of the example files in the same folder.
 
 4. Or build and install using a .deb package :
 
