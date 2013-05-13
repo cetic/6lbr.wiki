@@ -3,7 +3,7 @@
 * Method 1: Install 6LBR on an existing Raspbian image following the instructions on this page. This supposes that you already have an existing installation of Raspbian on an SD card, or that you would like to install one from the official Raspbian repository. In any case, refer to the "*Raspbian documentation*":http://www.raspbian.org/ for information on how to install raspbian. 
 * Method 2: Use *The Instant Border Router* a full SD Card image based on Raspbian already with 6LBR already pre-installed
 
-h2. Manual Installation using .deb packages
+h2. Installation using .deb packages
 
 6LBR can be installed using .deb packages. You can either build the packages yourself, or download the .deb file hosted on the 6LBR project website.
 
@@ -41,18 +41,19 @@ h3. Installation
 * Start the daemon
 <pre>/etc/init.d/6lbr start</pre>
 
-h2. Binaries and package creation from sources (optional)
+h2. Installation from sources
 
-If you would rather build the packages yourself,
+If you prefer to follow the latest updates rather then use the packages, you can build 6lbr frmo the sources. The **master** branch will always contain the latest tag and is a stable branch. The **develop** is the unstable work-in-progess, use at your own risk.
 
 1. On your RPi, obtain the latest version of 6LBR:
 
 <pre>apt-get update
 apt-get install git
 git clone https://github.com/cetic/6lbr
+git checkout -b develop origin/develop #optional, if you want bleeding edge version (danger)
 cd 6lbr/examples/6lbr</pre>
 
-2. In 6lbr source directory, do the following commands (you have time for a coffee):
+2. In 6lbr source directory, do the following commands. **This take a long time** because it generates a 6lbr binary for each of the supported modes, so you have time for a coffee:
 
 <pre>make all_native
 make tools
@@ -67,11 +68,15 @@ This deploys a 6LBR daemon on the native Linux, which will start at boot, using 
 
 The /etc/6lbr/6lbr.conf file must be configured by hand using one of the example files in the same folder.
 
-4. Or build and install using a .deb package :
+h2. Building the packages yourself
+
+If you would like to build the packages yourself, repeat steps 1 and 2 of the _Installation from sources_ section, then
+
+3. Build the .deb package :
 
 <pre>make rpi_deb</pre>
 
-5. The new .deb package should be created 
+Use the generated .deb to install and distribute on your other devices. This allows you to package your own customized version of 6lbr!
 
 h2. Instant Border Router (coming soon)
 
