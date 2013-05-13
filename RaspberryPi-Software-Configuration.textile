@@ -3,14 +3,7 @@
 * Method 1: Install 6LBR on an existing Raspbian image following the instructions on this page. This supposes that you already have an existing installation of Raspbian on an SD card, or that you would like to install one from the official Raspbian repository. In any case, refer to the "*Raspbian documentation*":http://www.raspbian.org/ for information on how to install raspbian. 
 * Method 2: Use *The Instant Border Router* a full SD Card image based on Raspbian already with 6LBR already pre-installed
 
-h2. Installation using .deb packages
-
-6LBR can be installed using .deb packages. You can either build the packages yourself, or download the .deb file hosted on the 6LBR project website.
-
-h3. Download binaries package
-
-Download the 6lbr package on the RPI if you do not plan to build it yourself. Check the "*releases page*":https://github.com/cetic/6lbr/wiki/Releases for the latest packages.
-<pre>wget https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armhf.deb</pre>
+h2. Pre-Installation Configuration
 
 h3. Dependencies
 
@@ -32,6 +25,15 @@ The Nooliberry radio communicates at 38400 baud over the UART.
 * Also, in */etc/inittab* the following line at the bottom of the file should be commented out, because the Nooliberry needs to use the ttyAMA0:
 <pre>#Spawn a getty on Raspberry Pi serial line
 #T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100</pre>
+
+h2. Installation using .deb packages
+
+6LBR can be installed using .deb packages. You can either build the packages yourself, or download the .deb file hosted on the 6LBR project website.
+
+h3. Download binaries package
+
+Download the 6lbr package on the RPI if you do not plan to build it yourself. Check the "*releases page*":https://github.com/cetic/6lbr/wiki/Releases for the latest packages.
+<pre>wget https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armhf.deb</pre>
 
 h3. Installation
 
