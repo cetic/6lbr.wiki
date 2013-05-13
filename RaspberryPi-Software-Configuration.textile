@@ -47,7 +47,7 @@ h3. Installation
 
 h2. Installation from sources
 
-If you prefer to follow the latest updates rather then use the packages, you can build 6lbr frmo the sources. The **master** branch will always contain the latest tag and is a stable branch. The **develop** is the unstable work-in-progess, use at your own risk.
+If you prefer to follow the latest updates rather then use the packages, you can build 6lbr from the sources. The **master** branch will always contain the latest tag and is a stable branch. The **develop** is the unstable work-in-progess, use at your own risk.
 
 1. On your RPi, obtain the latest version of 6LBR:
 
