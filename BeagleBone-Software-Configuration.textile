@@ -3,6 +3,11 @@
 * Method 1: Install 6LBR on an existing Angstrom image following the instructions on this page. This supposes that you already have an existing installation of Angstrom on an SD card, or that you would like to install one from the official Angstrom repository. In any case, refer to the "*Beaglebone Documentation*":http://beagleboard.org/bone and "*Angstrom Documentation*":http://downloads.angstrom-distribution.org/demo/beaglebone/ for information on how to install Angstrom on Beaglebone.
 * Method 2: Use *The Instant Border Router* a full SD Card image based on Angstrom already with 6LBR already pre-installed
 
+h2. Pre-Installation Configuration
+
+If you intent to use the tap-bridging mode, you need the bridge-utils package :
+<pre>opkg install bridge-utils</pre>
+
 h2. Manual Installation using .ipk packages
 
 6LBR can be installed using .ipk packages. You can either build the packages yourself, or download the .ipk file hosted on the 6LBR project website.
@@ -12,11 +17,6 @@ h3. Download packaged binaries
 Download the 6lbr package on the BeagleBone if you do not plan to build it yourself. Check the "*releases page*":https://github.com/cetic/6lbr/wiki/Releases for the latest packages.
 <pre>wget https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk</pre>
 
-h3. Dependencies
-
-If you intent to use the tap-bridging mode, you need the bridge-utils package :
-<pre>opkg install bridge-utils</pre>
-
 h3. Installation procedure
 
 * Install it :
@@ -25,22 +25,31 @@ h3. Installation procedure
 * Start the daemon
 <pre>/etc/init.d/6lbr start</pre>
 
-h2. Binaries and package creation from sources (optional)
+h2. Installation from sources
 
-If you would rather build the packages yourself,
+If you prefer to follow the latest updates rather then use the packages, you can build 6lbr from the sources. The **master** branch will always contain the latest tag and is a stable branch. The **develop** is the unstable work-in-progess, use at your own risk.
 
 # On your BeagleBone, obtain the latest version of 6LBR:
 <pre>git clone https://github.com/cetic/6lbr
 cd 6lbr/examples/6lbr
+git checkout -b develop origin/develop #optional, if you want bleeding edge version (danger)</pre>
 </pre>
 # In 6lbr source directory, do the following commands :
 <pre>make all_native
 make tools</pre>
-# Install it directly
+# Install it directly using the following command :
 <pre>make install</pre>
-# Or build an .ipk package
+
+This deploys a 6LBR daemon on the native Linux, which will start at boot, using the configuration file in **/etc/6lbr/6lbr.conf**.
+
+h2. Building the packages yourself
+
+If you would like to build the packages yourself, repeat steps 1 and 2 of the _Installation from sources_ section, then
+
+# Build the .ipk package
 <pre>make ipk</pre>
-# The new .ipk package should be created 
+
+Use the generated .ipk to install and distribute on your other devices. This allows you to package your own customized version of 6lbr!
 
 h2. Instant Border Router
 
