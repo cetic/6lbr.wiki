@@ -9,6 +9,7 @@ h3. Dependencies
 
 If you intent to use tap-bridging, you need to install bridge-utils :
 <pre>apt-get install bridge-utils</pre>
+If you're not sure about this on, please install the package anyways. It will save you a lot of time later when your bridge creation fails because of this missing package.
 
 h3. Specific Configuration for USB Slip-Radio motes
 
