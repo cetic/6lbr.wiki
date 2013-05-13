@@ -31,15 +31,20 @@ h2. Installation from sources
 
 If you prefer to follow the latest updates rather then use the packages, you can build 6lbr from the sources. The **master** branch will always contain the latest tag and is a stable branch. The **develop** is the unstable work-in-progess, use at your own risk.
 
-# On your BeagleBone, obtain the latest version of 6LBR:
-<pre>git clone https://github.com/cetic/6lbr
+1. On your BeagleBone, obtain the latest version of 6LBR:
+
+<pre>opkg install git
+git clone https://github.com/cetic/6lbr
 cd 6lbr/examples/6lbr
 git checkout -b develop origin/develop #optional, if you want bleeding edge version (danger)</pre>
-</pre>
-# In 6lbr source directory, do the following commands :
+
+2. In 6lbr source directory, do the following commands :
+
 <pre>make all_native
 make tools</pre>
-# Install it directly using the following command :
+
+3. Install it directly using the following command :
+
 <pre>make install</pre>
 
 This deploys a 6LBR daemon on the native Linux, which will start at boot, using the configuration file in **/etc/6lbr/6lbr.conf**.
