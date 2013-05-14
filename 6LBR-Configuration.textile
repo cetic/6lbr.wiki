@@ -12,6 +12,7 @@ RAW_ETH=<0|1>
 DEV_ETH=<interface>
 DEV_TAP=<TAP ethernet device>
 BRIDGE=<0|1>
+CREATE_BRIDGE=<0|1>
 DEV_BRIDGE=<Bridge device>
 DEV_RADIO=<SLIP Radio tty>
 SOCK_RADIO=<addr[:port]>
@@ -49,6 +50,9 @@ If you are using the TAP device, the 6LBR allows you to bridge it with an existi
 * BRIDGE :
 ** 0 : No interface bridging is performed
 ** 1 : The TAP interface is bridged with the given Ethernet interface (This is not supported in Raw mode)
+* CREATE_BRIDGE (valid when BRIDGE=1):
+** 0 : The bridge must be created before launching 6LBR, manually or by some other external mechanism
+** 1 : The bridge is created automatically bt the 6LBR launch scripts
 * DEV_BRIDGE : Name of the bridge interface to be created
 
 Note: TAP bridging is not related to SmartBridge or TransparentBridge 6LBR mode !
