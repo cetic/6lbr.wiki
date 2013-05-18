@@ -61,6 +61,6 @@ All source code provided in 6LBR is released under [the same licence as Contiki]
 
 ## Contact
 
-* **New**: 6lbr now has a dedicated [**Mailing List, 6lbr-dev**](http://lists.cetic.be/cgi-bin/mailman/listinfo/6lbr-dev)
-* Questions and bug reports can be submitted in the [**6lbr issue tracker on Github**](https://github.com/cetic/6lbr/issues), or <a href="mailto:6lbr@cetic.be?subject=6LBR GitHub Request - ">by email</a>
-* We welcome Github pull requests if you would like to contribute to the project. Project maintainers are [Laurent Deru](https://github.com/laurentderu) and [Sébastien Dawans](https://github.com/sdawans)
+* **New**: 6lbr now has a dedicated [**Mailing List, 6lbr-dev**](http://lists.cetic.be/cgi-bin/mailman/listinfo/6lbr-dev) for general discussions and questions around 6LBR and its development.
+* Code-related comments and bug reports can be submitted in the [**6lbr issue tracker on Github**](https://github.com/cetic/6lbr/issues)
+* We welcome Github pull requests if you would like to contribute to the project. Project maintainers are [Laurent Deru](https://github.com/laurentderu), [Sébastien Dawans](https://github.com/sdawans) and [Mathieu Ocaña](https://github.com/ocanam). Drop us a <a href="mailto:6lbr@cetic.be?subject=6LBR GitHub Request - ">private email</a>
