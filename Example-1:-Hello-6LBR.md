@@ -4,6 +4,8 @@ Our first example is very simple, and will allow to check that your configuratio
 
 ![Example 1](https://github.com/cetic/6lbr/wiki/example1/6lbr-example1-a.png)
 
+In this setup, we assume that the 6LBR is the only IPv6 router on the Ethernet backkbone, and hence we configure our hosts to accept RAs from the 6LBR.
+
 ### Required hardware:
 
 * A RaspberryPi
