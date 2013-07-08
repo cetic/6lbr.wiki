@@ -13,7 +13,7 @@ Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
 
 ### BeagleBone
 
-* **cetic-6lbr-1.0-0_armv7a.ipk**: coming August 1st, 2013
+* **cetic-6lbr-1.1_armv7a.ipk**: coming August 1st, 2013
 * [cetic-6lbr_1.0-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk)
 
 ## Changelog
