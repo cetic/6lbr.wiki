@@ -2,7 +2,7 @@
 
 Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
 
-* 6lbr-1.1: Latest stable release (2013-07)
+* 6lbr-1.1-rc0: 6LBR 1.1 Release Candidate (2013-07)
 * 6lbr-1.0-rc0: Initial 6LBR Release Candidate (2013-02)
 
 ## Packages
@@ -35,4 +35,3 @@ Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
     * node mobility
     * multiple border router tests
     * runs in simulation and real testbeds
-
