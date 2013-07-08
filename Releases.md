@@ -1,3 +1,23 @@
+## Changelog
+
+### V1.0 --> V1.1 Changelog
+
+* Multiple Border Router support
+* Multiple Border Router synchronisation support (Experimental)
+* Cooja support for a native 6LBR process and a virtual WSN
+* RPL and NDP parameters configuration at run-time
+* Full NDP Router and mote support
+* New RplRelay and 6LR modes
+* CSMA and nullmac modes supported by 6LBR and motes
+* Multi DODAG support
+* More examples, more documentation
+* 6LBR regression tests
+* 6LBR performance tests
+    * prefix reconfiguration
+    * node mobility
+    * multiple border router tests
+    * runs in simulation and real testbeds
+
 ## Tags
 
 Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
