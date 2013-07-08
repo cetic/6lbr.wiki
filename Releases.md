@@ -9,6 +9,7 @@ Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
 
 ### RaspberryPi
 
+* [cetic-6lbr-1.1-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-0_armhf.deb)
 * [cetic-6lbr-1.0-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armhf.deb)
 
 ### BeagleBone
