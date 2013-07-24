@@ -14,6 +14,7 @@
     * [Implementation Details](https://github.com/cetic/6lbr/wiki/Implementation-Details)
     * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
     * [Future Work](https://github.com/cetic/6lbr/wiki/Future-work)
+    * [FAQ](https://github.com/cetic/6lbr/wiki/FAQ)
 * Tools
     * [Test Framework](https://github.com/cetic/6lbr/wiki/6LBR-Test-Environment)
     * [NVM Tool](https://github.com/cetic/6lbr/wiki/Nvm-Tool)
