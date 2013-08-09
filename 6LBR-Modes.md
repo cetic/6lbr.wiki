@@ -1,6 +1,16 @@
 ## Modes Overview
 
-6LBR runs in two categories of modes: bridge and router.
+6LBR runs in threee categories of modes: bridge, router and transparent bridge. These two categories are declined into the following modes :
+* Bridge
+ * SmartBridge
+* Router
+ * Router
+ * NDP-Router
+ * 6LR
+ * RPL-Root
+* Transparent Bridge
+ * RPL-Replay
+ * FullTransparentBridge
 
 ### Bridge
 
@@ -10,7 +20,7 @@
 
 [![Router Mode][6]][5]
 
-## The three modes in more detail
+## The seven modes in more detail
 
 ### Smart Bridge Mode
 
@@ -32,19 +42,31 @@ Note: Node mobility across different WSN subnets is supported thanks to the pref
 
 [![Detailed Router Mode][4]][3]
 
-### Transparent Bridge Mode
+### Transparent Bridge Modes
 
-In this mode, the 6LBR acts as a standalone bridge, providing basic switching capabilities. All incoming packets targeting a 802.15.4 interface or incoming multicast packets on the Ethernet interface are forwarded to the WSN segment. Conversely, all incoming packets targeting an Ethernet interface or incoming multicast packets on the 802.15.4 interface are forwarded to the Ethernet segment. The 6LBR has its own address and act as a host.
+In these modes, the 6LBR acts as a standalone bridge, providing basic switching capabilities. All incoming packets targeting a 802.15.4 interface or incoming multicast packets on the Ethernet interface are forwarded to the WSN segment. Conversely, all incoming packets targeting an Ethernet interface or incoming multicast packets on the 802.15.4 interface are forwarded to the Ethernet segment. The 6LBR has its own address and act as a host.
 Source and destination MAC addresses are translated and addresses present in ICMPv6 packets are also translated.
 The transparent Bridge Mode allows you to :
-* aggregate sub-WSN meshes into one global DODAG, managed by an external RPL Root node. This mode requires that RPL filtering is deactivated.
-* bridge a one-hop mesh with an IPv6 network using NDP. This mode requires that NDP filtering is deactivated
-* bridge a statically routed mesh with an IPv6 network.
+* aggregate sub-WSN meshes into one global DODAG, managed by an external RPL Root node (When using RPL-Relay)
+* bridge a one-hop mesh with an IPv6 network using NDP (When using FullTransparentBridge)
+* bridge a statically routed mesh with an IPv6 network (When using FullTransparentBridge)
 * ...
 
 [![Detailed Transparent Bridge Mode][10]][9]
 
 Note that we intentionally omitted labelling the type of control traffic, as both RPL and NDP are mentionned in the possible use cases.
+
+### NDP-Router
+
+To be added
+
+### RPL-Root
+
+To be added
+
+### 6LR
+
+To be added
 
  [1]: images/bridge-mode-highlevel-large.png
  [2]: images/bridge-mode-highlevel-medium.png
