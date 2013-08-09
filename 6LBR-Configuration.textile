@@ -112,12 +112,6 @@ Default value: active
 
 h3. Packet filtering and modification
 
-Bridge mode :
-* *RPL filtering* : active | inactive
-Default value: active
-* *NDP filtering* : active | inactive
-Default value: active
-
 Router mode :
 * *Address rewrite* : active | inactive
 Default value: active
