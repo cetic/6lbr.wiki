@@ -21,5 +21,6 @@
 * Examples
     * [Hello 6LBR!](https://github.com/cetic/6lbr/wiki/Example-1:-Hello-6LBR)
     * [Prefix Propagation](https://github.com/cetic/6lbr/wiki/Example-2:-Prefix-Propagation)
+    * [6LBR & Simulated WSN](https://github.com/cetic/6lbr/wiki/COOJA-Interface)
     * [Multi BR](https://github.com/cetic/6lbr/wiki/Example-3:-Multi-BR)
 
