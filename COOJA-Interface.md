@@ -185,6 +185,7 @@ This will start the uip stack and RPL, so the node will send out DIS messages an
 # Take it to the next level
 
 Congratulations, you have just connected a 6LBR to a virtual WSN!
+But the Princess is in another castle...
 If you are up for it, move on to the Multiple-6LBR COOJA Simulations! (coming soon)
 
 [1]: https://github.com/cetic/6lbr/wiki/images/cooja-example/cooja-10node-a-large.png
