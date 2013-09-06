@@ -175,6 +175,13 @@ This can by done in 2 ways:
 
 If you don't want to have to send `udp start` to each and every mote, there is a compilation option which allows to auto-start the udp process.
 
+To wake up node 12, send
+
+    start6lbr
+
+On its serial port.
+This will start the uip stack and RPL, so the node will send out DIS messages and attempt to attack to a RPL DAG. It will do so when it receives a DIO from one of its neighbors.
+
 # Take it to the next level
 
 Congratulations, you have just connected a 6LBR to a virtual WSN!
