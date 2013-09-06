@@ -153,6 +153,30 @@ in a browser:
 
 [![Webserver][2]][2]
 
+## Poke around
+
+Your simulation is running:
+
+* All motes attach to the DODAG initiated by 6LBR (except node 12 which is still sleeping)
+* You'll see DIOs / DAOs all over the Radiologs
+* The `network` tab in the webinterface will show all known routes in the 6LBR.
+* The `sensors` tab in the webinterface will stay empty, because nodes are not sending any application messages at the moment. 
+
+You can order a mote to start it's UDP Application by sending it the following command on its serial port:
+
+    udp start
+
+This can by done in 2 ways:
+
+* graphically from inside COOJA by right-click the mote --> Show serial port on ...
+* or from outside COOJA (manually in a socket or from a script), by opening the cocrresponding PTY (/dev/pts/xx), which you can discover by parsing COOJA's log (see above).
+
+`udp start` will tell the mote to start sending UDP packets to the sink, containing a message number and the address of it's preferred parent. The Sink will display the DODAG topology in the `sensors` tab based on these messages. This application is mainly for a demo, and does not contain any actual sensor measurements.
+
+If you don't want to have to send `udp start` to each and every mote, there is a compilation option which allows to auto-start the udp process.
+
+# Take it to the next level
+
 Congratulations, you have just connected a 6LBR to a virtual WSN!
 If you are up for it, move on to the Multiple-6LBR COOJA Simulations! (coming soon)
 
