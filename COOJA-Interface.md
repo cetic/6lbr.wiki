@@ -60,8 +60,6 @@ This will perform a few operations for you:
 * compile COOJA plugins which we require ( **serial2pty** , **radiologger-headless**... no need to worry about getting these, the source is already included in the 6LBR repo in tools/cooja/apps/)
 * launch COOJA with the preset_1dag_10nodes.csc template
 
-**known issue**: the step which compiles serial2pty is broken due to a misconfigured line in **tools/cooja/serial2pty/build.xml**. This fix will be included in the next version of 6LBR. For now, make sure the line containing `contiki_base` is set to: `<property name ="contiki_base" value="../../../.." />`
-
 This will open up a COOJA simulation, like the one below:
 
 [![COOJA Simulation with a slip-radio and serial2ptys][1]][1]
