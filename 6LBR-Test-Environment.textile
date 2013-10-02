@@ -47,6 +47,8 @@ make tools</pre>
 <pre>cd test</pre>
 # Build COOJA and dependencies, as root
 <pre>sudo make build-cooja</pre>
+# Use a preset configuration file, and edit it to choose your platform (Linux/MacOS):
+<pre>cp config.cooja.example config.py</pre>
 # Run the Non-Regression Tests
 <pre>sudo make non-regression</pre>
 
