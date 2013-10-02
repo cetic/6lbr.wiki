@@ -55,7 +55,7 @@ h3. Watcher
 Import system information can be monitored by running the watcher.sh script.
 In a seperate console:
 
-    ./watcher.sh
+<pre>./watcher.sh</pre>
 
 h2. Documentation
 
