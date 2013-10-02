@@ -37,7 +37,7 @@ The following parameters contains the identity of the 6LBR and mote used :
 
 h2. Execution
 
-h3. Local 6LBR
+h3. Running COOJA-based 6LBR Non-Regression Tests
 
 # Go to 6LBR source top directory
 # Build 6LBR binaries and test tools
@@ -45,8 +45,10 @@ h3. Local 6LBR
 make tools</pre>
 # Go to test directory
 <pre>cd test</pre>
-# Launch test script as root
-<pre>sudo python2.7 test.py</pre>
+# Build COOJA and dependencies, as root
+<pre>sudo make build-cooja</pre>
+# Run the Non-Regression Tests
+<pre>sudo make non-regression</pre>
 
 h2. Documentation
 
