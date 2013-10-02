@@ -50,6 +50,13 @@ make tools</pre>
 # Run the Non-Regression Tests
 <pre>sudo make non-regression</pre>
 
+h3. Watcher
+
+Import system information can be monitored by running the watcher.sh script.
+In a seperate console:
+
+    ./watcher.sh
+
 h2. Documentation
 
 for now, read the sources (test.py) :)
