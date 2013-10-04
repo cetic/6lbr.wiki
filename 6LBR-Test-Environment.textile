@@ -37,7 +37,7 @@ The following parameters contains the identity of the 6LBR and mote used :
 
 h2. Execution
 
-h3. Local 6LBR
+h3. Running COOJA-based 6LBR Non-Regression Tests
 
 # Go to 6LBR source top directory
 # Build 6LBR binaries and test tools
@@ -45,8 +45,21 @@ h3. Local 6LBR
 make tools</pre>
 # Go to test directory
 <pre>cd test</pre>
-# Launch test script as root
-<pre>sudo python2.7 test.py</pre>
+# Build COOJA and dependencies, as root
+<pre>sudo make build-cooja</pre>
+# Use a preset configuration file, and edit it to choose your platform (Linux/MacOS):
+<pre>cp config.cooja.example config.py</pre>
+# Run the Non-Regression Tests
+<pre>sudo make non-regression</pre>
+
+h3. Watcher
+
+Import system information can be monitored during the test execution by running the watcher.sh script.
+In a seperate console:
+
+<pre>./watcher.sh</pre>
+
+This show which processes are up (6lbr, COOJA, tcpdump...), the status of important interface, route entries and test PC resource utilization.
 
 h2. Documentation
 

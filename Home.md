@@ -47,6 +47,10 @@ These examples will guide you through your first steps with 6LBR. They require o
 * [**Frequently Asked Questions & Troubleshooting Guide**](https://github.com/cetic/6lbr/wiki/FAQ)
 * [**Article en français [FR]**](http://www.cetic.be/6LBR)
 
+## Scientific Publications
+
+* Laurent Deru, Sébastien Dawans, Mathieu Ocaña, Bruno Quoitin and Olivier Bonaventure. [**Redundant Border Routers for Mission-Critical 6LoWPAN Networks**](http://inl.info.ucl.ac.be/system/files/deru13redundant.pdf), in the Proceedings of the Fifth Workshop on Real-World Wireless Sensor Networks, September 2013.
+
 ## Acknowledgements
 
 6LBR is based on previous work:

@@ -7,12 +7,13 @@ The default static configuration file is **/etc/6lbr/6lbr.conf**.
 
 The configuration parameters are :
 
-<pre>MODE=<ROUTER | SMART-BRIDGE | TRANSPARENT-BRIDGE>
+<pre>MODE=<ROUTER | SMART-BRIDGE | RPL-RELAY | FULL-TRANSPARENT-BRIDGE | NDP-ROUTER | 6LR | RPL-ROOT>
 RAW_ETH=<0|1>
 DEV_ETH=<interface>
 DEV_TAP=<TAP ethernet device>
 BRIDGE=<0|1>
 CREATE_BRIDGE=<MANUAL|LAZY|6LBR>
+ETH_JOIN_BRIDGE=<0|1>
 DEV_BRIDGE=<Bridge device>
 DEV_RADIO=<SLIP Radio tty>
 SOCK_RADIO=<addr[:port]>
@@ -55,6 +56,9 @@ If you are using the TAP device, the 6LBR allows you to bridge it with an existi
 ** LAZY : The bridge is created automatically by the 6LBR launch scripts (IFUP) if non existant, but not destroyed by IFDOWN
 ** 6LBR : The bridge is fully handled by 6LBR: the IFUP script creates it if non existant, and IFDOWN destroys it
 * DEV_BRIDGE : Name of the bridge interface to be created
+* ETH_JOIN_BRIDGE : When 6LBR creates the bridge :
+** 0 : Add only DEV_TAP to the bridge
+** 1 : Add DEV_TAP and DEV_ETH to the bridge (Note that the interface will loose its configuration)
 
 Note: TAP bridging is not related to SmartBridge or TransparentBridge 6LBR mode !
 
@@ -107,12 +111,6 @@ Default value: bbbb::1
 Default value: active
 
 h3. Packet filtering and modification
-
-Bridge mode :
-* *RPL filtering* : active | inactive
-Default value: active
-* *NDP filtering* : active | inactive
-Default value: active
 
 Router mode :
 * *Address rewrite* : active | inactive
