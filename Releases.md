@@ -12,12 +12,20 @@
 
 ### V1.1 --> V1.1-1 Changelog
 
-* 6LoWPAN fragmentation bugfixes
-* High throughput bugfixes
-* Read-only mode for webserver
-* Statistics page on webserver
+* Bugfixes
+ * 6LoWPAN fragmentation much more stable
+ * Slip Radio high throughput
+ * and various small bugfixes (see commit log)
+* Webserver
+ * Read-only mode
+ * New statistics page
 * New logging system
-* and various small bugfixes (see commit log)
+ * User configurable levels
+ * Logs timestamp
+ * Log file configuration
+* 6LBR regression tests
+ * Fragmentation test
+ * Prefix switching test
 
 ### V1.0 --> V1.1 Changelog
 
@@ -61,7 +69,7 @@
 
 ### Tags
 
-Existing[**6LBR Tags**](https://github.com/cetic/6lbr/tags):
+Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
 
 * **6lbr-1.1 -1**: 6LBR 1.1-1(2013-10)
 * **6lbr-1.1**: 6LBR 1.1 (2013-07)
