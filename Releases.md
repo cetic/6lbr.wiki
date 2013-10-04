@@ -1,22 +1,12 @@
-## Tags
-
-Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
-
-* **6lbr-1.1-1**: 6LBR 1.1-1(2013-10)
-* **6lbr-1.1**: 6LBR 1.1 (2013-07)
-* **6lbr-1.0**: 6LBR 1.0 (2013-02)
-
-## Packages
+## 6LBR-1.1-1 Packages
 
 ### RaspberryPi
 
-* [cetic-6lbr-1.1-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-0_armhf.deb)
-* [cetic-6lbr-1.0-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armhf.deb)
+* Coming soon
 
 ### BeagleBone
 
-* [cetic-6lbr_1.1-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-0_armv7a.ipk)
-* [cetic-6lbr_1.0-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk)
+* Coming soon
 
 ## Changelog
 
@@ -46,3 +36,31 @@ Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
     * node mobility
     * multiple border router tests
     * runs in simulation and real testbeds
+
+## Older releases
+
+### 6LBR-1.1
+
+#### RaspberryPi
+
+* [cetic-6lbr-1.1-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-0_armhf.deb)
+
+#### BeagleBone
+
+* [cetic-6lbr_1.1-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-0_armv7a.ipk)
+
+### 6LBR-1.0
+
+#### RaspberryPi
+
+* [cetic-6lbr-1.0-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armhf.deb)
+
+#### BeagleBone
+
+* [cetic-6lbr_1.0-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk)
+
+### Existing[**6LBR Tags**](https://github.com/cetic/6lbr/tags):
+
+* **6lbr-1.1 -1**: 6LBR 1.1-1(2013-10)
+* **6lbr-1.1**: 6LBR 1.1 (2013-07)
+* **6lbr-1.0**: 6LBR 1.0 (2013-02)
