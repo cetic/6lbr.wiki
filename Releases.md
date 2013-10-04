@@ -6,7 +6,7 @@
 
 #### BeagleBone
 
-* Coming soon
+* [cetic-6lbr_1.1-1_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armv7a.ipk)
 
 ## Changelog
 
