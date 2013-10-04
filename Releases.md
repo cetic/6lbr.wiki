@@ -1,10 +1,10 @@
-## 6LBR-1.1-1 Packages
+### 6LBR-1.1-1 Packages
 
-### RaspberryPi
+#### RaspberryPi
 
 * Coming soon
 
-### BeagleBone
+#### BeagleBone
 
 * Coming soon
 
@@ -59,7 +59,9 @@
 
 * [cetic-6lbr_1.0-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk)
 
-### Existing[**6LBR Tags**](https://github.com/cetic/6lbr/tags):
+### Tags
+
+Existing[**6LBR Tags**](https://github.com/cetic/6lbr/tags):
 
 * **6lbr-1.1 -1**: 6LBR 1.1-1(2013-10)
 * **6lbr-1.1**: 6LBR 1.1 (2013-07)
