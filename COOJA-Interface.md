@@ -39,6 +39,19 @@ In 6lbr source directory, do the following commands :
     make all_native
     make tools
 
+## Configuration
+
+6LBR in Router mode sends RA with that route inside but by default Linux ignores them for security reasons.
+
+You should either allow RA processing by using the two following commands (recommended):
+
+    sysctl -w net.ipv6.conf.br0.accept_ra=1
+    sysctl -w net.ipv6.conf.br0.accept_ra_rt_info_max_plen=64
+
+or manually add the route :
+
+    route -A inet6 add aaaa::/64 gw bbbb::100
+
 # Getting Started
 
 Navigate to the 'test' folder inside the 6lbr examples directory:
