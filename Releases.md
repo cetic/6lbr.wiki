@@ -2,7 +2,8 @@
 
 Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
 
-* **6lbr-1.1-rc0**: 6LBR 1.1 Release Candidate 0 (2013-07)
+* **6lbr-1.1-1**: 6LBR 1.1-1(2013-10)
+* **6lbr-1.1**: 6LBR 1.1 (2013-07)
 * **6lbr-1.0**: 6LBR 1.0 (2013-02)
 
 ## Packages
@@ -18,6 +19,15 @@ Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
 * [cetic-6lbr_1.0-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk)
 
 ## Changelog
+
+### V1.1 --> V1.1-1 Changelog
+
+* 6LoWPAN fragmentation bugfixes
+* High throughput bugfixes
+* Read-only mode for webserver
+* Statistics page on webserver
+* New logging system
+* and various small bugfixes (see commit log)
 
 ### V1.0 --> V1.1 Changelog
 
