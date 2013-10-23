@@ -38,6 +38,7 @@ These examples will guide you through your first steps with 6LBR. They require o
 
 * [**First Steps: Hello 6LBR!**](wiki/Example-1:-Hello-6LBR)
 * [**Prefix Propagation**](wiki/Example-2:-Prefix-Propagation)
+* [**6LBR & Simulated WSN**](wiki/COOJA-Interface)
 
 ## More Information
 
