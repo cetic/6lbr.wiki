@@ -62,6 +62,8 @@ All the services are logged with 0xFFFFFFFF (-1), which is also the default valu
 
 h3. Other printing macros
 
+...
+
 h3. More information
 
 For more details, please refer to:
