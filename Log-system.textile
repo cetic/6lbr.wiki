@@ -1,3 +1,5 @@
+h2. LOG6LBR_ Macros
+
 6LBR uses its own logging system, different than the one used in Contiki. It is compatible with "*log4cxx*":http://logging.apache.org/log4cxx/.
 
 Throughout the 6LBR source code, macros are used to log information to the 6LBR log files:
@@ -57,6 +59,10 @@ All the services are logged with 0xFFFFFFFF (-1), which is also the default valu
 <pre>
   Log6lbr_Service_ALL = -1,
   Log6lbr_Service_DEFAULT = Log6lbr_Service_ALL</pre>
+
+h2. Other printing macros
+
+h2. More information
 
 For more details, please refer to:
 
