@@ -25,6 +25,7 @@ NVM=<NVM file to use>
 [IFDOWN=<if-down script>]
 [EXTRA_PARAMS=<parameters>]
 [LOG_LEVEL=<number>]
+[LOG_SERVICES=<0xFFFFFFFF>]
 </pre>
 
 h3. Ethernet configuration
@@ -70,7 +71,8 @@ h3. Other
 * IFUP is the script to be called when the Ethernet interface is up, it can be used to do additional configuration, by default it's $LIB_6LBR/6lbr-up
 * IFDOWN is the script to be called when the Ethernet interface is down, it can be used to do additional cleanup, by default it's $LIB_6LBR/6lbr-down
 * EXTRA_PARAMS may be used to transmit extra parameters to 6LBR executable
-* LOG_LEVEL is a number (1 to 12) to specifiy the verbosity of *[[the log system|Log-System]]*.
+* LOG_LEVEL is a number (1 to 12) to specifiy the verbosity of *[[the log system|Log-System]]*
+* LOG_SERVICES is a bitmask to specify the ON/OFF value of *[[the log system|Log-System]]* across the different 6LBR components
 
 h2. NVM data
 
