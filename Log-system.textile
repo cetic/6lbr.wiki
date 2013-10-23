@@ -14,7 +14,7 @@ Throughout the 6LBR source code, macros are used to log information to the 6LBR 
   LOG6LBR_DUMP()
   LOG6LBR_TRACE()</pre>
 
-As opposed to the Contiki PRINTF macros, 6LBR's log system is less optimized for code size than it is for modularity at runtime. By default, all logging information implemented with the above LOG6LBR_ macros are compiled into the 6LBR binary, but their activation is determined at runtime through two parameters passed to 6LBR:
+As opposed to the Contiki PRINTF macros, 6LBR's log system is less optimized for code size than it is for modularity at runtime. By default, all logging information implemented with the above LOG6LBR_ macros are compiled into the 6LBR binary, but their activation is determined at runtime through two parameters passed to 6LBR: *LOG_LEVEL* and *LOG_SERVICES*
 
 * *LOG_LEVEL*: is the level of verbosity. 
 
