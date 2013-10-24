@@ -10,6 +10,10 @@ For a concise overview of 6LBR see,
 * the [**Supported Hardware page**](wiki/Supported-Hardware)
 * a short feature-list: [**6LBR in a Nutshell**](https://github.com/cetic/6lbr/wiki/6LBR-in-a-Nutshell)
 
+## Latest news
+
+**Octobre 2013** : [6LBR version 1.1-1 released](https://github.com/cetic/6lbr/wiki/Releases)
+
 ## Overview
 
 The purpose of the 6LBR is to interconnect a WSN network, based on 802.15.4 and 6LoWPAN, with an existing IPv6 network, based on Ethernet. This connection can be done at several levels of the network stack:
