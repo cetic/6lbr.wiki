@@ -1,6 +1,6 @@
 h3. LOG6LBR_ Macros
 
-6LBR uses its own logging system, different than the one used in Contiki. It is compatible with "*log4cxx*":http://logging.apache.org/log4cxx/.
+6LBR uses its own logging system, different than the one used in Contiki. It is inspired by "*log4cxx*":http://logging.apache.org/log4cxx/.
 
 Throughout the 6LBR source code, macros are used to log information to the 6LBR log files:
 
@@ -16,18 +16,19 @@ Throughout the 6LBR source code, macros are used to log information to the 6LBR 
 
 As opposed to the Contiki PRINTF macros, 6LBR's log system is less optimized for code size than it is for modularity at runtime. By default, all logging information implemented with the above LOG6LBR_ macros are compiled into the 6LBR binary, but their activation is determined at runtime through two parameters passed to 6LBR: *LOG_LEVEL* and *LOG_SERVICES*
 
-* *LOG_LEVEL*: is the level of verbosity. 
+*LOG_LEVEL*: is the level of verbosity. 
 
 The macros are organized in a hiarchical manner, and the LOG_LEVEL value (multiplied by 10) determines upto which level the macros are activated, the least verbose mode being 0:
 
-<pre>  Log6lbr_Level_FATAL = 0,
-  Log6lbr_Level_ERROR = 10,
-  Log6lbr_Level_WARN = 20,
-  Log6lbr_Level_INFO = 30,
-  Log6lbr_Level_DEBUG = 40,
-  Log6lbr_Level_PACKET = 50,
-  Log6lbr_Level_DUMP = 60,
-  Log6lbr_Level_TRACE = 70
+<pre>
+  Log6lbr_Level_FATAL = 0,      // Unrecoverable error detected
+  Log6lbr_Level_ERROR = 10,     // Error detected and handled by 6LBR
+  Log6lbr_Level_WARN = 20,      // Unexpected condition occurred or important information message
+  Log6lbr_Level_INFO = 30,      // Runtime information
+  Log6lbr_Level_DEBUG = 40,     // Debug information
+  Log6lbr_Level_PACKET = 50,    // Trace printed when a packet is sent/received
+  Log6lbr_Level_DUMP = 60,      // Actual packet sent/received
+  Log6lbr_Level_TRACE = 70      // Debug traces at packet level
 </pre>
 
 The maximum value is 127, which garantees full verbosity even if more levels are added.
@@ -37,7 +38,7 @@ The default value is 30, which is enough information for a production 6LBR. In t
   Log6lbr_Level_ALL = 127,
   Log6lbr_Level_DEFAULT = Log6lbr_Level_INFO</pre>
 
-* *LOG_SERVICES*: is a bitmask specifying which modules should activate logging. The different modules and their respective values in the bitmask are (copied directly from the enum in the source code):
+*LOG_SERVICES*: is a bitmask specifying which modules should activate logging. The different modules and their respective values in the bitmask are (copied directly from the enum in the source code):
 
 <pre>
   Log6lbr_Service_GLOBAL    = 0x00000001,
@@ -60,9 +61,52 @@ All the services are logged with 0xFFFFFFFF (-1), which is also the default valu
   Log6lbr_Service_ALL = -1,
   Log6lbr_Service_DEFAULT = Log6lbr_Service_ALL</pre>
 
-h3. Other printing macros
+h3. Log format
 
-...
+6LBR logs have the following format :
+
+<pre>
+TIMESTAMP: LEVEL: MODULE: MESSAGE
+</pre>
+
+* *TIMESTAMP* has the following format : YYYY-MM-DD HH:MM:SS.microsec
+* *LEVEL* is the name of the level of the message
+* *MODULE* is the name of the module logging the message
+* *MESSAGE* is the actual message logged
+
+*List of modules* :
+
+* *6LBR*: Main 6LBR module
+* *ECON*: Main Econotag Module (Econotag only)
+* *NVM*: NVM module
+* *SCMD*: SLIP Radio command handler
+* *ETH*: Ethernet high-level driver
+* *TAP*: Ethernet TAP driver (Native only)
+* *ENC*: ENC28J60 driver (Econotag only)
+* *BR-RDC*: Slip Radio high level driver (Native only)
+* *SLIP*: SLIP driver (Native only)
+* *PF*: Packet filter
+* *6LE*: 6LowPAN Ethernet adaptation layer
+* *RIO*: Route Information module
+* *UDPS*: UDP demo server
+
+h3. Usage
+
+*Printing macros* : 
+
+* LOG_6LBR_&lt;level>( message )
+* LOG6LBR_PRINTF( level, service, message )
+* LOG6LBR_APPEND( level, service, message )
+* LOG6LBR_WRITE( level, service, buffer, size )
+
+* LOG6LBR_&lt;address>( level, address, message )
+* LOG6LBR_&lt;address>_PRINTF( level, address, message )
+
+*Module definition* :
+
+<pre>
+#define LOG6LBR_MODULE "module-id"
+</pre>
 
 h3. More information
 
