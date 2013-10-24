@@ -8,7 +8,9 @@
     * [BeagleBone](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
     * [Linux PC](https://github.com/cetic/6lbr/wiki/Other-Linux-Software-Configuration)
 * 6LBR Documentation
-    * [Configuration Parameters](https://github.com/cetic/6lbr/wiki/6LBR-Configuration)
+    * Configuration Parameters
+    ** 6lbr.conf(https://github.com/cetic/6lbr/wiki/6LBR-Configuration)
+    ** Runtime(https://github.com/cetic/6lbr/wiki/6LBR-RuntimeConfiguration)
     * [Modes of Operation](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
     * [Webserver Overview](https://github.com/cetic/6lbr/wiki/Webserver-Overview)
     * [Implementation Details](https://github.com/cetic/6lbr/wiki/Implementation-Details)
