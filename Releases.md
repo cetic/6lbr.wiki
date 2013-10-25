@@ -6,7 +6,7 @@
 
 #### BeagleBone
 
-* [cetic-6lbr_1.1-1_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armv7a.ipk)
+* Ångström v2012.05 : [cetic-6lbr_1.1-1_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armv7a.ipk)
 
 ## Changelog
 
@@ -55,7 +55,7 @@
 
 #### BeagleBone
 
-* [cetic-6lbr_1.1-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-0_armv7a.ipk)
+* Ångström v2012.05 : [cetic-6lbr_1.1-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-0_armv7a.ipk)
 
 ### 6LBR-1.0
 
@@ -65,7 +65,7 @@
 
 #### BeagleBone
 
-* [cetic-6lbr_1.0-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk)
+* Ångström v2012.05 : [cetic-6lbr_1.0-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk)
 
 ### Tags
 
