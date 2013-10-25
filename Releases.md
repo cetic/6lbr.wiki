@@ -2,11 +2,11 @@
 
 #### RaspberryPi
 
-* [cetic-6lbr-1.1-1_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armhf.deb)
+* [**cetic-6lbr-1.1-1_armhf.deb**](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armhf.deb)
 
 #### BeagleBone
 
-* Ångström v2012.05 : [cetic-6lbr_1.1-1_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armv7a.ipk)
+* Ångström v2012.05 : [**cetic-6lbr_1.1-1_armv7a.ipk**](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armv7a.ipk)
 
 ## Changelog
 
