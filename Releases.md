@@ -2,7 +2,7 @@
 
 #### RaspberryPi
 
-* Coming soon
+* [cetic-6lbr-1.1-1_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armhf.deb)
 
 #### BeagleBone
 
