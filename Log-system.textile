@@ -114,4 +114,4 @@ For more details, please refer to:
 
 * "*/examples/6lbr/6lbr/log-6lbr.c*":https://github.com/cetic/6lbr/blob/master/examples/6lbr/6lbr/log-6lbr.c
 * "*/examples/6lbr/6lbr/log-6lbr.h*":https://github.com/cetic/6lbr/blob/master/examples/6lbr/6lbr/log-6lbr.h
-* *[[The 6LBR configuration page|6LBR-Configuration]]* for information on how to pass arguments to 6LBR
+* *[[The 6LBR configuration page|6LBR-Configuration-file]]* for information on how to pass arguments to 6LBR
