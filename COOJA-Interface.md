@@ -39,19 +39,6 @@ In 6lbr source directory, do the following commands :
     make all_native
     make tools
 
-## Configuration
-
-6LBR in Router mode sends RA with that route inside but by default Linux ignores them for security reasons.
-
-You should either allow RA processing by using the two following commands (recommended):
-
-    sysctl -w net.ipv6.conf.br0.accept_ra=1
-    sysctl -w net.ipv6.conf.br0.accept_ra_rt_info_max_plen=64
-
-or manually add the route :
-
-    route -A inet6 add aaaa::/64 gw bbbb::100
-
 # Getting Started
 
 Navigate to the 'test' folder inside the 6lbr examples directory:
@@ -123,13 +110,28 @@ As you can see, it calls the 6LBR launch script with a **cooja-1-router.conf** c
     BIN_6LBR=../bin
     IFUP=../package/usr/lib/6lbr/6lbr-ifup
     IFDOWN=../package/usr/lib/6lbr/6lbr-ifdown
+    LOG_6LBR_OUT=-
+    LOG_6LBR_ERR=-
 
-If all goes well, you should see the 6LBR init trace in the console, ending with a repetition of:
+The last two lines forces the 6LBR output to standard output, the console it was launched from. Otherwise, the logs are generated in /var/log/6lbr.log. If all goes well, you should see the 6LBR init trace in the console, ending with a repetition of:
 
     Fetching MAC address
     Fetching MAC address
 
 6LBR gets its 802.15.4 MAC address from its attached slip-radio. It's not getting any response for now, as this slip-radio is node #1 in the COOJA simulation, and we haven't yet pressed 'start' in COOJA (at least, you shouldn't have if you have been following these instructions).
+
+## Extra Configuration
+
+6LBR in Router mode sends RA with that route inside but by default Linux ignores them for security reasons.
+
+You should either allow RA processing by using the two following commands (recommended):
+
+    sysctl -w net.ipv6.conf.br0.accept_ra=1
+    sysctl -w net.ipv6.conf.br0.accept_ra_rt_info_max_plen=64
+
+or manually add the route :
+
+    route -A inet6 add aaaa::/64 gw bbbb::100
 
 ## Start the simulation
 
