@@ -10,7 +10,41 @@
 
 ## Changelog
 
-### V1.1 --> V1.1-1 Changelog
+### V1.1.1 --> V1.2 Changelog
+
+* Reliability
+  * Detect slip packet loss
+  * Log slip errors
+  * Prevent corruption of pending packets
+  * Add queue fairness for output queue
+  * Add user configurable application watchdog
+* Administration
+  * New administration page in webserver to restart/reboot/halt 6LBR
+  * Remote log viewing
+  * Improved mote type detection in webserver
+  * Split up ifup/ifdown scripts and allow user defined scripts
+* 6lbr-demo
+  * Generic COAP resource library
+    * Content-type selection (plain text, xml and json)
+    * Allow all resources to be periodic or event observable
+  * Add COAP server in 6lbr-demo based on IPSO profile
+    * Device info : version, uptime, battery level
+    * Sensors : light, temperature, humidity, button
+    * Actuators : leds
+  * Allow modification of RF channel on make command line
+  * 6lbr-demo includes COAP instead of webserver by default
+* Foren6
+  * Command to force child to resend their DIO or DAO
+* Bugfixes
+  * Drop packet sent to self
+  * Default/peer is router disabled by default
+  * Store DODAG version after global repair
+  * Set TCP MSS size to UIP buffer size
+  * Fix RPL Root glitch
+  * Ignore other DODAGs when RPL Root
+  * Fix UDP statistics
+
+### V1.1 --> V1.1.1 Changelog
 
 * Bugfixes
  * 6LoWPAN fragmentation much more stable
