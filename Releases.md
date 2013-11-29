@@ -13,11 +13,11 @@
 ### V1.1.1 --> V1.2 Changelog
 
 * Reliability
-  * Detect slip packet loss
-  * Log slip errors
+  * Detect slip packet loss to avoid queue exhaustion
   * Prevent corruption of pending packets
-  * Add queue fairness for output queue
-  * Add user configurable application watchdog
+  * Add queue fairness to avoid high throughput traffic to monopolize 6LBR
+  * Add user configurable application watchdog to restart 6LBR when it hangs
+  * Log slip errors
 * Administration
   * New administration page in webserver to restart/reboot/halt 6LBR
   * Remote log viewing
@@ -34,8 +34,8 @@
     * Actuators : leds
   * Allow modification of RF channel on make command line
   * 6lbr-demo includes COAP instead of webserver by default
-* Foren6
-  * Command to force child to resend their DIO or DAO
+* Foren6 support
+  * Add commands to force child to resend their DIO or DAO
 * Bugfixes
   * Drop packet sent to self
   * Default/peer is router disabled by default
@@ -44,6 +44,7 @@
   * Fix RPL Root glitch
   * Ignore other DODAGs when RPL Root
   * Fix UDP statistics
+  * ...
 
 ### V1.1 --> V1.1.1 Changelog
 
