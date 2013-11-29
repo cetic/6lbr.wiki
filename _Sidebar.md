@@ -13,6 +13,7 @@
         * [Runtime](https://github.com/cetic/6lbr/wiki/6LBR-Runtime-Configuration)
     * [Modes of Operation](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
     * [Webserver Overview](https://github.com/cetic/6lbr/wiki/Webserver-Overview)
+    * [COAP resources](https://github.com/cetic/6lbr/wiki/Coap-Resources)
     * [Implementation Details](https://github.com/cetic/6lbr/wiki/Implementation-Details)
     * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
     * [Future Work](https://github.com/cetic/6lbr/wiki/Future-work)
@@ -25,4 +26,5 @@
     * [Prefix Propagation](https://github.com/cetic/6lbr/wiki/Example-2:-Prefix-Propagation)
     * [6LBR & Simulated WSN](https://github.com/cetic/6lbr/wiki/COOJA-Interface)
     * [Multi BR](https://github.com/cetic/6lbr/wiki/Example-3:-Multi-BR)
+    * [COAP Server](https://github.com/cetic/6lbr/wiki/Example-4:-Coap-Server)
 
