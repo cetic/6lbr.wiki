@@ -35,7 +35,7 @@
   * Allow modification of RF channel on make command line
   * 6lbr-demo includes COAP instead of webserver by default
 * Foren6 support
-  * Add commands to force child to resend their DIO or DAO
+  * Add commands to force children to resend their DIO or DAO
 * Bugfixes
   * Drop packet sent to self
   * Default/peer is router disabled by default
