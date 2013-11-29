@@ -1,0 +1,59 @@
+h3. Resource definition
+
+Todo
+
+h3. Formatting
+
+The COAP resources library provide three content type :
+* text/plain
+* application/xml
+* application/json
+
+Switching from one to another is done transparently in the project-conf.h file.
+
+The following macro are provided to automatically format your resources :
+
+* Todo
+
+h3. Examples
+
+The following code will instanciate a periodic resource, giving the solar light level with a period of 30 seconds.
+
+<pre>
+REST_PERIODIC_RESOURCE(light_solar,
+    30,
+    "sen/solar",
+    "core.s",
+    "ucum:lx",
+    REST_FORMAT_ONE_INT("solar", light_sensor.value(LIGHT_SENSOR_TOTAL_SOLAR)))
+</pre>
+
+In coap-server.c, you must add the definition of the resource :
+
+<pre>
+extern periodic_resource_t periodic_resource_light_solar;
+</pre>
+
+And add the initialization of the sensor and the resource :
+
+<pre>
+  SENSORS_ACTIVATE(light_sensor);
+  rest_activate_periodic_resource(&periodic_resource_light_solar);
+</pre>
+
+h3. COAP server
+
+6lbr-demo includes a coap-server instanciating the following resources :
+* Device info :
+  ** version
+  ** uptime
+  ** battery level
+* Sensors :
+  ** light
+  ** temperature
+  ** humidity
+  ** button
+* Actuators :
+  ** leds
+
+See "Example 4: COAP Server":https://github.com/cetic/6lbr/wiki/Example-4:-Coap-Server
