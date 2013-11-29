@@ -1,12 +1,12 @@
-### 6LBR-1.1-1 Packages
+### 6LBR-1.2 Packages
 
 #### RaspberryPi
 
-* [**cetic-6lbr-1.1-1_armhf.deb**](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armhf.deb)
+* Coming soon
 
 #### BeagleBone
 
-* Ångström v2012.05 : [**cetic-6lbr_1.1-1_armv7a.ipk**](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armv7a.ipk)
+* Coming soon
 
 ## Changelog
 
@@ -81,6 +81,16 @@
 
 ## Older releases
 
+### 6LBR-1.1.1
+
+#### RaspberryPi
+
+* [**cetic-6lbr-1.1-1_armhf.deb**](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armhf.deb)
+
+#### BeagleBone
+
+* Ångström v2012.05 : [**cetic-6lbr_1.1-1_armv7a.ipk**](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armv7a.ipk)
+
 ### 6LBR-1.1
 
 #### RaspberryPi
@@ -105,6 +115,7 @@
 
 Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
 
-* **6lbr-1.1 -1**: 6LBR 1.1-1(2013-10)
+* **6lbr-1.2**: 6LBR 1.2(2013-11)
+* **6lbr-1.1 -1**: 6LBR 1.1.1(2013-10)
 * **6lbr-1.1**: 6LBR 1.1 (2013-07)
 * **6lbr-1.0**: 6LBR 1.0 (2013-02)
