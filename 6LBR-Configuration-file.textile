@@ -10,6 +10,7 @@ RAW_ETH=<0|1>
 DEV_ETH=<interface>
 [RAW_ETH_FCS=<0|1>]
 DEV_TAP=<TAP ethernet device>
+DEV_TAP_MAC=<TAP interface mac address>
 BRIDGE=<0|1>
 CREATE_BRIDGE=<MANUAL|LAZY|6LBR>
 ETH_JOIN_BRIDGE=<0|1>
@@ -21,6 +22,7 @@ NVM=<NVM file to use>
 [LIB_6LBR=<path to 6lbr installation>]
 [WWW_6LBR=<path to www top directory>]
 [BIN_6LBR=<path to 6lbr binaries>]
+[ETC_6LBR=<path to 6lbr configuration and start up/shutdown scripts>]
 [IFUP=<if-up script>]
 [IFDOWN=<if-down script>]
 [LOG_6LBR=<path to 6LBR log files>]
@@ -28,6 +30,8 @@ NVM=<NVM file to use>
 [LOG_6LBR_ERR=<6LBR error file>]
 [LOG_LEVEL=<number>]
 [LOG_SERVICES=<0xFFFFFFFF>]
+[WATCHDOG_INTERVAL=<seconds>]
+[WATCHDOG_FILE=<watchdog timestamp file>]
 [STOP_AFTER_CRASH=<0|1>]
 [EXTRA_PARAMS=<parameters>]
 </pre>
@@ -78,14 +82,23 @@ h3. Logging
 
 h3. Installation
 
-* *NVM* is the name of the file used to store the persistent configuration, in NVM format
+* *NVM* is the name of the file used to store the persistent configuration, in NVM format, by default $ETC_6LBR/nvm.dat
 * *LIB_6LBR* is the top directory of the 6LBR installation, by default /usr/lib/6lbr
 * *IFUP* is the script to be called when the Ethernet interface is up, it can be used to do additional configuration, by default it's $LIB_6LBR/6lbr-up
 * *IFDOWN* is the script to be called when the Ethernet interface is down, it can be used to do additional cleanup, by default it's $LIB_6LBR/6lbr-down
 * *WWW_6LBR* is the top directory of the webserver root directory, by default $LIB_6LBR/www
 * *BIN_6LBR* is the top directory of the 6LBR binaries, by default $LIB_6LBR/bin
+* *ETC_6LBR* is the top directory of the 6LBR configuration files and start up/shutdown scripts, by default /etc/6lbr
+
+h3. Watchdog
+
+6LBR has an application watchdog that check if 6LBR is not hanging. Periodically, 6LBR will update a timestamp file; the application watchdog monitor this file and if it has not been updated since three times the configured interval then 6LBR is restarted.
+* *WATCHDOG_INTERVAL* is the interval between two updates of the watchdog timestamp file, by default it is 60 seconds
+* *WATCHDOG_FILE* is the timestamp file of the watchdog, by default it is /var/log/6lbr.timestamp
+* *STOP_AFTER_CRASH* control the behaviour of the 6LBR run script; when set to 0, 6LBR is restarted even after an abnormal exit.
 
 h3. Other
 
-* *STOP_AFTER_CRASH* control the behaviour of the 6LBR run script; when set to 0, 6LBR is restarted even after an abnormal exit.
+* *IP_CONFIG_FILE* contains the file in which 6LBR writes the global address of its Ethernet interface, by default it is not activated.
+* *DEV_TAP_MAC* contains the mac address of the TAP interface, by default it is 02:a:b:c:d:e. Set it to '-' to use the generated mac address instead.
 * *EXTRA_PARAMS* may be used to transmit extra parameters to 6LBR executable
