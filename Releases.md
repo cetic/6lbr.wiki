@@ -25,9 +25,10 @@
   * Split up ifup/ifdown scripts and allow user defined scripts
 * 6lbr-demo
   * Generic COAP resource library
+    * Generic resource instanciation
     * Content-type selection (plain text, xml and json)
     * Allow all resources to be periodic or event observable
-  * Add COAP server in 6lbr-demo based on IPSO profile
+  * Add COAP server in 6lbr-demo based on IPSO Application profile
     * Device info : version, uptime, battery level
     * Sensors : light, temperature, humidity, button
     * Actuators : leds
