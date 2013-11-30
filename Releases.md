@@ -2,11 +2,11 @@
 
 #### RaspberryPi
 
-* Coming soon
+* [cetic-6lbr-1.2-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.2-0_armhf.deb)
 
 #### BeagleBone
 
-* Coming soon
+* Ångström v2012.05 : [cetic-6lbr_1.2-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.2-0_armv7a.ipk)
 
 ## Changelog
 
