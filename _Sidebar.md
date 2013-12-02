@@ -20,10 +20,11 @@
         * [Configuration](https://github.com/cetic/6lbr/wiki/Webserver-Config)
         * [Statistics](https://github.com/cetic/6lbr/wiki/Webserver-Statistics)
         * [Administration](https://github.com/cetic/6lbr/wiki/Webserver-Admin)
-    * [COAP resources](https://github.com/cetic/6lbr/wiki/Coap-Resources)
-    * [Implementation Details](https://github.com/cetic/6lbr/wiki/Implementation-Details)
-    * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
-    * [Future Work](https://github.com/cetic/6lbr/wiki/Future-work)
+    * Development
+        * [Implementation Details](https://github.com/cetic/6lbr/wiki/Implementation-Details)
+        * [COAP resources](https://github.com/cetic/6lbr/wiki/Coap-Resources)
+        * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
+        * [Future Work](https://github.com/cetic/6lbr/wiki/Future-work)
     * [FAQ](https://github.com/cetic/6lbr/wiki/FAQ)
 * Tools
     * [Test Framework](https://github.com/cetic/6lbr/wiki/6LBR-Test-Environment)
