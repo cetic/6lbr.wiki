@@ -21,7 +21,9 @@
         * [Statistics](https://github.com/cetic/6lbr/wiki/Webserver-Statistics)
         * [Administration](https://github.com/cetic/6lbr/wiki/Webserver-Admin)
     * Development
-        * [Implementation Details](https://github.com/cetic/6lbr/wiki/Implementation-Details)
+        * [Packet filter](https://github.com/cetic/6lbr/wiki/Packet-Filter)
+        * [ND Proxy](https://github.com/cetic/6lbr/wiki/Nd-Proxy)
+        * [Prefix Management](https://github.com/cetic/6lbr/wiki/Prefix-Management)
         * [COAP resources](https://github.com/cetic/6lbr/wiki/Coap-Resources)
         * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
         * [Future Work](https://github.com/cetic/6lbr/wiki/Future-work)
