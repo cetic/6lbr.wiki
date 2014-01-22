@@ -52,7 +52,7 @@ If you prefer to follow the latest updates rather then use the packages, you can
 1. On your RPi, obtain the latest version of 6LBR:
 
 <pre>apt-get update
-apt-get install git
+apt-get install git libncurses-dev
 git clone https://github.com/cetic/6lbr
 cd 6lbr/examples/6lbr
 git checkout -b develop origin/develop #optional, if you want bleeding edge version (danger)</pre>
