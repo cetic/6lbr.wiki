@@ -1,14 +1,24 @@
-### 6LBR-1.2 Packages
+### 6LBR-1.2.2 Packages
 
 #### RaspberryPi
 
-* [cetic-6lbr-1.2-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.2-0_armhf.deb)
+* Coming soon
 
 #### BeagleBone
 
-* Ångström v2012.05 : [cetic-6lbr_1.2-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.2-0_armv7a.ipk)
+* Ångström v2012.05 : Coming soon
 
 ## Changelog
+
+### V1.2 --> V1.2.2 Changelog
+
+* Bugfixes
+  * Make install now works again
+  * LIB_6LBR default value corrected
+  * 6lbr-demo builds successfully on Econotag
+* 6LBR-Demo
+  * Add DTLS Echo server
+  * MSP430 20 Bits support
 
 ### V1.1.1 --> V1.2 Changelog
 
@@ -83,6 +93,13 @@
 
 ## Older releases
 
+#### RaspberryPi
+
+* [cetic-6lbr-1.2-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.2-0_armhf.deb)
+
+#### BeagleBone
+
+* Ångström v2012.05 : [cetic-6lbr_1.2-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.2-0_armv7a.ipk)
 ### 6LBR-1.1.1
 
 #### RaspberryPi
