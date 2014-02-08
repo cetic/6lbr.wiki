@@ -1,6 +1,6 @@
 ### TinyDTLS
 
-6LBR includes a modified version of TinyDTLS validated on the following platforms :
+6LBR includes a modified version of [**TinyDTLS**](http://tinydtls.sourceforge.net/) validated on the following platforms :
 * Native
 * Econotag
 * WisMote
