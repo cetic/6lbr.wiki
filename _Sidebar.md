@@ -10,7 +10,7 @@
 * 6LBR Documentation
     * Configuration
         * [6lbr.conf](https://github.com/cetic/6lbr/wiki/6LBR-Configuration-file)
-        * [Runtime](https://github.com/cetic/6lbr/wiki/6LBR-Runtime-Configuration)
+        * [Runtime configuration](https://github.com/cetic/6lbr/wiki/6LBR-Runtime-Configuration)
         * [Modes of Operation](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
         * [Node config](https://github.com/cetic/6lbr/wiki/6LBR-Node-Config)
     * Deployment
