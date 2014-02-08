@@ -1,19 +1,73 @@
 h3. Resource definition
 
-Todo
+Resources are easily defined using predefined macros that take care of all the boilerplate code.
+For each resources, you simply have to define its name, path, interface description, resource type and the actual code to provide the data.
+For periodic resources you have to also provides the period. For actuator, you have to provide the callback function performing the action.
+
+Path, interface description and resource type can be freely chosen or may follow IPSO profile and CoAP Interface recommendations, see **"IPSO Profile":https://github.com/cetic/6lbr/wiki/Ipso-Profile**.
+
+h4. Simple resource :
+
+<pre>REST_RESOURCE(resource_name, ignore, resource_path, resource_if, resource_type, format)</pre>
+
+h4. Periodic resource :
+
+<pre>REST_PERIODIC_RESOURCE(resource_name, resource_period, resource_path, resource_if, resource_type, format)</pre>
+
+h4. Event resource :
+
+<pre>REST_EVENT_RESOURCE(resource_name, ignore, resource_path, resource_if, resource_type, format)</pre>
+
+h4. Actuator resource :
+
+<pre>REST_ACTUATOR(resource_name, ignore, resource_path, resource_if, resource_type, format, actuator)</pre>
 
 h3. Formatting
 
-The COAP resources library provide three content type :
+The COAP resources library provides macros to convert resource data into the required format according to the defined content-type (see next chapter) :
+
+h4. Simple integer
+
+These macros take the resource name as first parameter and the resource value as second parameter
+
+<pre>
+REST_FORMAT_ONE_INT(resource_name, resource_value)
+REST_FORMAT_ONE_UINT(resource_name, resource_value)
+REST_FORMAT_ONE_LONG(resource_name, resource_value)
+REST_FORMAT_ONE_ULONG(resource_name, resource_value)
+</pre>
+
+h4. Decimal value
+
+This macro takes the resource name as first parameter, then the raw value of the resource, then two macros or function converting the raw value into its integer part and decimal part.
+
+<pre>REST_FORMAT_ONE_DECIMAL(resource_name, sensor_value, resource_value_int, resource_value_float)</pre>
+
+h4. Simple string
+
+This macros takes the resource name as first parameter and the resource value as second parameter
+<pre>REST_FORMAT_ONE_STR(resource_name, sensor_value)</pre>
+
+h4. Two simple integer
+
+This macros takes the meta resource name as first parameter, then the first resource name and value as second and third parameters, and the second resource name and value as fourth and fifth parameters
+
+<pre>REST_FORMAT_TWO_INT(resource_name, sensor_a_name, sensor_a_value, sensor_b_name, sensor_b_value)</pre>
+
+h3. Content-type
+
+The COAP resources library provides three content/type :
 * text/plain
 * application/xml
 * application/json
 
-Switching from one to another is done transparently in the project-conf.h file.
+Switching from one to another is done transparently in the project-conf.h file. The following macro are provided to automatically format your resources :
 
-The following macro are provided to automatically format your resources :
-
-* Todo
+<pre>
+REST_TYPE_TEXT_PLAIN
+REST_TYPE_APPLICATION_XML
+REST_TYPE_APPLICATION_JSON
+</pre>
 
 h3. Examples
 
@@ -56,4 +110,4 @@ h3. COAP server
 * Actuators :
   ** leds
 
-See "Example 4: COAP Server":https://github.com/cetic/6lbr/wiki/Example-4:-Coap-Server
+It uses configuration macros to easily enable/disable and configure theses resources without modifying the code. See "Example 4: COAP Server":https://github.com/cetic/6lbr/wiki/Example-4:-Coap-Server
