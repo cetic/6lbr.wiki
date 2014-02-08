@@ -3,7 +3,7 @@ The ND proxy functionality is based on "RFC4389":http://tools.ietf.org/html/rfc4
 * Incoming PIO (Prefix Information Option) in RA is extracted and used to configure the DODAG prefix
 * Incoming RIO (Route Information Option) in RA are extracted and stored in the 6LBR routing table
 * Incoming NS targeting a WSN node are handled by the ND Proxy : If there is an existing entry for the WSN node in the routing table, the ND Proxy will send back a NA
-* NS/NA proxy basé sur les DAO et No-Path DAO
+* NS/NA proxy based on RPL DAO and No-Path DAO
 
 |_. NDP Feature|_.ND Proxy implementation|
 |Router discovery|Standard Router Solicitation messages are sent by the 6LBR|
