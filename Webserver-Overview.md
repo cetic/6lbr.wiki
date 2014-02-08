@@ -40,23 +40,10 @@ This page shows general information on the currently running 6LBR and informatio
 
 [![Information Page][6]][6]
 
-### Network Page
-
-The network page is similar to the original Contiki Border Router example. A list of 1-hop neighbors is shown, as well as all the known destinations and the routes to reach each one.
-
-[![Network Page][7]][7]
-
-### RPL Page
-
-In Router and SmartBridge modes, the Border Router maintains a RPL DAG. Information on that DAG is shown in the RPL page.
-
-[![RPL Page][8]][8]
-
 [1]: https://github.com/cetic/6lbr/wiki/images/webserver/1.1/smartbridge-network.png
 [2]: https://github.com/cetic/6lbr/wiki/images/webserver/1.1/router-network.png
 [3]: https://github.com/cetic/6lbr/wiki/images/webserver/1.1/router-ra-daemon.png
 [4]: https://github.com/cetic/6lbr/wiki/images/webserver/1.1/rpl-configuration.png
 [5]: https://github.com/cetic/6lbr/wiki/images/webserver/1.1/router-filter.png
 [6]: https://github.com/cetic/6lbr/wiki/images/webserver/Info.png
-[7]: https://github.com/cetic/6lbr/wiki/images/webserver/Network-multi.png
-[8]: https://github.com/cetic/6lbr/wiki/images/webserver/RPL.png
+
