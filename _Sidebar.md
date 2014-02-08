@@ -11,9 +11,11 @@
     * Configuration
         * [6lbr.conf](https://github.com/cetic/6lbr/wiki/6LBR-Configuration-file)
         * [Runtime](https://github.com/cetic/6lbr/wiki/6LBR-Runtime-Configuration)
-        * [Connecting to 6LBR](https://github.com/cetic/6lbr/wiki/6LBR-Connection)
         * [Modes of Operation](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
         * [Node config](https://github.com/cetic/6lbr/wiki/6LBR-Node-Config)
+    * Deployment
+        * [Connecting to 6LBR](https://github.com/cetic/6lbr/wiki/6LBR-Connection)
+        * [Connecting 6LBR to the Internet](https://github.com/cetic/6lbr/wiki/6LBR-Internet)
     * Webserver
         * [Overview](https://github.com/cetic/6lbr/wiki/Webserver-Overview)
         * [Sensors](https://github.com/cetic/6lbr/wiki/Webserver-Sensors)
