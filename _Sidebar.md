@@ -25,6 +25,7 @@
         * [ND Proxy](https://github.com/cetic/6lbr/wiki/Nd-Proxy)
         * [Prefix Management](https://github.com/cetic/6lbr/wiki/Prefix-Management)
         * [COAP resources](https://github.com/cetic/6lbr/wiki/Coap-Resources)
+        * [DTLS](https://github.com/cetic/6lbr/wiki/Dtls)
         * [Logging system](https://github.com/cetic/6lbr/wiki/Log-system)
         * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
         * [Future Work](https://github.com/cetic/6lbr/wiki/Future-work)
@@ -37,5 +38,8 @@
     * [Prefix Propagation](https://github.com/cetic/6lbr/wiki/Example-2:-Prefix-Propagation)
     * [6LBR & Simulated WSN](https://github.com/cetic/6lbr/wiki/COOJA-Interface)
     * [Multi BR](https://github.com/cetic/6lbr/wiki/Example-3:-Multi-BR)
+    * [Simple UDP CLient](https://github.com/cetic/6lbr/wiki/Example-:-Udp-client)
+    * [DTLS Echo](https://github.com/cetic/6lbr/wiki/Example-:-Dtls-Echo)
     * [COAP Server](https://github.com/cetic/6lbr/wiki/Example-4:-Coap-Server)
+    * [DTLS-COAP Server](https://github.com/cetic/6lbr/wiki/Example-:-Dtls-Coap-Server)
 
