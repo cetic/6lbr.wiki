@@ -8,5 +8,7 @@ The Sensors page list all the detected sensors. For each of them it displays :
 
 It also displays a graphical view of the RPL topology for the WSN formed by the Border Router RPL root inferred using the preferred parent information from udp-client.
 
+See the [**simple UDP example**](https://github.com/cetic/6lbr/wiki/Example-:-Udp-client) for more information on how to setup the udp-client.
+
 ![](https://github.com/cetic/6lbr/wiki/images/webserver/Sensors-multi.png)
 
