@@ -14,7 +14,7 @@ Reset the node</pre>
 
 h3. How to build the test client
 
-Once done, you could for example use Californium-0.13.7 cf-client example to test the CoAP server. Download Californium, extract it and go in run directory. There create Californium.properties to set up the pre-shared key :
+Once done, you could for example use Californium-0.13.7 cf-client example to test the CoAP server. Download Californium, extract it and go in run directory. There create Californium.properties to set up the identity hint to use :
 
 <pre>PSK_Identity=Client_identity</pre>
 
