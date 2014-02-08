@@ -1,4 +1,4 @@
-### 6LBR-1.2.2 Packages
+### 6LBR-1.3.0 Packages
 
 #### RaspberryPi
 
@@ -9,6 +9,27 @@
 * Ångström v2012.05 : Coming soon
 
 ## Changelog
+
+### V1.2.2 --> V1.3 Changelog
+
+* Features
+  * Contiki 2.7 merge
+  * TinyDTLS integration
+  * DTLS for CoAP
+  * Compilation-time logger
+  * Node config
+* RPL
+  * Proper handling of forwarding errors
+  * Proper handling or rank errors
+  * Hop-by-hop option for UDP traffic
+* Reliability
+  * Increase Telos UART buffers for slip-radio
+  * Use interrupt transmit for Telos slip-radio
+* 6lbr-Demo
+  * DTLS-CoAP server
+* Bugfixes
+  * Better support for slip-radio on Econotag
+  * Display sensors in Sensors page even without udp-client
 
 ### V1.2 --> V1.2.2 Changelog
 
