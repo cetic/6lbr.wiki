@@ -52,12 +52,6 @@ In Router and SmartBridge modes, the Border Router maintains a RPL DAG. Informat
 
 [![RPL Page][8]][8]
 
-### Sensors Page
-
-The sensors page offers a graphical view of the RPL topology for the WSN formed by the Border Router RPL root. This is available for the Router and SmartBridge modes. The information necessary to reconstruct the DAG is sent periodically by each node to the sink by UDP, using the sky-websense demo application in the **/examples/6lbr-demo/** folder. See the [**Hello 6LBR! example**](https://github.com/cetic/6lbr/wiki/Example-1:-Hello-6LBR!) for more information on how to accomplish this.
-
-[![Sensors Page][9]][9]
-
 [1]: https://github.com/cetic/6lbr/wiki/images/webserver/1.1/smartbridge-network.png
 [2]: https://github.com/cetic/6lbr/wiki/images/webserver/1.1/router-network.png
 [3]: https://github.com/cetic/6lbr/wiki/images/webserver/1.1/router-ra-daemon.png
@@ -66,4 +60,3 @@ The sensors page offers a graphical view of the RPL topology for the WSN formed 
 [6]: https://github.com/cetic/6lbr/wiki/images/webserver/Info.png
 [7]: https://github.com/cetic/6lbr/wiki/images/webserver/Network-multi.png
 [8]: https://github.com/cetic/6lbr/wiki/images/webserver/RPL.png
-[9]: https://github.com/cetic/6lbr/wiki/images/webserver/Sensors-multi.png
