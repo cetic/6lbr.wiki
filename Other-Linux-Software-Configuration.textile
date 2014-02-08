@@ -22,6 +22,6 @@ h3. Installation and configuration
 
 # Install it directly (as root)
 <pre>make install</pre>
-# Update the configuration files as needed. The **/etc/6lbr** folder will contain a list of sample configuration files. Take the one closest to your setup, rename it to **6lbr.conf**, and tweak its settings *[[using the documentation as reference|6LBR-Configuration]]*.
+# Update the configuration files as needed. The **/etc/6lbr** folder will contain a list of sample configuration files. Take the one closest to your setup, rename it to **6lbr.conf**, and tweak its settings *[[using the documentation as reference|6LBR-Configuration-file]]*.
 # Start the daemon
 <pre>/etc/init.d/6lbr start</pre>
