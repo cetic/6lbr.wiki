@@ -14,11 +14,15 @@ Reset the node</pre>
 
 h3. How to build the test client
 
-Once done, you could for example use Californium cf-client example to test the CoAP server. Download Californium, extract it and go in run directory. There create Californium.properties to set up the pre-shared key :
+Once done, you could for example use Californium-0.13.7 cf-client example to test the CoAP server. Download Californium, extract it and go in run directory. There create Californium.properties to set up the pre-shared key :
 
 <pre>PSK_Identity=Client_identity</pre>
 
-If you have modified the pre-shared key, you have to update it in Californium : in Handshaker.java update it in sharedKeys map.
+If you have modified the pre-shared key or using a later version of Californium/Scandium, you have to update it in the sharedKeys map present in Handshaker.java. Add or update the following line with your pre-shared key :
+
+<pre>sharedKeys.put("Client_identity", new byte[] { 0x73, 0x65, 0x63, 0x72, 0x65, 0x74, 0x50, 0x53, 0x4b });</pre>
+
+
 
 h3. How to tests
 
