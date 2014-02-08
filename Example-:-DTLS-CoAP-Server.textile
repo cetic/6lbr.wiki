@@ -1,0 +1,36 @@
+6LBR CoAP library has introduced a generic transport layer in er-coap, allowing to use other transport protocols than UDP. In this example we will show how to replace it with DTLS and communicate from a PC to a node using CoAP over DTLS.
+
+h3. How to build the node
+
+In examples/6lbr-demo :
+
+<pre>make TARGET=wismote WITH_TINYDTLS=1 WITH_COAPSERVER=1 WITH_DTLS_COAP=1</pre>
+
+Upload the firmware to the node :
+
+<pre>Set the node in bootloader mode 
+msp430-bsl5-uart -p /dev/ttyUSB0 --parity-none --erase=0x8000-0x3FFFF 6lbr-demo.wismote
+Reset the node</pre>
+
+h3. How to build the test client
+
+Once done, you could for example use Californium cf-client example to test the CoAP server. Download Californium, extract it and go in run directory. There create Californium.properties to set up the pre-shared key :
+
+<pre>PSK_Identity=Client_identity</pre>
+
+If you have modified the pre-shared key, you have to update it in Californium : in Handshaker.java update it in sharedKeys map.
+
+h3. How to tests
+
+Once build, check in 6LBR webserver that the node is connected (it should appear in the sensors page).
+You can now use the test client : 
+
+<pre>cd Californium/run
+java -jar cf-client-<version>.jar DISCOVER coaps://[<node address>]/</pre>
+
+It will connect to the node server and displays the /.well-known/core resource.
+
+You can get a resource directly :
+
+<pre>cd Californium/run
+java -jar cf-client-<version>.jar GET coaps://[<node address>]/dev/mdl/sw</pre>
