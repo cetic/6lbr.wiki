@@ -1,0 +1,47 @@
+Connecting to 6LBR depends on the [[mode of operation|6LBR-Modes]] and the [[configuration parameters|6LBR-Runtime-Configuration]] as well as the operting system of your host.
+
+h3. Connecting to 6LBR in Router mode
+
+In Router mode, the WSN subnet has a different prefix than the Ethernet subnet. By default the WSN subnet has prefix aaaa::/64 and Ethernet subnet has bbbb::/64.
+
+h4. Automatic connection
+
+Unless deactivated, 6LBR will send periodially a Router Advertisement (RA) messages on the Ethernet subnet containing the configured prefix and the route to access the WSN subnet.
+
+You have to activate the reception of this message on your host :
+
+**On Linux**, if your network interface is eth0 :
+
+<pre>sysctl -w net.ipv6.conf.eth0.accept_ra=1
+sysctl -w net.ipv6.conf.eth0.accept_ra_rt_info_max_plen=64</pre>
+
+**On Windows 7** and forwards, RA are accepted by default.
+
+**On MacOS-X** :
+
+<pre>sysctl -w net.inet6.ip6.accept_rtadv=0
+route add -inet6 -prefixlen 64 aaaa:: bbbb::100</pre>
+
+Note that route must be manually added.
+
+h4. Manual connection
+
+If periodic RA is deactivated or not accepted by the host, the host address and route must be configured manually :
+
+**On Linux**, if your network interface is eth0 :
+<pre>sudo ip -6 addr add bbbb::101/64 dev eth0
+route -A inet6 add aaaa::/64 gw bbbb::100</pre>
+
+**On Windows** :
+<pre>todo</pre>
+
+**On MacOS-X**, if your network interface is en0 :
+
+<pre>
+ifconfig en0 inet6 bbbb::101/64 add
+route add -inet6 -prefixlen 64 aaaa:: bbbb::100
+</pre>
+
+h3. Connecting to 6LBR in SmartBridge mode
+
+Todo
