@@ -16,18 +16,23 @@
   * Contiki 2.7 merge
   * TinyDTLS integration
   * DTLS for CoAP
-  * Compilation-time logger
+  * Compilation time logging library
   * Node config
 * RPL
   * Proper handling of forwarding errors
   * Proper handling or rank errors
   * Hop-by-hop option for UDP traffic
+  * Recalculate parent rank when receiving DIO
 * Reliability
   * Increase Telos UART buffers for slip-radio
   * Use interrupt transmit for Telos slip-radio
+  * Improved validation of slip commands
+  * Duplicate ACK detection
 * 6lbr-Demo
   * DTLS-CoAP server
-* Bugfixes
+* Miscellaneous
+  * CSMA and SLIP statistics in webserver
+  * Improved RPL statistics
   * Better support for slip-radio on Econotag
   * Display sensors in Sensors page even without udp-client
 
