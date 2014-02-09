@@ -1,0 +1,34 @@
+6LBR comes with demonstration codes for the nodes to be deployed. It shows you how to deploy a simple HTTP server, a UDP server, a UDP client, a DTLS server, a CoAP server, a DTLS-CoAP server.
+
+6LBR-Demo has been validated on the following platforms :
+* Telos-B and compatible
+* Zolertia Z1
+* Redwire Econotag
+* Arago Systems WisMote
+* TI CC2438
+
+h3. HTTP Server
+
+Todo
+
+h3. UDP Server
+
+Todo
+
+h3. UDP Client
+
+Todo
+
+See "example":https://github.com/cetic/6lbr/wiki/Example-:-Udp-client
+
+h3. Coap Server
+
+Todo
+
+See "example":https://github.com/cetic/6lbr/wiki/Example-4:-Coap-Server
+
+h3. DTLS-CoAP Server
+
+Todo
+
+See "example":https://github.com/cetic/6lbr/wiki/Example-:-Dtls-Coap-Server
