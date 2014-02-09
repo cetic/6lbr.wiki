@@ -16,6 +16,7 @@
     * Deployment
         * [Connecting to 6LBR](https://github.com/cetic/6lbr/wiki/6LBR-Connection)
         * [Connecting 6LBR to the Internet](https://github.com/cetic/6lbr/wiki/6LBR-Connection-to-the-Internet)
+        * [6LBR-Demo nodes](https://github.com/cetic/6lbr/wiki/6LBR-Node)
     * Webserver
         * [Overview](https://github.com/cetic/6lbr/wiki/Webserver-Overview)
         * [Sensors](https://github.com/cetic/6lbr/wiki/Webserver-Sensors)
