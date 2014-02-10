@@ -7,6 +7,9 @@ h2. Pre-Installation Configuration
 
 h3. Dependencies
 
+Since Contiki 2.7, libncurses is required for building Contiki. It is not shipped with the default raspbian image:
+<pre>apt-get install libncurses5-dev</pre>
+
 If you intent to use tap-bridging, you need to install bridge-utils :
 <pre>apt-get install bridge-utils</pre>
 
