@@ -15,7 +15,8 @@
 * Features
   * Contiki 2.7 merge
   * TinyDTLS integration
-  * DTLS for CoAP
+  * Configurable transport layer for CoAP
+  * DTLS transport layer for CoAP
   * Compilation time logging library
   * Node config
 * RPL
@@ -24,10 +25,11 @@
   * Hop-by-hop option for UDP traffic
   * Recalculate parent rank when receiving DIO
 * Reliability
+  * Improved validation of slip commands
+  * Support for more than one pending message in slip driver
+  * Duplicate ACK detection
   * Increase Telos UART buffers for slip-radio
   * Use interrupt transmit for Telos slip-radio
-  * Improved validation of slip commands
-  * Duplicate ACK detection
 * 6lbr-Demo
   * DTLS-CoAP server
 * Miscellaneous
