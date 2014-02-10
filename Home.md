@@ -12,7 +12,7 @@ For a concise overview of 6LBR see,
 
 ## Latest news
 
-**January 2013** : [6LBR version 1.2.2 released](https://github.com/cetic/6lbr/wiki/Releases)
+**February 2013** : [6LBR version 1.3 released](https://github.com/cetic/6lbr/wiki/Releases)
 
 ## Overview
 
