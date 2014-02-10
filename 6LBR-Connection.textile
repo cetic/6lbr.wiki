@@ -44,4 +44,36 @@ route add -inet6 -prefixlen 64 aaaa:: bbbb::100
 
 h3. Connecting to 6LBR in SmartBridge mode
 
-Todo
+In SmartBridge mode, the WSN subnet has the same prefix as the Ethernet subnet. By default the prefix is acquired from the Ethernet subnet but it can be manually set.
+
+h4. Automatic connection
+
+If 6LBR is set to autoconf, it will learn its address and prefix to be used from the RA sent by the Router advertisement daemon running on the subnet.
+
+For **RADVD**, the smallest configuration needed :
+
+<pre>
+interface eth0
+{
+        AdvSendAdvert on;
+
+        prefix aaaa::0/64
+	{
+                AdvOnLink on;
+                AdvAutonomous on;
+        };
+
+};
+</pre>
+
+For RTADVD, the smallest configuration is :
+
+<pre>
+en0:\
+	:addrs#1:addr="aaaa::":prefixlen#64:
+</pre>
+
+
+h4. Manual connection
+
+If you don't want to have a running router advertisement daemon, you can manually configure the prefix in 6LBR in line with the used prefix on the Ethernet segment.
