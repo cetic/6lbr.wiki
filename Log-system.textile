@@ -1,6 +1,8 @@
-h3. LOG6LBR_ Macros
-
 6LBR uses its own logging system, different than the one used in Contiki. It is inspired by "*log4cxx*":http://logging.apache.org/log4cxx/.
+
+THis logging system can be either be runtime or compile time for more constrained platform.
+
+h3. LOG6LBR_ Macros
 
 Throughout the 6LBR source code, macros are used to log information to the 6LBR log files:
 
@@ -92,6 +94,11 @@ TIMESTAMP: LEVEL: MODULE: MESSAGE
 
 h3. Usage
 
+*Compile time / Runtime logging* :
+
+* Compile time logging : set LOG6LBR_STATIC to 1
+* Runtime time logging : set LOG6LBR_STATIC to 0
+
 *Printing macros* : 
 
 * LOG_6LBR_&lt;level>( message )
@@ -104,9 +111,8 @@ h3. Usage
 
 *Module definition* :
 
-<pre>
-#define LOG6LBR_MODULE "module-id"
-</pre>
+This define must be set before including "6lbr-log.h"
+<pre>#define LOG6LBR_MODULE "module-id"</pre>
 
 h3. More information
 
