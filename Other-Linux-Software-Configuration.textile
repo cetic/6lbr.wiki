@@ -14,8 +14,7 @@ h3. Binaries creation from sources
 <pre>git clone https://github.com/cetic/6lbr
 cd 6lbr
 git submodule update --init
-cd examples/6lbr
-</pre>
+cd examples/6lbr</pre>
 # In 6lbr source directory, do the following commands :
 <pre>make all_native
 make tools</pre>
