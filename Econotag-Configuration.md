@@ -19,7 +19,9 @@ Note that we do not use the interrupt pin (INT) as the 6LBR driver is using poll
 
 1. Obtain the latest version of 6LBR:
 <pre>git clone https://github.com/cetic/6lbr
-cd 6lbr/examples/6lbr
+cd 6lbr
+git submodule update --init
+cd examples/6lbr
 </pre>
 1. In 6lbr source directory, do the following commands :
 <pre>make all_econotag
