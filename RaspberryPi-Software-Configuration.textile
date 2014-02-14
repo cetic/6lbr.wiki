@@ -57,7 +57,9 @@ If you prefer to follow the latest updates rather then use the packages, you can
 <pre>apt-get update
 apt-get install git libncurses-dev
 git clone https://github.com/cetic/6lbr
-cd 6lbr/examples/6lbr
+cd 6lbr
+git submodule update --init
+cd examples/6lbr
 git checkout -b develop origin/develop #optional, if you want bleeding edge version (danger)</pre>
 
 2. In 6lbr source directory, do the following commands. **This take a long time** because it generates a 6lbr binary for each of the supported modes, so you have time for a coffee:
