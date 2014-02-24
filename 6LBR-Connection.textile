@@ -15,6 +15,8 @@ You have to activate the reception of this message on your host :
 <pre>sysctl -w net.ipv6.conf.eth0.accept_ra=1
 sysctl -w net.ipv6.conf.eth0.accept_ra_rt_info_max_plen=64</pre>
 
+These commands have to be run each time the interface is restarted; this can be automated depending on your Linux distribution by enabling IPv6 autoconfiguration in your Network Manager.
+
 **On Windows 7** and forwards, RA are accepted by default.
 
 **On MacOS-X** :
