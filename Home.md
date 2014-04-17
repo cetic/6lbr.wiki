@@ -33,7 +33,8 @@ The CETIC 6LBR can act as a Bridge or as a Router. Each of these modes is more s
 6LBR is deployment-focused. We provide packages and installation instructions for several platforms:
 
 * [**The RaspberryPi**](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration)
-* [**The Econotag**](https://github.com/cetic/6lbr/wiki/Econotag-Configuration)
+* [**The Redwire IO**](https://github.com/cetic/6lbr/wiki/Redwire-IO-Configuration)
+* [**The Redwire Econotag**](https://github.com/cetic/6lbr/wiki/Econotag-Configuration)
 * [**The BeagleBone**](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
 * [**Other Linux platforms**](https://github.com/cetic/6lbr/wiki/Other-Linux-Software-Configuration)
 
