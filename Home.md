@@ -3,7 +3,8 @@
 6LBR is deployment-ready for industrial use-cases; you don't need to be a Contiki expert to get started with it. It runs out-of-the-box on low-cost and open hardware platforms:
 
 * The [**RaspberryPi**](http://www.raspberrypi.org/faqs) coupled with a [**Nooliberry daughter board**](https://github.com/Noolitic/Nooliberry/wiki) by [**NooliTIC**](http://www.noolitic.com).
-* The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) with an attached ethernet chip.
+* The [**Redwire IO**](http://www.redwirellc.com/collections/frontpage/products/io-embedded-router-contiki-based) embedded router
+* The [**Redwire Econotag**](http://www.redwirellc.com/store/node/1) with an attached ethernet chip.
 * Any other Linux host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
 
 For a concise overview of 6LBR see,
