@@ -4,6 +4,7 @@
 * [Releases & Changelogs](https://github.com/cetic/6lbr/wiki/Releases)
 * Installing 6LBR on:
     * [RaspberryPi](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration)
+    * [Redwire IO](https://github.com/cetic/6lbr/wiki/Redwire-IO-Configuration)
     * [Econotag](https://github.com/cetic/6lbr/wiki/Econotag-Configuration)
     * [BeagleBone](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
     * [Linux PC](https://github.com/cetic/6lbr/wiki/Other-Linux-Software-Configuration)
