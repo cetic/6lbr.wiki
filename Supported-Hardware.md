@@ -38,7 +38,7 @@ To get started with a RaspberryPi Border Router, follow the [**RaspberryPi softw
 
 ## Redwire IO
 
-The [**Redwire IO**](http://www.redwirellc.com/store/node/1) embedded router can be used as 6LBR, using the integrated ethernet controller
+The [**Redwire IO**](http://www.redwirellc.com/collections/frontpage/products/io-embedded-router-contiki-based) embedded router can be used as 6LBR, using the integrated ethernet controller
 
 ![Redwire IO][11]
 
