@@ -1,6 +1,6 @@
 ## Introduction
 
-The [**Redwire IO**](http://redwirellc.com/store/node/1) is an embedded router based on the FreeScale MC13224 ARM7 802.15.4 System on Chip. It is based on the Redwire M12, which amongst other things, provides 96KB of RAM and 128KB of flash and a variety of I/O; and an Ethernet controller based on ENC28J60.
+The [**Redwire IO**](http://www.redwirellc.com/collections/frontpage/products/io-embedded-router-contiki-based) is an embedded router based on the FreeScale MC13224 ARM7 802.15.4 System on Chip. It is based on the Redwire M12, which amongst other things, provides 96KB of RAM and 128KB of flash and a variety of I/O; and an Ethernet controller based on ENC28J60.
 
 ![Redwire IO][1]
 
