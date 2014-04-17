@@ -1,14 +1,32 @@
-### 6LBR-1.3.0 Packages
+### 6LBR-1.3.1 Packages
 
 #### RaspberryPi
 
-* [cetic-6lbr-1.3_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3_armhf.deb)
+* Coming soon
 
 #### BeagleBone
 
-* Ångström v2012.05 : [cetic-6lbr_1.3-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3-0_armv7a.ipk)
+* Coming soon
 
 ## Changelog
+
+### V1.3 --> V1.3.1 Changelog
+
+* Features
+  * Redwire-IO support
+  * Improved Econotag and exp5438 support
+  * RPL DAG lifetime added
+  * CSMA statistics
+
+* Bugfixes
+  * Fix connectivity issues in SmartBridge mode
+  * Fix configuration options in webserver
+  * Fix native tap address configuration
+  * Fix SmartBridge manual mode
+  * Fix trigger of watchdog at startup
+  * Fix launch script to avoid multiple 6lbr running
+  * Fix failing tests in test framework
+  * …
 
 ### V1.2.2 --> V1.3 Changelog
 
@@ -121,6 +139,17 @@
 
 ## Older releases
 
+### 6LBR-1.3
+
+#### RaspberryPi
+
+* [cetic-6lbr-1.3_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3_armhf.deb)
+
+#### BeagleBone
+
+* Ångström v2012.05 : [cetic-6lbr_1.3-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3-0_armv7a.ipk)
+
+
 ### 6LBR-1.2.0
 
 #### RaspberryPi
@@ -165,6 +194,7 @@
 
 Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
 
+* **6lbr-1.3.1**: 6LBR 1.3.1(2014-04)
 * **6lbr-1.3**: 6LBR 1.3(2014-01)
 * **6lbr-1.2.2**: 6LBR 1.2.2(2014-01)
 * **6lbr-1.2.1**: 6LBR 1.2.1(2013-12)
