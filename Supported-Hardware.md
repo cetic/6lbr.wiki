@@ -1,7 +1,8 @@
 This page enumerates the known working hardware configurations for 6LBR.
 
 * **RaspberryPi**
-* **Econotag**
+* **Redwire IO**
+* **Redwire Econotag**
 * **BeagleBone**
 * **Other Linux/MacOS-X Hosts**
 
@@ -35,9 +36,17 @@ A second way to add an 802.15.4 interface to the RPi is using a USB mote, such a
 
 To get started with a RaspberryPi Border Router, follow the [**RaspberryPi software configuration documentation**](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration).
 
+## Redwire IO
+
+The [**Redwire IO**](http://www.redwirellc.com/store/node/1) embedded router can be used as 6LBR, using the integrated ethernet controller
+
+![Redwire IO][11]
+
+To use the Redwire IO as a Border Router, follow the [**Redwire IO configuration documentation**](https://github.com/cetic/6lbr/wiki/Redwire-IO-Configuration).
+
 ## Econotag
 
-The [**Econotag by Redwire**](http://www.redwirellc.com/store/node/1) can also be used as the 6lbr platform itself, with an attached ethernet chip development kit ([**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/))
+The [**Redwire Econotag**](http://www.redwirellc.com/store/node/1) can also be used as the 6lbr platform itself, with an attached ethernet chip development kit ([**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/))
 
 [![Econotag and ENC28J60-H][2]][1]
 
@@ -72,3 +81,5 @@ A generic installation procedure is [**described here**](https://github.com/ceti
 <!-- Beaglebone -->
  [9]: images/beaglebone-telosb-large.jpg
  [10]: images/beaglebone-telosb-small.jpg
+<!-- IO -->
+ [11]: images/redwire-io.jpg
