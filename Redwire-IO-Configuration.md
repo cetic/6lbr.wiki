@@ -30,9 +30,10 @@ Note that you have to upload the 6LBR again when the Econotag is reset/restarted
 
 You can program the M12 NVM with the flasher tool provided with libmc322x :
 <pre>bbmc -l econotag erase
-mc1322x-load.pl -t /dev/ttyUSB1 -f tools/econotag/flasher_m12.bin -s bin_econotag/cetic_6lbr_smart_bridge -c 'bbmc -l econotag reset' -b 200</pre>
+mc1322x-load.pl -t /dev/ttyUSB1 -f tools/econotag/flasher_m12.bin -s bin_econotag/cetic_6lbr_smart_bridge -c 'bbmc -l econotag reset' -b 200
+</pre>
 
-If the programming fails, try a bigger value for the -b option (you may have to go up to 5000).
+If the programming fails, try a bigger value for the 'b' option (you may have to go up to 5000).
 
 ### Configuration update
 
