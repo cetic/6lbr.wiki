@@ -10,7 +10,7 @@
 
 #### Redwire IO
 
-*  [cetic-6lbr_1.3.1-0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.1-0_red-io.ipk)
+*  [cetic-6lbr_1.3.1-0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.1-0_red-io.zip)
 
 ## Changelog
 
