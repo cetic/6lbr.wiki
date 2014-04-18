@@ -6,11 +6,11 @@
 
 #### BeagleBone
 
-* Coming soon
+* Ångström v2012.05 : [cetic-6lbr_1.3.1-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.1-0_armv7a.ipk)
 
 #### Redwire IO
 
-* Coming soon
+*  [cetic-6lbr_1.3.1-0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.1-0_red-io.ipk)
 
 ## Changelog
 
@@ -199,7 +199,7 @@
 Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
 
 * **6lbr-1.3.1**: 6LBR 1.3.1(2014-04)
-* **6lbr-1.3**: 6LBR 1.3(2014-01)
+* **6lbr-1.3**: 6LBR 1.3(2014-02)
 * **6lbr-1.2.2**: 6LBR 1.2.2(2014-01)
 * **6lbr-1.2.1**: 6LBR 1.2.1(2013-12)
 * **6lbr-1.2**: 6LBR 1.2(2013-11)
