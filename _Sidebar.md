@@ -7,6 +7,7 @@
     * [Redwire IO](https://github.com/cetic/6lbr/wiki/Redwire-IO-Configuration)
     * [Econotag](https://github.com/cetic/6lbr/wiki/Econotag-Configuration)
     * [BeagleBone](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
+    * [CC2538DK](https://github.com/cetic/6lbr/wiki/CC2538DK-Software-Configuration)
     * [Linux PC](https://github.com/cetic/6lbr/wiki/Other-Linux-Software-Configuration)
 * 6LBR Documentation
     * Configuration
