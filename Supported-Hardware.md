@@ -3,6 +3,7 @@ This page enumerates the known working hardware configurations for 6LBR.
 * **RaspberryPi**
 * **Redwire IO**
 * **Redwire Econotag**
+* **TI CC2538DK**
 * **BeagleBone**
 * **Other Linux/MacOS-X Hosts**
 
@@ -43,6 +44,13 @@ The [**Redwire IO**](http://www.redwirellc.com/collections/frontpage/products/io
 ![Redwire IO][11]
 
 To use the Redwire IO as a Border Router, follow the [**Redwire IO configuration documentation**](https://github.com/cetic/6lbr/wiki/Redwire-IO-Configuration).
+
+## TI CC2538DK
+The [**TI CC2538DK**](http://www.ti.com/tool/cc2538dk) can also be used as the 6lbr platform itself, with an attached ethernet chip development kit ([**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/))
+
+![TI CC2538DK](http://www.ti.com/diagrams/med_cc2538dk_cc2538dk_web_1.jpg)
+
+To use the CC2538DK as a Border Router, follow the [**CC2538DK configuration documentation**](https://github.com/cetic/6lbr/wiki/CC2538DK-Software-Configuration).
 
 ## Econotag
 
