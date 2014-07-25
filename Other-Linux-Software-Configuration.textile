@@ -11,18 +11,26 @@ On MacOS-X, bridging is only supported from Lion onwards
 h3. Binaries creation from sources
 
 # Obtain the latest version of 6LBR:
-<pre>git clone https://github.com/cetic/6lbr
+```
+git clone https://github.com/cetic/6lbr
 cd 6lbr
 git submodule update --init
-cd examples/6lbr</pre>
+cd examples/6lbr
+```
 # In 6lbr source directory, do the following commands :
-<pre>make all_native
-make tools</pre>
+```
+make all_native
+make tools
+```
 
 h3. Installation and configuration
 
 # Install it directly (as root)
-<pre>make install</pre>
+```
+make install
+```
 # Update the configuration files as needed. The **/etc/6lbr** folder will contain a list of sample configuration files. Take the one closest to your setup, rename it to **6lbr.conf**, and tweak its settings *[[using the documentation as reference|6LBR-Configuration-file]]*.
 # Start the daemon
-<pre>/etc/init.d/6lbr start</pre>
+```
+/etc/init.d/6lbr start
+```
