@@ -10,7 +10,7 @@ The RPi can be accessed via Ethernet or serial port. We recommend the Ethernet a
 
 **todo: detail**
 
-### I'm running 6LBR on a Raspberry Pi. When 6LBR starts up, I loose connectivity.
+### When 6LBR starts up, I loose connectivity.
 
 When an interface is added to a bridge, all its configuration is lost. So when 6LBR starts up and add the Ethernet interface to its bridge the connectivity is lost.
 The solution is to create the bridge at RPI boot, using the provided interfaces example file (in /etc/6lbr/interfaces.*.example), and set CREATE_BRIDGE=0 in /etc/6lbr/6lbr.conf.
