@@ -12,9 +12,11 @@ For a concise overview of 6LBR see,
 * the [**Supported Hardware page**](wiki/Supported-Hardware)
 * a short feature-list: [**6LBR in a Nutshell**](https://github.com/cetic/6lbr/wiki/6LBR-in-a-Nutshell)
 
-## Latest news
+## Status
 
-**April 2014** : [6LBR version 1.3.1 released](https://github.com/cetic/6lbr/wiki/Releases)
+**Latest release** : [6LBR version 1.3.1](https://github.com/cetic/6lbr/wiki/Releases) (April 2014)
+[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable
+[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : Untested, CoAP broken
 
 ## Overview
 
