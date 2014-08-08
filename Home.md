@@ -18,7 +18,7 @@ For a concise overview of 6LBR see,
 
 [**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable
 
-[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : Untested, CoAP broken
+[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : Untested
 
 ## Overview
 
