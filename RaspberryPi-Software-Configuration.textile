@@ -88,5 +88,3 @@ If you would like to build the packages yourself, repeat steps 1 and 2 of the _I
 <pre>make rpi_deb</pre>
 
 Use the generated .deb to install and distribute on your other devices. This allows you to package your own customized version of 6lbr!
-
-TODO
