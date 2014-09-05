@@ -40,6 +40,7 @@
 * Tools
     * [Test Framework](https://github.com/cetic/6lbr/wiki/6LBR-Test-Environment)
     * [NVM Tool](https://github.com/cetic/6lbr/wiki/Nvm-Tool)
+    * [NVM proxy](https://github.com/cetic/6lbr/wiki/Nvm-Proxy)
 * Examples
     * [Hello 6LBR!](https://github.com/cetic/6lbr/wiki/Example-1:-Hello-6LBR)
     * [Prefix Propagation](https://github.com/cetic/6lbr/wiki/Example-2:-Prefix-Propagation)
