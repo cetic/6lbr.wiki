@@ -25,7 +25,7 @@ When 6LBR is running on Raspberry, BeagleBone, or a Linux machine, its address c
 
 ### My CC2538 nodes are not visible in 6LBR webserver
 
-The default PAN-ID defined in Contiki platform for CC2538 (0x1234) is not the default PAN-ID used in all other platform (0xabcd), you have to modify it either in 6LBR or in your nodes. See project-conf.h of 6lbr-demo.
+The default PAN-ID defined in Contiki platform for CC2538 (0x5449) is not the default PAN-ID used in all other platform (0xabcd), you have to modify it either in 6LBR or in your nodes. See project-conf.h of 6lbr-demo.
 
 ### serial2pty build fail: can't find jni.h
 
