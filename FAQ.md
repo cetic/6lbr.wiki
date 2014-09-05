@@ -2,7 +2,7 @@ Here are common issues encountered by new users during the installation and thei
 
 ### The examples use Ethernet as the IPv6 interface. Is it possible to use Wi-Fi instead?
 
-Yes, as [**reported recently by one of the users**](https://github.com/cetic/6lbr/issues/9), it's as simple as specifying the Wi-Fi interface name for the **DEV_ETH** parameter in 6lbr.conf, for example: **DEV_ETH=wlan0**.
+Yes, as [**reported by one of the users**](https://github.com/cetic/6lbr/issues/9), it's as simple as specifying the Wi-Fi interface name for the **DEV_ETH** parameter in 6lbr.conf, for example: **DEV_ETH=wlan0**.
 
 ### I'm running 6LBR on a Raspberry Pi. What management interface may I use?
 
