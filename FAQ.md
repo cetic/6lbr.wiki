@@ -10,15 +10,22 @@ The RPi can be accessed via Ethernet or serial port. We recommend the Ethernet a
 
 **todo: detail**
 
-### When 6LBR starts up, I loose connectivity.
+### When 6LBR starts up, I lose connectivity.
 
 When an interface is added to a bridge, all its configuration is lost. So when 6LBR starts up and add the Ethernet interface to its bridge the connectivity is lost.
 The solution is to create the bridge at RPI boot, using the provided interfaces example file (in /etc/6lbr/interfaces.*.example), and set CREATE_BRIDGE=0 in /etc/6lbr/6lbr.conf.
 
 ### Is 6LBR compatible with IPv4 and non-IP networks?
 
-No, 6LBR is IPv6-only. We have no plans to extend to IP4. 
-For IPv4-IPv6 support, **[The Mist by Thingsquare](http://thingsquare.com/tech/)** is a good way to go.
+No, 6LBR is IPv6-only. We have no plans to extend to IP4. You can use either tunneling solutions (Sixxs, Gogoc, ...) or [6to4](http://en.wikipedia.org/wiki/6to4) to send traffi trough IPv4 networks.
+
+### How can I get the IP address of the 6LBR ?
+
+When 6LBR is running on Raspberry, BeagleBone, or a Linux machine, its address can be retrieved from /var/log/6lbr.ip
+
+### My CC2538 nodes are not visible in 6LBR webserver
+
+The default PAN-ID defined in Contiki platform for CC2538 (0x1234) is not the default PAN-ID used in all other platform (0xabcd), you have to modify it either in 6LBR or in your nodes. See project-conf.h of 6lbr-demo.
 
 ### serial2pty build fail: can't find jni.h
 
