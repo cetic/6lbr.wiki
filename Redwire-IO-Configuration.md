@@ -6,7 +6,7 @@ The [**Redwire IO**](http://www.redwirellc.com/collections/frontpage/products/io
 
 ## Download binaries package
 
-Download the 6lbr package for Redwire-IO if you do not plan to build it yourself. Check the releases page for the latest packages.
+Download the 6lbr package for Redwire-IO if you do not plan to build it yourself. Check the [**releases**](https://github.com/cetic/6lbr/wiki/Releases) page for the latest packages.
 
 ## Manual build
 
