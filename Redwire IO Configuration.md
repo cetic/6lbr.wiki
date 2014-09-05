@@ -37,24 +37,7 @@ mc1322x-load.pl -t /dev/ttyUSB1 -f tools/econotag/flasher_m12.bin -s bin_econota
 
 ## Configuration update
 
-Due to the limited size of the M12 RAM, it is not possible to update configuration parameters of the 6LBR directly. In order to modify these configuration parameters, one has to create a NVM configuration file using [**NVM Tool**](https://github.com/cetic/6lbr/wiki/Nvm-Tool) and flash the M12 NVM with it.
-
-A flashing script is available to help flashing the configuration parameters into the NVM without erasing the whole NVM.
-
-<pre>tools/econotag/flasher.sh --nvm &lt;nvm conf file&gt; --dev &lt;device&gt; --board m12 [&lt;additional parameters&gt;]</pre>
-
-For example, il you want to use the channel 24, with "cccc::" as WSN prefix, you will do :
-
-<pre>nvm_tool --new --channel 24 --wsn-net-prefix 'cccc::' nvm.dat
-flasher.sh --nvm nvm.dat --dev /dev/ttyUSB1 --board m12
-</pre>
-
-Your parameters should be now present in the NVM and will be used at 6LBR restart. This tool does not erase the whole NVM nor does it alter the boot flag, so you do not need to flash again the 6LBR binary.
-
-### Rebuild 
-
-The 6lbr_nvm_flasher binary can be rebuilt using the following command in 6lbr/tools/econotag :
-<pre>make MC1322X=&lt;path to your copy of libmc1322x&gt; BOARD=m12</pre>
+Due to the limited size of the M12 RAM, it is not possible to update configuration parameters of the 6LBR directly. In order to modify these configuration parameters, one has to create a NVM configuration file using [NVM Tool](https://github.com/cetic/6lbr/wiki/Nvm-Tool) and flash the M12 NVM with it using the [[NVM-Proxy]] tool. The old [[NVM-Flasher]] is deprecated and should not be used anymore
 
 <!-- IO -->
  [1]: images/redwire-io.jpg
