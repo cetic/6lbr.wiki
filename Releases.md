@@ -26,7 +26,8 @@
  * Improved frame payload size estimation
  * RPL DODAG stability improvements
  * ENC28J60 drivers refactoring
- * Redwire flash tool
+ * Potential crash in application watchdog
+ * Redwire IO flash tool
  * Improved EXP5438/TRxEB support
  * Fix wrong formats in simple coap lib
  * Non regression tests are more reliable
