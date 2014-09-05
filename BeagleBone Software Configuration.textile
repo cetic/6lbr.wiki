@@ -1,0 +1,62 @@
+6LBR on the Beaglebone should work with any Linux distribution, but it has been extensively tested with Angstrom distribution, which is a debian-like operating system optimized for small platform like the Beaglebone.
+
+This page supposes that you already have an existing installation of Angstrom on an SD card, or that you would like to install one from the official Angstrom repository. In any case, refer to the "*Beaglebone Documentation*":http://beagleboard.org/bone and "*Angstrom Documentation*":http://downloads.angstrom-distribution.org/demo/beaglebone/ for information on how to install Angstrom on Beaglebone.
+
+We provide several ways to get started with 6LBR :
+
+h2. Pre-Installation Configuration
+
+If you intend to use the tap-bridging mode, you need the bridge-utils package :
+<pre>opkg install bridge-utils</pre>
+
+If you’re not sure about this one, please **install the package anyways**. It will save you a lot of time later when your bridge creation fails because of this missing package.
+
+h2. Manual Installation using .ipk packages
+
+6LBR can be installed using .ipk packages. You can either build the packages yourself, or download the .ipk file hosted on the 6LBR project website.
+
+h3. Download packaged binaries
+
+Download the 6lbr package on the BeagleBone if you do not plan to build it yourself. Check the "*releases page*":https://github.com/cetic/6lbr/wiki/Releases for the latest packages.
+<pre>wget https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk</pre>
+
+h3. Installation procedure
+
+* Install it :
+<pre>opkg install cetic-6lbr-1.0-0_armv7a.ipk </pre>
+* Update the configuration files as needed. The **/etc/6lbr** folder will contain a list of sample configuration files. Take the one closest to your setup, rename it to **6lbr.conf**, and tweak its settings *[[using the documentation as reference|6LBR-Configuration-file]]*.
+* Start the daemon
+<pre>/etc/init.d/6lbr start</pre>
+
+h2. Installation from sources
+
+If you prefer to follow the latest updates rather then use the packages, you can build 6lbr from the sources. The **master** branch will always contain the latest tag and is a stable branch. The **develop** is the unstable work-in-progess, use at your own risk.
+
+1. On your BeagleBone, obtain the latest version of 6LBR:
+
+<pre>opkg install git
+git clone https://github.com/cetic/6lbr
+cd 6lbr
+git submodule update --init
+cd examples/6lbr
+git checkout -b develop origin/develop #optional, if you want bleeding edge version (danger)</pre>
+
+2. In 6lbr source directory, do the following commands :
+
+<pre>make all_native
+make tools</pre>
+
+3. Install it directly using the following command :
+
+<pre>make install</pre>
+
+This deploys a 6LBR daemon on the native Linux, which will start at boot, using the configuration file in **/etc/6lbr/6lbr.conf**.
+
+h2. Building the packages yourself
+
+If you would like to build the packages yourself, repeat steps 1 and 2 of the _Installation from sources_ section, then
+
+# Build the .ipk package
+<pre>make ipk</pre>
+
+Use the generated .ipk to install and distribute on your other devices. This allows you to package your own customized version of 6lbr!
