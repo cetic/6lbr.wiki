@@ -1,4 +1,4 @@
-### 6LBR-1.3.1 Packages
+### 6LBR-1.3.2 Packages
 
 #### RaspberryPi
 
@@ -6,13 +6,30 @@
 
 #### BeagleBone
 
-* Ångström v2012.05 : [cetic-6lbr_1.3.1-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.1-0_armv7a.ipk)
+* Ångström v2012.05 : Coming soon
 
 #### Redwire IO
 
-*  [cetic-6lbr_1.3.1-0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.1-0_red-io.zip)
+* Coming soon
 
 ## Changelog
+
+### V1.3.1 --> V1.3.2 Changelog
+
+* Features
+ * CC2538DK+ENC28J60 support
+ * User friendly nvm configuration for Redwire Econotag/IO
+ * Simple plugin for native platforms.
+
+* Bugfixes
+ * 6LoWPAN fragmentation bugfixes
+ * Improved frame payload size estimation
+ * RPL DODAG stability improvements
+ * ENC28J60 drivers refactoring
+ * Redwire flash tool
+ * Improved EXP5438/TRxEB support
+ * Non regression tests are more reliable
+ * …
 
 ### V1.3 --> V1.3.1 Changelog
 
@@ -142,6 +159,20 @@
     * runs in simulation and real testbeds
 
 ## Older releases
+
+### 6LBR-1.3.1 Packages
+
+#### RaspberryPi
+
+* Coming soon
+
+#### BeagleBone
+
+* Ångström v2012.05 : [cetic-6lbr_1.3.1-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.1-0_armv7a.ipk)
+
+#### Redwire IO
+
+*  [cetic-6lbr_1.3.1-0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.1-0_red-io.zip)
 
 ### 6LBR-1.3
 
