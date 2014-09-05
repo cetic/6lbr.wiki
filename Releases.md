@@ -28,6 +28,7 @@
  * ENC28J60 drivers refactoring
  * Redwire flash tool
  * Improved EXP5438/TRxEB support
+ * Fix wrong formats in simple coap lib
  * Non regression tests are more reliable
  * …
 
