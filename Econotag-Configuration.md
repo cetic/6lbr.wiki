@@ -40,24 +40,7 @@ You can program the Econotag NVM with the flasher tool provided with libmc322x :
 
 ### Configuration update
 
-Due to the limited size of the Econotag RAM, it is not possible to update configuration parameters of the 6LBR directly. In order to modify these configuration parameters, one has to create a NVM configuration file using [**NVM Tool**](https://github.com/cetic/6lbr/wiki/Nvm-Tool) and flash the Econotag NVM with it.
-
-A flashing script is available to help flashing the configuration parameters into the NVM without erasing the whole NVM.
-
-<pre>tools/econotag/flasher.sh &lt;nvm conf file&gt; &lt;device&gt; [&lt;additional parameters&gt;]</pre>
-
-For example, il you want to use the channel 24, with "cccc::" as WSN prefix, you will do :
-
-<pre>nvm_tool --new --channel 24 --wsn-net-prefix 'cccc::' nvm.dat
-flasher.sh nvm.dat /dev/ttyUSB1 
-</pre>
-
-Your parameters should be now present in the NVM and will be used at 6LBR restart. This tool does not erase the whole NVM nor does it alter the boot flag, so you do not need to flash again the 6LBR binary.
-
-### Rebuild 
-
-The 6lbr_nvm_flasher binary can be rebuilt using the following command in 6lbr/tools/econotag :
-<pre>make MC1322X=&lt;path to your copy of libmc1322x&gt; BOARD=redbee-econotag</pre>
+Due to the limited size of the Econotag RAM, it is not possible to update configuration parameters of the 6LBR directly. In order to modify these configuration parameters, one has to create a NVM configuration file using [NVM Tool](https://github.com/cetic/6lbr/wiki/Nvm-Tool) and flash the Econotag NVM with it using the [[NVM-Proxy]] tool. The old [[NVM-Flasher]] is deprecated and should not be used anymore
 
 <!-- Econotag -->
  [1]: images/econotag-enc28j60-large.jpg
