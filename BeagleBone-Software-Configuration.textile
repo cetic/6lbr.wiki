@@ -37,13 +37,14 @@ If you prefer to follow the latest updates rather then use the packages, you can
 <pre>opkg install git
 git clone https://github.com/cetic/6lbr
 cd 6lbr
-git submodule update --init
+git submodule update --init --recursive
 cd examples/6lbr
 git checkout -b develop origin/develop #optional, if you want bleeding edge version (danger)</pre>
 
 2. In 6lbr source directory, do the following commands :
 
 <pre>make all_native
+make plugins
 make tools</pre>
 
 3. Install it directly using the following command :
