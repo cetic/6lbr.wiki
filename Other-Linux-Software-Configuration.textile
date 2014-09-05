@@ -4,7 +4,7 @@ h2. Installation from sources
 
 h3. Dependencies
 
-libncurses is required for building Contiki. For example for Debian You can install it using the following command :
+libncurses is required for building Contiki. For example for Debian, you can install it using the following command :
 ```
 apt-get install libncurses5-dev
 ```
