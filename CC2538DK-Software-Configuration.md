@@ -28,16 +28,24 @@ with the following port mapping :
 * CS : Port B.5
 
 Note that in GPIO mode you may have conflict with the SPI pad, in that case changes MOSI and MISO ports to Port A.6 and Port A.7 respectively
+
 ### Build
 
 1. In 6lbr source directory, do the following commands :
 <pre>make all_cc2538dk
 make tools</pre>
 
+By default, the binaries will be in the raw binary format, you can use CC2538DK_FW to select hex or elf formats.
+
+## Binary loading
+
+You can use many tools to upload your binary :
+
+* [**SmartRF Flash Programmer**](http://www.ti.com/tool/flash-programmer) (Windows)
+* [**Uniflash**](http://processors.wiki.ti.com/index.php/Category:CCS_UniFlash) (Linux)
+* [**cc2538-bsl**](https://github.com/JelmerT/cc2538-bsl) (multiplatform)
+
 ## Configuration update
 
 By default, CC2538DK images have the full webserver enabled, which allow yo to configure the [**run time parameters**](https://github.com/cetic/6lbr/wiki/6LBR-Runtime-Configuration).
 
-## Usage
-
-Documentation is still to be done.
