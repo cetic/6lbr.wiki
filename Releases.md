@@ -20,6 +20,7 @@
  * CC2538DK+ENC28J60 support
  * User friendly nvm configuration for Redwire Econotag/IO
  * Simple plugin for native platforms.
+ * ...
 
 * Bugfixes
  * 6LoWPAN fragmentation bugfixes
