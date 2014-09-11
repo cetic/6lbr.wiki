@@ -2,15 +2,15 @@
 
 #### RaspberryPi
 
-* Coming soon
+* Raspian : [cetic-6lbr-1.3.2_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.2_armhf.deb)
 
 #### BeagleBone
 
-* Ångström v2012.05 : Coming soon
+* Ångström : [cetic-6lbr_1.3.2-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.2-0_armv7a.ipk)
 
 #### Redwire IO
 
-* Coming soon
+*  [cetic-6lbr_1.3.2-0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.2-0_red-io.zip)
 
 ## Changelog
 
@@ -232,6 +232,7 @@
 
 Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
 
+* **6lbr-1.3.2**: 6LBR 1.3.2(2014-04)
 * **6lbr-1.3.1**: 6LBR 1.3.1(2014-04)
 * **6lbr-1.3**: 6LBR 1.3(2014-02)
 * **6lbr-1.2.2**: 6LBR 1.2.2(2014-01)
