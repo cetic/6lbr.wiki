@@ -65,6 +65,8 @@ interface eth0
                 AdvAutonomous on;
         };
 
+        #This machine can not be used as default router
+        AdvDefaultLifetime 0;
 };
 </pre>
 
