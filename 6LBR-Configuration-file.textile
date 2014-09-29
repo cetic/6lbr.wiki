@@ -54,6 +54,8 @@ The device on which the SLIP radio is connected is selected with either DEV_RADI
 * *DEV_RADIO* specifies a device for example: <code>DEV_RADIO=/dev/ttyUSB0</code>
 * *SOCK_RADIO* specifies that the slip connection is made through a socket listening on host:port. This allows you to communicate with a simulated slip-radio mote in COOJA. Example: <code>SOCK_RADIO=localhost:12345</code>. If you do not include the port number, port 60001 is assumed, which is what COOJA uses by default when you open a socket server on node ID 1: <code>SOCK_RADIO=localhost</code>.
 * *BAUDRATE* is the baudrate to be used to communicate with the SLIP radio
+* *DTR_RTS_STATE* defines the DTR/RTS signals state at connection. 1 = Set (default value), 0 = Clear
+* *CTS_RTS_HW_CONTROL* is used to activate hardware flow control (To be used only if enabled on the slip-radio)
 
 h3. TAP bridging
 
