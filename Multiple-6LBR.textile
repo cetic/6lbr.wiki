@@ -1,0 +1,25 @@
+Multiple Border Router can be useful to solve several deployement issues :
+
+* To provide redundancy against 6LBR failure
+* To improve WSN coverage
+* To reduce network depth
+* To aggregate several disconnected WSN
+* ...
+
+Depending on the issue to solve, several run-time mode of 6LBR are available :
+
+h3. Multiple 6LBR in SmartBridge mode
+
+Todo
+
+h3. Multiple 6LBR in Router mode
+
+Todo
+
+h3. Multiple 6LBR with RPL-Root + 6LRs
+
+Todo
+
+h3. Multiple 6LBR with RPL-Root + RPL-Relays
+
+Todo
