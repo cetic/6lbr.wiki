@@ -34,3 +34,7 @@ The default PAN-ID defined in Contiki platform for CC2538 (0x5449) is not the de
     [exec] include/LinuxPseudoTerminal.h:2:17: fatal error: jni.h: No such file or directory
 
 Check that your JAVA_HOME environment variable is correct. Depending on your platform, its value will vary, it is something like **/usr/lib/jvm/java-6-sun/**
+
+### At startup, I get several PF: No input function set
+
+When 6LBR starts up, the packet filter (PF) is disconnected from the IPv6 stack until the IPv6 stack is fully initialised, in the mean time it drops all incoming packets with a warning.
