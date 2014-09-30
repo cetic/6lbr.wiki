@@ -16,9 +16,9 @@ For a concise overview of 6LBR see,
 
 **Latest release** : [6LBR version 1.3.2](https://github.com/cetic/6lbr/wiki/Releases) (Septembre 2014)
 
-[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : -
+[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (30/09/2014)
 
-[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : Stable (11/09/2014)
+[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : N/A
 
 ## Overview
 
