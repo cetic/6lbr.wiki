@@ -34,6 +34,7 @@
         * [Prefix Management](https://github.com/cetic/6lbr/wiki/Prefix-Management)
         * [COAP resources](https://github.com/cetic/6lbr/wiki/Coap-Resources)
         * [DTLS](https://github.com/cetic/6lbr/wiki/Dtls)
+        * [Plugins](https://github.com/cetic/6lbr/wiki/Plugins)
         * [Logging system](https://github.com/cetic/6lbr/wiki/Log-system)
         * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
         * [Future Work](https://github.com/cetic/6lbr/wiki/Future-work)
