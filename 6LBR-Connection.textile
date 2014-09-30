@@ -52,7 +52,7 @@ h4. Automatic connection
 
 If 6LBR is set to autoconf, it will learn its address and prefix to be used from the RA sent by the Router advertisement daemon running on the subnet.
 
-For **RADVD**, the smallest configuration needed :
+For **RADVD**, the smallest configuration needed if you are running RADVD on a dedicated host :
 
 <pre>
 interface eth0
@@ -69,6 +69,15 @@ interface eth0
         AdvDefaultLifetime 0;
 };
 </pre>
+
+Your host must be configured as a Router otherwise RADVD will not start.
+<pre>sysctl -w net.ipv6.conf.eth0.forwarding=1</pre>
+
+Also /etc/radvd.conf must not be readable by others.
+
+If you are running RADVD on the same host as 6LBR, you must use the following configuration :
+
+TODO !
 
 For RTADVD, the smallest configuration is :
 
