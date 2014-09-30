@@ -1,0 +1,9 @@
+Since version 1.3.2, 6LBR on native platforms supports simple plugins, allowing to extend 6LBR without modifying the upstream code.
+
+h2. Documentation
+
+Todo
+
+h2. Example
+
+An empty plugin is provided in examples/6lbr/plugins/dummy
