@@ -6,9 +6,9 @@ h3. Known Incompatibilities
 
 The following differences could triggers problems when interconnecting 6LBR and pure Contiki nodes :
 
-* Maximum 802.15.4 frame size : In Contiki, frame size is capped at 102 bytes instead of 127 bytes (see xxx and xxx)
-* Dodag errors and maintenance : In Contiki, the DODAG is reset when routing error is detected, in 6LBR we tries to apply local repairs instead
-* Fragmentation issues : Several bugs related to 6LoWPAN fragmentation are fixed in 6LBR tree (see xxx, xxx)
+* Maximum 802.15.4 frame size : In Contiki, frame size is capped at 102 bytes instead of 127 bytes (see "193":https://github.com/contiki-os/contiki/issues/193 and "4a45a55":https://github.com/cetic/6lbr/commit/4a45a55e8b9e33ca9dc1b0d83e65cc5fd0ee0b9d and "59961b8":https://github.com/cetic/6lbr/commit/59961b8a25f9277c96951f386c457c31dabfd08d )
+* Dodag errors and maintenance : In Contiki, the DODAG is reset when routing error is detected, in 6LBR we tries to apply local repairs instead (See "652":https://github.com/contiki-os/contiki/pull/652, ...)
+* Fragmentation issues : Several bugs related to 6LoWPAN fragmentation are fixed in 6LBR tree (see "766":https://github.com/contiki-os/contiki/pull/766, "648":https://github.com/contiki-os/contiki/pull/648, ...)
 * ...
 
 h3. apps
