@@ -4,12 +4,10 @@ h2. Installation from sources
 
 h3. Dependencies
 
-libncurses is required for building Contiki. For example for Debian, you can install it using the following command :
+libncurses is required for building Contiki and bridge-utils for the tap-bridging mode. For example for Debian, you can install it using the following command :
 ```
-apt-get install libncurses5-dev
+apt-get install libncurses5-dev bridge-utils
 ```
-
-If you intent to use the tap-bridging mode, **you need the bridge-utils package** (to be installed using your favorite package management tool)
 
 On MacOS-X, bridging is only supported from Lion onwards
 
@@ -36,6 +34,9 @@ h3. Installation and configuration
 make install
 ```
 # Update the configuration files as needed. The **/etc/6lbr** folder will contain a list of sample configuration files. Take the one closest to your setup, rename it to **6lbr.conf**, and tweak its settings *[[using the documentation as reference|6LBR-Configuration-file]]*.
+
+# Update your /etc/network/interfaces file (or similar on non Debian distribution) to configure the bridge interface. See the example files in /etc/6lbr/interfaces.example.*
+
 # Start the daemon
 ```
 service 6lbr start
