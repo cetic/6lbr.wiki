@@ -17,7 +17,7 @@ The following platforms can be used as slip-radio :
 
 Other platforms could be easily added.
 
-Attention: Z1 and CC2538DK slip-radio firmware is only available in maint_1.3.2 and develop branches.
+Attention: Z1 and CC2538DK slip-radio firmware is only available in maint_1.3.2 and develop branches. CC2538DK based slip-radio are not rebooted at startup nor disabled at shutdown.
 
 h2. How to build slip-radio
 
