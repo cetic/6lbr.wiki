@@ -6,6 +6,7 @@
 * The [**Redwire IO**](http://www.redwirellc.com/collections/frontpage/products/io-embedded-router-contiki-based) embedded router
 * The [**Redwire Econotag**](http://www.redwirellc.com/store/node/1) with an attached ethernet chip.
 * The [**TI CC2538DK**](http://www.ti.com/tool/cc2538dk) with an attached ethernet chip.
+* The [**OpenMote**](http://www.openmote.com) platform with an OpenBase (available on the develop branch).
 * Any other Linux host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
 
 For a concise overview of 6LBR see,
@@ -16,7 +17,7 @@ For a concise overview of 6LBR see,
 
 **Latest release** : [6LBR version 1.3.2](https://github.com/cetic/6lbr/wiki/Releases) (Septembre 2014)
 
-[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (30/09/2014)
+[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (25/02/2015)
 
 [**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : N/A
 
