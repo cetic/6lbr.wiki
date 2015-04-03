@@ -21,7 +21,7 @@ These commands have to be run each time the interface is restarted; this can be 
 
 **On MacOS-X** :
 
-<pre>sysctl -w net.inet6.ip6.accept_rtadv=0
+<pre>sysctl -w net.inet6.ip6.accept_rtadv=1
 route add -inet6 -prefixlen 64 aaaa:: bbbb::100</pre>
 
 Note that route must be manually added.
