@@ -17,9 +17,11 @@ For a concise overview of 6LBR see,
 
 **Latest release** : [6LBR version 1.3.2](https://github.com/cetic/6lbr/wiki/Releases) (Septembre 2014)
 
-[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (25/02/2015)
+[**1.3 Maintenance branch**](https://github.com/cetic/6lbr/tree/dev_1.3.3) : Stable (09/04/2015)
 
-[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : N/A
+[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (09/04/2015)
+
+[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : Non-regression tests OK (09/04/2015)
 
 ## Overview
 
