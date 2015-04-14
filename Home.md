@@ -9,10 +9,6 @@
 * The [**OpenMote**](http://www.openmote.com) platform with an OpenBase (available on the develop branch).
 * Any other Linux host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
 
-For a concise overview of 6LBR see,
-* the [**Supported Hardware page**](wiki/Supported-Hardware)
-* a short feature-list: [**6LBR in a Nutshell**](https://github.com/cetic/6lbr/wiki/6LBR-in-a-Nutshell)
-
 ## Status
 
 **Latest release** : [6LBR version 1.3.2](https://github.com/cetic/6lbr/wiki/Releases) (Septembre 2014)
@@ -21,7 +17,9 @@ For a concise overview of 6LBR see,
 
 [**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (09/04/2015)
 
-[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : Non-regression tests OK (09/04/2015)
+[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : Non-regression tests OK (14/04/2015)
+
+[**6LoPWAN-ND branch**](https://github.com/cetic/6lbr/tree/dev-6lowpan-nd) : Simple network OK (14/04/2015)
 
 ## Overview
 
