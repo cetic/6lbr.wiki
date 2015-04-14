@@ -17,7 +17,7 @@
 
 [**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (09/04/2015)
 
-[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : Non-regression tests OK (14/04/2015)
+[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : Non-regression tests OK (09/04/2015)
 
 [**6LoPWAN-ND branch**](https://github.com/cetic/6lbr/tree/dev-6lowpan-nd) : Simple network OK (14/04/2015)
 
