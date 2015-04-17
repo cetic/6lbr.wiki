@@ -13,7 +13,7 @@
 
 **Latest release** : [6LBR version 1.3.2](https://github.com/cetic/6lbr/wiki/Releases) (Septembre 2014)
 
-[**1.3 Maintenance branch**](https://github.com/cetic/6lbr/tree/dev_1.3.3) : Stable (09/04/2015)
+[**1.3 Maintenance branch**](https://github.com/cetic/6lbr/tree/dev_1.3.3) : Stable (17/04/2015)
 
 [**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (09/04/2015)
 
