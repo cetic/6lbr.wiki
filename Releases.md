@@ -1,3 +1,7 @@
+### 6LBR-1.3.3 Packages
+
+Coming soon
+
 ### 6LBR-1.3.2 Packages
 
 #### RaspberryPi
@@ -13,6 +17,25 @@
 *  [cetic-6lbr_1.3.2-0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.2-0_red-io.zip)
 
 ## Changelog
+
+### V1.3.2 --> V1.3.3 Changelog
+
+* 6LoWPAN/RPL
+ * Multi DODAG bugfixes
+ * Support DAG parameter updates
+ * Do not drop partially received segmented packets
+* Slip-Radio
+ * Better Z1 and CC2538 support
+ * Check message format
+ * Add more baud rates
+* Network
+ * Fix multicast snooping on bridge interface
+ * Fix bridge hw address
+ * Fix tap interface down issue
+* BeagleBone
+ * Add Debian support
+ * Add USB scanning issue workaround
+* ...
 
 ### V1.3.1 --> V1.3.2 Changelog
 
@@ -227,17 +250,3 @@
 #### BeagleBone
 
 * Ångström v2012.05 : [cetic-6lbr_1.0-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk)
-
-### Tags
-
-Existing [**6LBR Tags**](https://github.com/cetic/6lbr/tags):
-
-* **6lbr-1.3.2**: 6LBR 1.3.2(2014-04)
-* **6lbr-1.3.1**: 6LBR 1.3.1(2014-04)
-* **6lbr-1.3**: 6LBR 1.3(2014-02)
-* **6lbr-1.2.2**: 6LBR 1.2.2(2014-01)
-* **6lbr-1.2.1**: 6LBR 1.2.1(2013-12)
-* **6lbr-1.2**: 6LBR 1.2(2013-11)
-* **6lbr-1.1 -1**: 6LBR 1.1.1(2013-10)
-* **6lbr-1.1**: 6LBR 1.1 (2013-07)
-* **6lbr-1.0**: 6LBR 1.0 (2013-02)
