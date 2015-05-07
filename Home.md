@@ -11,15 +11,17 @@
 
 ## Status
 
+### Stable release :
+
 **Latest release** : [6LBR version 1.3.2](https://github.com/cetic/6lbr/wiki/Releases) (Septembre 2014)
 
-[**1.3 Maintenance branch**](https://github.com/cetic/6lbr/tree/dev_1.3.3) : Stable (17/04/2015)
+**Maintenance branch** : [dev_1.3.3](https://github.com/cetic/6lbr/tree/dev_1.3.3) Stable (07/05/2015)
 
-[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (09/04/2015)
+### Development releases :
 
-[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : Non-regression tests OK (09/04/2015)
+[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (Latest snapshot: [06/05/2015](https://github.com/cetic/6lbr/tree/develop-20150506))
 
-[**6LoPWAN-ND branch**](https://github.com/cetic/6lbr/tree/dev-6lowpan-nd) : Simple network OK (14/04/2015)
+[**6LoWPAN-ND branch**](https://github.com/cetic/6lbr/tree/dev-6lowpan-nd) : Simple network OK (14/04/2015)
 
 ## Overview
 
