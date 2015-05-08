@@ -1,6 +1,17 @@
 ### 6LBR-1.3.3 Packages
 
-Coming soon
+#### RaspberryPi
+
+* Raspian : [cetic-6lbr-1.3.3_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/rpi/cetic-6lbr_1.3.3_armhf.deb)
+
+#### BeagleBone
+
+* Debian : [cetic-6lbr-1.3.3_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.3.3_armhf.deb)
+* Ångström : Coming soon
+
+#### Redwire IO
+
+*  [cetic-6lbr_1.3.3-0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/red-io/cetic-6lbr_1.3.2-0_red-io.zip)
 
 ## Older releases
 
@@ -8,15 +19,15 @@ Coming soon
 
 #### RaspberryPi
 
-* Raspian : [cetic-6lbr-1.3.2_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.2_armhf.deb)
+* Raspian : [cetic-6lbr-1.3.2_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/rpi/cetic-6lbr_1.3.2_armhf.deb)
 
 #### BeagleBone
 
-* Ångström : [cetic-6lbr_1.3.2-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.2-0_armv7a.ipk)
+* Ångström : [cetic-6lbr_1.3.2-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.3.2-0_armv7a.ipk)
 
 #### Redwire IO
 
-*  [cetic-6lbr_1.3.2-0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.2-0_red-io.zip)
+*  [cetic-6lbr_1.3.2-0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/red-io/cetic-6lbr_1.3.2-0_red-io.zip)
 
 ### 6LBR-1.3.1 Packages
 
@@ -26,7 +37,7 @@ Coming soon
 
 #### BeagleBone
 
-* Ångström v2012.05 : [cetic-6lbr_1.3.1-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3.1-0_armv7a.ipk)
+* Ångström v2012.05 : [cetic-6lbr_1.3.1-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.3.1-0_armv7a.ipk)
 
 #### Redwire IO
 
@@ -36,49 +47,49 @@ Coming soon
 
 #### RaspberryPi
 
-* [cetic-6lbr-1.3_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3_armhf.deb)
+* [cetic-6lbr-1.3_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/rpi/cetic-6lbr_1.3_armhf.deb)
 
 #### BeagleBone
 
-* Ångström v2012.05 : [cetic-6lbr_1.3-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.3-0_armv7a.ipk)
+* Ångström v2012.05 : [cetic-6lbr_1.3-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.3-0_armv7a.ipk)
 
 
 ### 6LBR-1.2.0
 
 #### RaspberryPi
 
-* [cetic-6lbr-1.2-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.2-0_armhf.deb)
+* [cetic-6lbr-1.2-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/rpi/cetic-6lbr_1.2-0_armhf.deb)
 
 #### BeagleBone
 
-* Ångström v2012.05 : [cetic-6lbr_1.2-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.2-0_armv7a.ipk)
+* Ångström v2012.05 : [cetic-6lbr_1.2-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.2-0_armv7a.ipk)
 
 ### 6LBR-1.1.1
 
 #### RaspberryPi
 
-* [**cetic-6lbr-1.1-1_armhf.deb**](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armhf.deb)
+* [**cetic-6lbr-1.1-1_armhf.deb**](https://raw.github.com/wiki/cetic/6lbr/releases/rpi/cetic-6lbr_1.1-1_armhf.deb)
 
 #### BeagleBone
 
-* Ångström v2012.05 : [**cetic-6lbr_1.1-1_armv7a.ipk**](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-1_armv7a.ipk)
+* Ångström v2012.05 : [**cetic-6lbr_1.1-1_armv7a.ipk**](https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.1-1_armv7a.ipk)
 
 ### 6LBR-1.1
 
 #### RaspberryPi
 
-* [cetic-6lbr-1.1-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-0_armhf.deb)
+* [cetic-6lbr-1.1-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/rpi/cetic-6lbr_1.1-0_armhf.deb)
 
 #### BeagleBone
 
-* Ångström v2012.05 : [cetic-6lbr_1.1-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.1-0_armv7a.ipk)
+* Ångström v2012.05 : [cetic-6lbr_1.1-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.1-0_armv7a.ipk)
 
 ### 6LBR-1.0
 
 #### RaspberryPi
 
-* [cetic-6lbr-1.0-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armhf.deb)
+* [cetic-6lbr-1.0-0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/rpi/cetic-6lbr_1.0-0_armhf.deb)
 
 #### BeagleBone
 
-* Ångström v2012.05 : [cetic-6lbr_1.0-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk)
+* Ångström v2012.05 : [cetic-6lbr_1.0-0_armv7a.ipk](https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.0-0_armv7a.ipk)
