@@ -13,13 +13,11 @@
 
 ### Stable release :
 
-**Latest release** : [6LBR version 1.3.2](https://github.com/cetic/6lbr/wiki/Releases) (Septembre 2014)
-
-**Maintenance branch** : [dev_1.3.3](https://github.com/cetic/6lbr/tree/dev_1.3.3) Stable (07/05/2015)
+**Latest release** : [6LBR version 1.3.3](https://github.com/cetic/6lbr/wiki/Releases) (Mai 2015)
 
 ### Development releases :
 
-[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (Latest snapshot: [06/05/2015](https://github.com/cetic/6lbr/tree/develop-20150506))
+[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (Latest snapshot: [08/05/2015](https://github.com/cetic/6lbr/tree/develop-20150508), [changelog](https://github.com/cetic/6lbr/wiki/Snapshot-changelog))
 
 [**6LoWPAN-ND branch**](https://github.com/cetic/6lbr/tree/dev-6lowpan-nd) : Simple network OK (14/04/2015)
 
