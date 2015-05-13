@@ -1,5 +1,7 @@
 ## Snapshot 08-05-2015
 
+### Changelog
+
 * Latest Contiki rebase
 * 6LBR 1.3.3 merge
 * LLSEC integration
@@ -25,3 +27,7 @@
  * Init link metric set to two
  * Better platform split up
  * ....
+
+### Known issues
+
+* none yet :)
