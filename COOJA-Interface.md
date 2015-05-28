@@ -31,10 +31,8 @@ On linux:
 
 To get started, you need a working copy of the 6LBR source code. 
 
-    git clone https://github.com/cetic/6lbr
-    cd 6lbr
-    git submodule update --init
-    cd examples/6lbr
+    git clone --recursive https://github.com/cetic/6lbr
+    cd 6lbr/examples/6lbr
 
 In 6lbr source directory, do the following commands :
 
