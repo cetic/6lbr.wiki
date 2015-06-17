@@ -1,5 +1,6 @@
 6LBR on the Beaglebone should work with any Linux distribution,this page describes the steps to install on *Angstrom distribution*, which is a debian-like operating system optimized for small platform like the Beaglebone.
-To install on Debian, see the [[Install on Linux|Other-Linux-Software-Configuration]] page.
+
+To install on *Debian* or other Linux distribution, see the [[Install on Linux|Other-Linux-Software-Configuration]] page.
 
 This page supposes that you already have an existing installation of Angstrom on an SD card, or that you would like to install one from the official Angstrom repository. In any case, refer to the "*Beaglebone Documentation*":http://beagleboard.org/bone and "*Angstrom Documentation*":http://downloads.angstrom-distribution.org/demo/beaglebone/ for information on how to install Angstrom on Beaglebone.
 
