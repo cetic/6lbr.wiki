@@ -27,17 +27,22 @@ make plugins
 make tools
 ```
 
-h3. Installation and configuration
+h3. Installation
 
 # Install it directly (as root)
 ```
 make install
 ```
-# Update the configuration files as needed. The **/etc/6lbr** folder will contain a list of sample configuration files. Take the one closest to your setup, rename it to **6lbr.conf**, and tweak its settings *[[using the documentation as reference|6LBR-Configuration-file]]*.
 
-# Update your /etc/network/interfaces file (or similar on non Debian distribution) to configure the bridge interface. See the example files in /etc/6lbr/interfaces.example.*
+h3. Configuration
 
+# Chose your run mode, by default 6LBR starts up as Router, but other modes are possible, see [[6LBR-Modes]]
+# Chose your [[interface configuration|6LBR-Interface-Configuration]]
+# Update the configuration file as needed *[[using the documentation as reference|6LBR-Configuration-file]]*.
 # Start the daemon
 ```
 service 6lbr start
 ```
+# Check the connectivity, once 6LBR is started you should be able to ping and reach the web server. If you're not sure of 6LBR address, you can retrieve it in /var/log/6lbr.ip. If this file is not present or empty, that means 6LBR could not start properly
+# Configure the Runtime Parameters, e.g. your network prefix, NAT64, ... in the webserver [[Configuration Page|6LBR-Runtime-Configuration]]
+# Configure your whole network and enjoy :)
