@@ -13,16 +13,19 @@ On MacOS-X, bridging is only supported from Lion onwards
 
 h3. Binaries creation from sources
 
+If you prefer to follow the latest updates rather then use the packages, you can build 6lbr from the sources. The **master** branch will always contain the latest tag and is a stable branch. The **develop** is the unstable work-in-progess, use at your own risk. Periodically, more stable snapshots are created for the develop version.
+
 # Obtain the latest version of 6LBR:
 ```
 git clone https://github.com/cetic/6lbr
 cd 6lbr
 git submodule update --init --recursive
 cd examples/6lbr
+git checkout develop-xxxxx #optional, if you plan to use a develop snapshot</pre>
 ```
 # In 6lbr source directory, do the following commands :
 ```
-make all_native
+make all #all_native for version < 1.4
 make plugins
 make tools
 ```
