@@ -45,46 +45,26 @@ h3. Installation
 
 * Install it :
 <pre>dpkg -i cetic-6lbr-1.3.2-0_armhf.deb </pre>
-* Update the configuration files as needed. The **/etc/6lbr** folder will contain a list of sample configuration files. Take the one closest to your setup, rename it to **6lbr.conf**, and tweak its settings *[[using the documentation as reference|6LBR-Configuration-file]]*.
-* Start the daemon
-<pre>/etc/init.d/6lbr start</pre>
+
+h3. Configuration
+
+See the Configuration section of [[Linux Host|Other-Linux-Software-Configuration]]
 
 h2. Installation from sources
 
-If you prefer to follow the latest updates rather then use the packages, you can build 6lbr from the sources. The **master** branch will always contain the latest tag and is a stable branch. The **develop** is the unstable work-in-progess, use at your own risk.
-
-1. On your RPi, obtain the latest version of 6LBR:
-
-<pre>apt-get update
-apt-get install git libncurses-dev
-git clone https://github.com/cetic/6lbr
-cd 6lbr
-git submodule update --init --recursive
-cd examples/6lbr
-git checkout -b develop origin/develop #optional, if you want bleeding edge version (danger)</pre>
-
-2. In 6lbr source directory, do the following commands. **This take a long time** because it generates a 6lbr binary for each of the supported modes, so you have time for a coffee:
-
-<pre>make all_native
-make plugins
-make tools
-</pre>
-
-3. Install directly using the following command :
-
-This deploys a 6LBR daemon on the native Linux, which will start at boot, using the configuration file in **/etc/6lbr/6lbr.conf**.
-
-<pre>sudo make install
-</pre>
-
-The /etc/6lbr/6lbr.conf file must be configured by hand using one of the example files in the same folder.
+See the Compilation section of [[Linux Host|Other-Linux-Software-Configuration]]
 
 h2. Building the packages yourself
 
-If you would like to build the packages yourself, repeat steps 1 and 2 of the _Installation from sources_ section, then
+If you would like to build the packages yourself :
 
-3. Build the .deb package :
-
-<pre>make rpi_deb</pre>
+# install devscripts packages
+<pre>sudo apt-get install devscripts</pre>
+# repeat steps 1 and 2 of the _Installation from sources_ section
+# Build the .deb package :
+<pre>cd examples/6lbr
+debuild -us -uc</pre>
+# Got get a cup of coffee...
+# When done, your .deb file will be available in `examples/`
 
 Use the generated .deb to install and distribute on your other devices. This allows you to package your own customized version of 6lbr!
