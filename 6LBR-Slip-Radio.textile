@@ -2,7 +2,7 @@ h2. Description
 
 When 6LBR is used on a Linux platform it requires an external piece of hardware running the 802.15.4 radio. On this hardware runs a dedicated firmware implementing the communication protocol between the 6LBR linux process and the 802.15.4 radio. The data are transfered over UART or serial-usb.
 
-By default, the CSMA layer is located inside 6LBR process and the RDC layer is located in the slip-radio. The default RDC is nullrdc.
+By default, the MAC layer is located inside 6LBR process and the RDC layer is located in the slip-radio. The default MAC is CSMA and the default RDC is nullrdc, see below for more information.
 
 h2. Supported platform
 
@@ -34,4 +34,12 @@ Note: Zolertia Z1 and TI CC2538DK code is available only in the 1.3.2 maintenanc
 
 h2. Change CSMA or RDC
 
-TBC
+The default configuration is to have the MAC layer in 6LBR,  and the RDC layer on the slip-radio itself. The advantage is to not drown the slip link with too many messages from the RDC layer (nullrdc is not a problem, obviously, but ContikiMAC or Drowsie are).
+
+The advantage of having CSMA on the Native side is to recover from lost or corrupted packet on a non reliable slip link.
+
+To change the RDC on the slip-radio, you need to update NETSTACK_CONF_RDC
+either update the project-conf.h file
+<pre>#define NETSTACK_CONF_RDC   contikimac_driver</pre>
+or on the make command line
+<pre>make TARGET=xxx DEFINES=NETSTACK_RDC=contikimac_driver</pre>
