@@ -26,6 +26,7 @@ h3. Installation procedure
 
 * Install it :
 <pre>opkg install cetic-6lbr-1.0-0_armv7a.ipk </pre>
+
 h3. Configuration
 
 See the Configuration section of [[Linux Host|Other-Linux-Software-Configuration]]
