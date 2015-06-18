@@ -1,5 +1,12 @@
 6LBR should work with any Debian-like Linux distribution or with MacOS-X. If your distribution is not Debian-like, you might have to manually update the startup scripts.
 
+h3. Download packaged binaries
+
+We provides binary packages for Debian based BeagleBone and Raspberry. Check the "*releases page*":https://github.com/cetic/6lbr/wiki/Releases for the latest packages.
+<pre>wget https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.3.3_armhf.deb
+or
+wget https://raw.github.com/wiki/cetic/6lbr/releases/rpi/cetic-6lbr_1.3.3_armhf.deb</pre>
+
 h2. Installation from sources
 
 h3. Dependencies
