@@ -20,7 +20,7 @@ h2. Manual Installation using .ipk packages
 h3. Download packaged binaries
 
 Download the 6lbr package on the BeagleBone if you do not plan to build it yourself. Check the "*releases page*":https://github.com/cetic/6lbr/wiki/Releases for the latest packages.
-<pre>wget https://raw.github.com/wiki/cetic/6lbr/releases/cetic-6lbr_1.0-0_armv7a.ipk</pre>
+<pre>wget https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.0-0_armv7a.ipk</pre>
 
 h3. Installation procedure
 
