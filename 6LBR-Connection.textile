@@ -1,5 +1,7 @@
 Connecting to 6LBR depends on the [[mode of operation|6LBR-Modes]] and the [[configuration parameters|6LBR-Runtime-Configuration]] as well as the operting system of your host.
 
+See the bottom of the page for accessing 6LBR and the WSN from the Native Host
+
 h3. Connecting to 6LBR in Router mode
 
 In Router mode, the WSN subnet has a different prefix than the Ethernet subnet. By default the WSN subnet has prefix aaaa::/64 and Ethernet subnet has bbbb::/64.
@@ -90,3 +92,9 @@ en0:\
 h4. Manual connection
 
 If you don't want to have a running router advertisement daemon, you can manually configure the prefix in 6LBR in line with the used prefix on the Ethernet segment.
+
+h3. Local connection from Native Host
+
+First of all, if you are using Raw Ethernet, you can not access 6LBR and the WSN from the Native Host.
+
+All the above description applies in tap bridge mode, but you have to replace <pre>eth0</pre> with your bridge interface <pre>br0</pre>
