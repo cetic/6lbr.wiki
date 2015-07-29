@@ -18,8 +18,8 @@ If you're not sure about this one, please **install the package anyways**. It wi
 
 h3. Specific Configuration for USB Slip-Radio motes
 
-Due to a limitation in the kernel serial driver in the current Raspian distribution, you need to modify the system configuration. In the boot partition, open the */boot/cmdline.txt* file and add the following configuration parameter :
-<pre>dwc_otg.speed=1</pre> This  enables the support for the high baudrate usb-serial SLIP connector with the slip-radio mote.
+Due to a limitation in the kernel serial driver on some Raspian distributions, you need to modify the system configuration. In the boot partition, open the */boot/cmdline.txt* file and add the following configuration parameter :
+<pre>dwc_otg.speed=1</pre> This  enables the support for the high baudrate usb-serial SLIP connector with the slip-radio mote. This is needed for CC2531 dongle, Telos slip-radio, ...
 
 h3. Specific configuration for the Nooliberry radio
 
