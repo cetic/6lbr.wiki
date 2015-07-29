@@ -1,11 +1,13 @@
 Note: This page is only relevant for Linux based 6LBR
 
-On Linux platform, you need to link the 6LBR process to your LAN Network, in order to do so you have three possibilities :
+On Linux platform, you need to link the 6LBR application to your LAN Network, in order to do so you have three possibilities. (To make think clearer, you can assume that 6LBR is a VM running on your Linux Host)
 
 ## Raw Ethernet
 
 This is the most easy way but also the most limited one, your Linux Host will not be able to communicate with 6LBR and the WSN directly.
 As the name indicates, the 6LBR use directly the configured Ethernet interface to send and receive packets.
+
+![Raw Ethernet](https://github.com/cetic/6lbr/wiki/images/connection/raw-ethernet.png)
 
 The configuration needed in your /etc/6lbr/6lbr.conf file is (if your Ethernet interface is eth0) :
 
@@ -18,6 +20,8 @@ DEV_ETH=eth0
 ## Bridge mode
 
 This mode requires more configuration, but you will be able to communicate to the 6LBR form the Linux Host. In this mode, 6LBR will create a virtual Ethernet interface, usually tap0. You need to bridge it to your Ethernet interface in order to provide connectivity. The created Bridge interface will replace your Ethernet interface for all purposes.
+
+![Bridge](https://github.com/cetic/6lbr/wiki/images/connection/bridge.png)
 
 The configuration needed in your /etc/6lbr/6lbr.conf file is (if your Ethernet interface is eth0) :
 
@@ -59,6 +63,8 @@ CREATE_BRIDGE=1
 ## Routing mode
 
 This mode is the most powerful, but also the most complex. Instead of creating a bridge to connect the tap0 interface and the et0 interface, you rely on the Linux Host stack to do routing between the two interfaces, either at IP level using actual routes or Ethernet level using ebtables. This is only useful when you have several interfaces or complex routing.
+
+![Routing](https://github.com/cetic/6lbr/wiki/images/connection/routing.png)
 
 The configuration in 6lbr.conf is easy :
 
