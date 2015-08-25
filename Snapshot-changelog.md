@@ -9,8 +9,12 @@
  * Custom build support
  * CC26xx support in 6lbr-demo
  * Runtime node-config refresh
-* Simple Core Interface
+* Simple Core Interface library ([draft-ietf-core-interfaces](https://tools.ietf.org/html/draft-ietf-core-interfaces-03))
  * Observe binding support
+ * CoAP push binding support
+ * Runtime configurable binding
+ * Text, JSON, XML and SenML encoding
+ * Linked list, batch and linked batch support
  * Simple Resource Directory client
  * LWM2M demo
 * Bugfixes
