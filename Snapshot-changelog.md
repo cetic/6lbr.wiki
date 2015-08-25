@@ -16,6 +16,7 @@
  * Text, JSON, XML and SenML encoding
  * Linked list, batch and linked batch support
  * Simple Resource Directory client
+ * IPSO Application Framework demo
  * LWM2M demo
 * Bugfixes
  * LLSEC support bugfixes (Thanks to Gilles Bourgeois)
