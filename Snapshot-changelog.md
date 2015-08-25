@@ -1,3 +1,32 @@
+## Snapshot 25-08-2015
+
+### Changelog
+
+* Features
+ * Rebase on Contiki 3.0
+ * Improved plugins support
+ * Out of tree plugins support
+ * Custom build support
+ * CC26xx support in 6lbr-demo
+ * Runtime node-config refresh
+* Simple Core Interface
+ * Observe binding support
+ * Simple Resource Directory client
+ * LWM2M demo
+* Bugfixes
+ * LLSEC support bugfixes (Thanks to Gilles Bourgeois)
+ * Throughput bug fixes (Thanks to Jai Shukeri)
+ * Fix bad FCS in Cooja
+ * Better support of truncated packets
+ * ...
+
+### Known issues
+
+* CC2538 support is broken due to misaligned addresses in packet management, use develop-20150506 in the meantime
+* nvm-tool does not support yet new configuration parameters
+* Documentation is not up to date
+* Bundled tinyDTLS is not up to date
+
 ## Snapshot 08-05-2015
 
 ### Changelog
