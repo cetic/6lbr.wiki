@@ -1,3 +1,23 @@
+## Snapshot xx-10-2015
+
+### Changelog
+
+* Features
+ * OpenWRT support
+ * Static port mapping in NAT64 (allow inbound connection)
+ * nvm-tool supports all the new parameters
+
+* Bugfixes
+ * CC2538DK alignment issues solved
+ * Big Endian platform support
+ * Various webserver glitches fixed
+ * Wrong month in logs fixed
+ * ...
+
+### Known issues
+* Documentation is not up to date
+* Bundled TinyDTLS is not up to date
+
 ## Snapshot 25-08-2015
 
 ### Changelog
