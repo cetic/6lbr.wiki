@@ -5,7 +5,7 @@
 * Zolertia Z1
 * Redwire Econotag
 * Arago Systems WisMote
-* TI CC2438
+* TI CC2538
 
 THe Native version of 6LBR-Demo is actually 6LBR in 6LR mode.
 
