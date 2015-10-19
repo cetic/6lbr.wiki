@@ -5,13 +5,18 @@
 * Features
  * OpenWRT support
  * Static port mapping in NAT64 (allow inbound connection)
+ * mDNS advertising
  * nvm-tool supports all the new parameters
+ * Webserver improvements
 
 * Bugfixes
+ * Fix CRC when Adress overriding is enabled
  * CC2538DK alignment issues solved
  * Big Endian platform support
+ * Multi-dodag bugfixes
  * Various webserver glitches fixed
  * Wrong month in logs fixed
+ ** LLSEC reboot workaround
  * ...
 
 ### Known issues
