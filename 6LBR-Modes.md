@@ -33,7 +33,7 @@ The SmartBridge mode allows you to :
 
 ### Router mode
 
-In this mode, the 6LBR acts as a full fledged IPv6 Router, interconnecting two IPv6 subnets. The WSN subnet is managed by the RPL protocol and the Ethernet subnet is managed by IPv6 NDP. In this mode, the 6LBR provides a virtual second interface to Contiki thanks to the packet filter module. This mode works more like a Gateway between Ethernet and 6Lowpan RPL. Outgoing packets source address will be updated as eth_ip_local_addr. 
+In this mode, the 6LBR acts as a full fledged IPv6 Router, interconnecting two IPv6 subnets. The WSN subnet is managed by the RPL protocol and the Ethernet subnet is managed by IPv6 NDP. In this mode, the 6LBR provides a virtual second interface to Contiki thanks to the packet filter module. This mode works more like a Gateway between Ethernet and 6Lowpan RPL. Outgoing packets source address from RPL side will be updated as eth_ip_local_addr. 
 
 The Router moder allows you to : 
 * Isolate WSN mesh into its own subnet, therefore clearly identifying the WSN nodes.
