@@ -43,7 +43,7 @@ In 6lbr source directory, do the following commands :
 
 Navigate to the 'test' folder inside the 6lbr examples directory:
 
-    cd example/6lbr/test
+    cd examples/6lbr/test
 
 This folder contains the full Python-based framework for 6LBR regression tests and performance tests. We are not going to use the test framework in this guide, we only want to setup a Simulated WSN and connect it to a 6LBR instance. To do so, there are ready-made Makefile targets for that:
 
@@ -86,7 +86,7 @@ These are the PTYs on which you can send serial commands from outside of COOJA d
 
 Open a second console:
 
-    cd example/6lbr/test
+    cd examples/6lbr/test
     sudo make launch-6lbr-router-1-cooja
 
 This will start an instance of 6LBR, in Router Mode, and connect to a slip-radio on port 60001. If you are interested in reproducing this with your own setting, it is useful to open the Makefile and see what's in the target:
