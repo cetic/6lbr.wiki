@@ -1,12 +1,17 @@
-6LBR is an enhanced version of Contiki's 6LoWPAN Border Router solution. Compared to [existing border router solutions](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions), 6LBR is the only stand-alone router which doesn't require a Linux host for routing while smartly interconnecting IPv6/NDP mechanisms and RPL.
+CETIC 6LBR is an 6LoWPAN/RPL Border Router solution. 6LBR can work as stand-alone router on embedded hardware or on a Linux host. 6LBR is designed for flexibility, it can be configured to support various network topologies while smartly interconnecting the WSNs with the IP world.
 
 6LBR is deployment-ready for industrial use-cases; you don't need to be a Contiki expert to get started with it. It runs out-of-the-box on low-cost and open hardware platforms:
 
-* The [**RaspberryPi**](http://www.raspberrypi.org/faqs) coupled with a [**Nooliberry daughter board**](https://github.com/Noolitic/Nooliberry/wiki) by [**NooliTIC**](http://www.noolitic.com).
-* The [**Redwire IO**](http://www.redwirellc.com/collections/frontpage/products/io-embedded-router-contiki-based) embedded router
-* The [**Redwire Econotag**](http://www.redwirellc.com/store/node/1) with an attached ethernet chip.
-* The [**TI CC2538DK**](http://www.ti.com/tool/cc2538dk) with an attached ethernet chip.
-* The [**OpenMote**](http://www.openmote.com) platform with an OpenBase (available on the develop branch).
+**Embedded routers** :
+* [**Redwire IO**](http://www.redwirellc.com/collections/frontpage/products/io-embedded-router-contiki-based) embedded router
+* [**Redwire Econotag**](http://www.redwirellc.com/store/node/1) with an attached Ethernet chip.
+* [**TI CC2538DK**](http://www.ti.com/tool/cc2538dk) with an attached Ethernet chip.
+* [**OpenMote**](http://www.openmote.com) platform with an OpenBase (available on the develop branch).
+
+**Linux hosts**:
+* [**RaspberryPi**](http://www.raspberrypi.org/)
+* [**BeagleBone**](http://www.beaglebone.org/)
+* [**OpenWRT**](https://openwrt.org/)
 * Any other Linux host with ethernet and USB interfaces, coupled with a USB mote running the Slip-Radio Contiki application.
 
 ## Status
