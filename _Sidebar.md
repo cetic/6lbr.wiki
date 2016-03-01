@@ -1,5 +1,5 @@
 * [Home](https://github.com/cetic/6lbr/wiki)
-* [6LBR in a Nutshell](https://github.com/cetic/6lbr/wiki/6LBR-in-a-Nutshell)
+* [Features](https://github.com/cetic/6lbr/wiki/6LBR-in-a-Nutshell)
 * [Supported Hardware](https://github.com/cetic/6lbr/wiki/Supported-Hardware)
 * [Download](https://github.com/cetic/6lbr/wiki/Releases)
 * [Changelog](https://github.com/cetic/6lbr/wiki/Changelog)
