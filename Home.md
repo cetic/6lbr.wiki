@@ -4,6 +4,8 @@ CETIC 6LBR is an 6LoWPAN/RPL Border Router solution. 6LBR can work as stand-alon
 
 ## Status
 
+Note : This Wiki is slowly updated for the upcoming 1.4.0 release
+
 ### Stable release :
 
 **Latest release** : [6LBR version 1.3.3](https://github.com/cetic/6lbr/wiki/Releases) (Mai 2015)
