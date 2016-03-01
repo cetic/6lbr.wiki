@@ -37,6 +37,9 @@ Any Linux host with Ethernet and USB interfaces, coupled with a mote running the
 ### RaspberryPi
 
 The [**RaspberryPi**](http://www.raspberrypi.org/faqs) (RPi) is a low-cost ARM based computer the size of a credit card. The RPi ships with a 100Mbit ethernet interface.
+
+[![A RaspberryPi with Nooliberry][6]][5]
+
 To get started with a RaspberryPi Border Router, follow the [**RaspberryPi software configuration documentation**](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration).
 
 
