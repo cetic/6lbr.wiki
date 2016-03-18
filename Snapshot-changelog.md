@@ -1,30 +1,40 @@
-## Snapshot xx-10-2015
+## Snapshot xx-03-2016
 
 ### Changelog
 
 * Features
  * OpenWRT support
  * Static port mapping in NAT64 (allow inbound connection)
+ * NAT64 prefix configuration
  * mDNS advertising
+ * DNS Forwarder
+ * RDNSS support
  * nvm-tool supports all the new parameters
  * Support dynamic tap interface
  * Webserver improvements
+ * RPL stability fixes from Contiki
+ * Node approval
+ * 6lowpan context configuration (limited)
+ * RFC 4193 configuration script
+ * Latest TinyDTLS integration
  * ...
 
 * Bugfixes
  * Fix CRC when Adress overriding is enabled
  * CC2538DK alignment issues solved
+ * Loss of connectivity in SmartBridge mode
  * Big Endian platform support
  * Multi-dodag bugfixes
  * Fix CSMA infinite retransmissions
  * Various webserver glitches fixed
  * Wrong month in logs fixed
  * LLSEC reboot workaround
+ * Global DODAG id correction
+ * Core-Interface / LWM2M / IPSO bugfixes
  * ...
 
 ### Known issues
 * Documentation is not up to date
-* Bundled TinyDTLS is not up to date
 
 ## Snapshot 25-08-2015
 
