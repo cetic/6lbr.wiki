@@ -12,7 +12,7 @@ Note : This Wiki is slowly updated for the upcoming 1.4.0 release
 
 ### Development releases :
 
-[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (Latest snapshot: [25/08/2015](https://github.com/cetic/6lbr/tree/develop-20150825), [changelog](https://github.com/cetic/6lbr/wiki/Snapshot-changelog))
+[**Develop branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (Latest snapshot: [23/03/2016](https://github.com/cetic/6lbr/tree/develop-20160323), [changelog](https://github.com/cetic/6lbr/wiki/Snapshot-changelog))
 
 [**6LoWPAN-ND branch**](https://github.com/cetic/6lbr/tree/dev-6lowpan-nd) : Simple network OK (14/04/2015)
 
