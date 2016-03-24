@@ -2,9 +2,15 @@
 
 h3. How to build the node
 
+TinyDTLS must be manually configured before use. To do so, navigate to apps/tinydtls and run reconf.sh to create the necessary configuration files.
+The script requires the autoconf package to be installed in your system.
+
 In examples/6lbr-demo :
 
 <pre>make TARGET=wismote WITH_TINYDTLS=1 WITH_COAPSERVER=1 WITH_DTLS_COAP=1</pre>
+
+Argument WITH_DTLS_COAP=1 must be used in conjunction with WITH_TINYDTLS=1 for TinyDTLS to build.
+This allows diferent DTLS implementations to be developed and dynamically included in the future.
 
 Upload the firmware to the node :
 
