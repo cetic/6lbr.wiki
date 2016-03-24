@@ -3,25 +3,27 @@
 * [Supported Hardware](https://github.com/cetic/6lbr/wiki/Supported-Hardware)
 * [Download](https://github.com/cetic/6lbr/wiki/Releases)
 * [Changelog](https://github.com/cetic/6lbr/wiki/Changelog)
-* Installation:
+* **Installation**:
     * [RaspberryPi](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration)
     * [Redwire IO](https://github.com/cetic/6lbr/wiki/Redwire-IO-Configuration)
     * [Econotag](https://github.com/cetic/6lbr/wiki/Econotag-Configuration)
     * [BeagleBone](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
     * [CC2538DK](https://github.com/cetic/6lbr/wiki/CC2538DK-Software-Configuration)
     * [Linux PC](https://github.com/cetic/6lbr/wiki/Other-Linux-Software-Configuration)
-* Configuration
+* **Configuration**
     * [6lbr.conf](https://github.com/cetic/6lbr/wiki/6LBR-Configuration-file)
     * [Slip-radio](https://github.com/cetic/6lbr/wiki/6LBR-Slip-Radio)
     * [Runtime configuration](https://github.com/cetic/6lbr/wiki/6LBR-Runtime-Configuration)
     * [Interface configuration](https://github.com/cetic/6lbr/wiki/6LBR-Interface-Configuration)
     * [Modes of Operation](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
     * [Node config](https://github.com/cetic/6lbr/wiki/6LBR-Node-Config)
-* Deployment
+* **Deployment**
     * [Connecting to 6LBR](https://github.com/cetic/6lbr/wiki/6LBR-Connection)
     * [Connecting 6LBR to the Internet](https://github.com/cetic/6lbr/wiki/6LBR-Connection-to-the-Internet)
     * [6LBR-Demo nodes](https://github.com/cetic/6lbr/wiki/6LBR-Node)
     * [Multiple 6LBR](https://github.com/cetic/6lbr/wiki/Multiple-6LBR)
+* **Documentation**
+    * [[6lbr.conf|6LBR-Configuration-file]]
 * Webserver
     * [Overview](https://github.com/cetic/6lbr/wiki/Webserver-Overview)
     * [Sensors](https://github.com/cetic/6lbr/wiki/Webserver-Sensors)
