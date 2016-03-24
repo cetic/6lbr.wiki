@@ -25,7 +25,10 @@
 * **Documentation**
     * [[6lbr.conf|6LBR-Configuration-file]]
     * [[Webserver]]
+    * [[Node config|6LBR-Node-Config]]
+    * [[RPL]]
     * [[NAT64]]
+    * [[DNS Proxy]]
 * **Development**
     * [Packet filter](https://github.com/cetic/6lbr/wiki/Packet-Filter)
     * [ND Proxy](https://github.com/cetic/6lbr/wiki/Nd-Proxy)
@@ -39,12 +42,12 @@
     * [Delta with Contiki](https://github.com/cetic/6lbr/wiki/Contiki-delta)
 * [Tutorials](https://github.com/cetic/6lbr/wiki/Tutorials)
 * [FAQ](https://github.com/cetic/6lbr/wiki/FAQ)
-* Tools
+* **Tools**
     * [Test Framework](https://github.com/cetic/6lbr/wiki/6LBR-Test-Environment)
     * [NVM Tool](https://github.com/cetic/6lbr/wiki/Nvm-Tool)
     * [NVM proxy](https://github.com/cetic/6lbr/wiki/Nvm-Proxy)
     * [Foren6](http://cetic.github.io/foren6/)
-* Examples
+* **Examples**
     * [Hello 6LBR!](https://github.com/cetic/6lbr/wiki/Example-1:-Hello-6LBR)
     * [Prefix Propagation](https://github.com/cetic/6lbr/wiki/Example-2:-Prefix-Propagation)
     * [6LBR & Simulated WSN](https://github.com/cetic/6lbr/wiki/COOJA-Interface)
