@@ -31,6 +31,7 @@
     * [[Node config|6LBR-Node-Config]]
     * [[Node info]]
     * [[RPL]]
+    * [[Router Advertisement]]
     * [[NAT64]]
     * [[LLSEC]]
     * [[DNS Proxy]]
