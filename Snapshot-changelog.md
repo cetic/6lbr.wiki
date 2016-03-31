@@ -1,3 +1,17 @@
+## Snapshot xx-04-2016
+
+### Changelog
+
+* Features
+  * Basic CC26xx support for low power BR
+  * Runtime configuration of log level
+  * NAT64 links in sensors page
+
+* Bugfixes
+  * Wrong first hop when doing trace route
+  * Store and log IPv4 address when NAT64 is enabled
+  * Increase uip_buf in 6lbr-demo to cope with large DNS replies
+
 ## Snapshot 23-03-2016
 
 ### Changelog
