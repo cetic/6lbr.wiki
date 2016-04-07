@@ -6,11 +6,14 @@
   * Basic CC26xx support for low power BR
   * Runtime configuration of log level
   * NAT64 links in sensors page
+  * Static route support
+  * Tap/bridge interface autoconfiguration
 
 * Bugfixes
   * Wrong first hop when doing trace route
   * Store and log IPv4 address when NAT64 is enabled
   * Increase uip_buf in 6lbr-demo to cope with large DNS replies
+  * Fix infinite lifetime route in RPL
 
 ### Known issues
 * Documentation is not up to date
