@@ -1,4 +1,60 @@
-### V1.3.2 --> V1.3.3 Changelog
+For the snapshot release, see the [[Snapshot changelog]] page
+
+### 1.4.0
+
+* Features
+  * Link layer Security
+  * NAT 64 / Dual stack
+  * RDNSS
+  * DNS Forwarder
+  * mDNS advertising
+  * Static port mapping
+  * Node Info (PRR, Hop Count, Parent Switch, ...)
+* Platform
+  * OpenMote
+  * CC26xx (experimental)
+  * OpenWRT
+* Network
+  * 6lowpan context configuration (limited)
+  * RPL stability bugfixes
+  * Static route support
+  * Tap/bridge interface autoconfiguration
+  * RFC 4193 configuration script
+* Updates
+  * Rebased on Contiki 3.0
+  * TinyDTLS 1.9
+  * RFC CoAP
+* Development
+  * User plugins
+  * Out of tree development
+  * Modular webserver
+  * New configuration file
+* 6lbr-demo
+  * Simple Core Interface library
+  * CC26xx support
+* Simple Core Interface library ([draft-ietf-core-interfaces](https://tools.ietf.org/html/draft-ietf-core-interfaces-03))
+ * Observe binding support
+ * CoAP push binding support
+ * Runtime configurable binding
+ * Text, JSON, XML and SenML encoding
+ * Linked list, batch and linked batch support
+ * Simple Resource Directory client
+ * IPSO Application Framework demo
+ * LWM2M demo
+* Bugfixes
+ * Slip-Radio throughput improvements
+ * Fix CRC when Adress overriding is enabled
+ * CC2538DK alignment issues solved
+ * Loss of connectivity in SmartBridge mode
+ * Big Endian platform support
+ * Multi-dodag bugfixes
+ * Fix CSMA infinite retransmissions
+ * Various webserver glitches fixed
+ * Wrong month in logs fixed
+ * LLSEC reboot workaround
+ * Global DODAG id correction
+
+### V1.3.3
 
 * 6LoWPAN/RPL
  * Multi DODAG bugfixes
@@ -17,7 +73,7 @@
  * Add USB scanning issue workaround
 * ...
 
-### V1.3.1 --> V1.3.2 Changelog
+### V1.3.2
 
 * Features
  * CC2538DK+ENC28J60 support
@@ -37,7 +93,7 @@
  * Non regression tests are more reliable
  * …
 
-### V1.3 --> V1.3.1 Changelog
+### V1.3.1
 
 * Features
   * Redwire-IO support
@@ -55,7 +111,7 @@
   * Fix failing tests in test framework
   * …
 
-### V1.2.2 --> V1.3 Changelog
+### V1.2.2
 
 * Features
   * Contiki 2.7 merge
@@ -83,7 +139,7 @@
   * Better support for slip-radio on Econotag
   * Display sensors in Sensors page even without udp-client
 
-### V1.2 --> V1.2.2 Changelog
+### V1.2.1
 
 * Bugfixes
   * Make install now works again
@@ -93,7 +149,7 @@
   * Add DTLS Echo server
   * MSP430 20 Bits support
 
-### V1.1.1 --> V1.2 Changelog
+### V1.2
 
 * Reliability
   * Detect slip packet loss to avoid queue exhaustion
@@ -129,7 +185,7 @@
   * Fix UDP statistics
   * ...
 
-### V1.1 --> V1.1.1 Changelog
+### V1.1.1
 
 * Bugfixes
  * 6LoWPAN fragmentation much more stable
@@ -146,7 +202,7 @@
  * Fragmentation test
  * Prefix switching test
 
-### V1.0 --> V1.1 Changelog
+### V1.1
 
 * Multiple Border Router support
 * Multiple Border Router synchronisation support (Experimental)
