@@ -1,8 +1,9 @@
-## Snapshot xx-04-2016
+## Snapshot 21-04-2016
 
 ### Changelog
 
 * Features
+  * [[Zoul|http://www.zolertia.com/]] platform support (contributed by Antonio Liñán)
   * Basic CC26xx support for low power BR
   * Runtime configuration of log level
   * NAT64 links in sensors page
