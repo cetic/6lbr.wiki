@@ -30,6 +30,12 @@ To use the CC2538DK as a Border Router, follow the [**CC2538DK configuration doc
 
 The [**OpenMote**](http://www.openmote.com) platform with an OpenBase can be used as the 6lbr platform itself (available on the develop branch).
 
+### Zolertia Ethernet IoT Gateway
+
+![](http://i.imgur.com/nkCFuuKm.jpg)
+
+The **Zolertia Ethernet IoT Gateway** provides a 6lbr platform in a bundle, allowing active POE (power over Ethernet) support.  Instructions on how to Install and configure the device are available in [Zolertia's 6lbr wiki page](https://github.com/Zolertia/Resources/wiki/6lbr).  Instructions on how to use an existing RE-Mote or Firefly with an ENC28J60 module are available as well.  Support for the platform is already available in the develop branch.
+
 ## Linux hosts
 
 Any Linux host with Ethernet and USB interfaces, coupled with a mote running the Slip-Radio Contiki application, can run 6LBR. We maintain packages for RaspberryPi and BeagleBone platforms.
