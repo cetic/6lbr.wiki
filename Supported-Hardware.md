@@ -34,7 +34,7 @@ The [**OpenMote**](http://www.openmote.com) platform with an OpenBase can be use
 
 ![](http://i.imgur.com/nkCFuuKm.jpg)
 
-The **Zolertia Ethernet IoT Gateway** provides a 6lbr platform in a bundle, allowing active POE (power over Ethernet) support.  Instructions on how to Install and configure the device are available in [Zolertia's 6lbr wiki page](https://github.com/Zolertia/Resources/wiki/6lbr).  Instructions on how to use an existing RE-Mote or Firefly with an ENC28J60 module are available as well.  Support for the platform is already available in the develop branch.
+The **Zolertia Ethernet IoT Gateway** provides a 6lbr platform in a bundle, allowing active POE (power over Ethernet) support.  Instructions on how to Install and configure the device are available in [**Zolertia's 6lbr wiki page**](https://github.com/Zolertia/Resources/wiki/6lbr).  Instructions on how to use an existing RE-Mote or Firefly with an [**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/) module are available as well.  Support for the platform is already available in the develop branch.
 
 ## Linux hosts
 
