@@ -10,6 +10,7 @@
     * [Econotag](https://github.com/cetic/6lbr/wiki/Econotag-Configuration)
     * [BeagleBone](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
     * [CC2538DK](https://github.com/cetic/6lbr/wiki/CC2538DK-Software-Configuration)
+    * [Zolertia Zoul: ETH-GW/RE-Mote](https://github.com/Zolertia/Resources/wiki/6lbr)
     * [Linux PC](https://github.com/cetic/6lbr/wiki/Other-Linux-Software-Configuration)
 * **Configuration**
     * [Modes of Operation](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
