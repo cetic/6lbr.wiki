@@ -1,6 +1,25 @@
 ## Configuration of the WSN network
 
-The configuration of the WSN network is primarily the configuration of the IP parameters, the physical layer and the RPL parameters are configured in another sections.
+## 802.15.4 configuration
+
+The 802.15.4 section allows the configuration of the radio parameters, only high level parameters can be modified.
+
+[[screenshots/Config-802.15.4.png]]
+
+* **Channel** : 802.15.4 channel used by the radio
+* **PAN-ID** : 802.15.4 PAN-ID used by the radio, on Native platform this parameter can not be modified
+
+## MAC configuration
+
+The MAC section allows the selection of the current MAC layer
+
+[[screenshots/Config-MAC.png]]
+
+* **MAC Layer** : MAC layer to be used, currently only CSMA and NullMAC are selectable.
+
+## IP configuration
+
+The configuration of the LAN network is primarily the configuration of the IP parameters
 
 [[screenshots/config-WSN-IP.png]]
 
@@ -12,7 +31,7 @@ The configuration of the WSN network is primarily the configuration of the IP pa
 * **DNS Server** : Address of the DNS server to be used when the [[DNS Proxy]] functionality is used.
 * **Filter Node** : If enabled, nodes that are not registered in [[Node Config|6LBR Node Config]] are not allowed to join the network.
 
-In addition, if 6LBR is running in NDP Router mode, the [[RA Daemon|Router advertisement]] can be used to auto configure the network instead of using RPL.
+The Network Management configuration is done in the [[RPL]] section or, if 6LBR is running in NDP Router mode, in the [[RA Daemon|Router advertisement]] section.
 
 ### 6LoWPAN Context
 
