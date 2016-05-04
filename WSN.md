@@ -9,8 +9,8 @@ The configuration of the WSN network is primarily the configuration of the IP pa
 * **6lowpan context** : Prefix associated with the 6LoWPAN Context 0 (see below)
 * **Address autoconfiguration** : If enabled, the 6LBR address on the WSN network will be created by combining the Prefix and the WSN IID (i.e. the converted MAC-64 address). If disabled, the manual address is used.
 * **Manual address** : The 6LBR address on the WSN network if address auto configuration is disabled.
-* **DNS Server** : Address of the DNS server to be used when the DNS Proxy functionality is used.
-* **Filter Node** : If enabled, nodes that are not registered in Node Config are not allowed to join the network.
+* **DNS Server** : Address of the DNS server to be used when the [[DNS Proxy]] functionality is used.
+* **Filter Node** : If enabled, nodes that are not registered in [[Node Config|6LBR Node Config]] are not allowed to join the network.
 
 In addition, if 6LBR is running in NDP Router mode, the [[RA Daemon|Router advertisement]] can be used to auto configure the network instead of using RPL.
 
