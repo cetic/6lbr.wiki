@@ -1,26 +1,21 @@
-## Node configuration file
+## Node configuration
 
-The Node configuration file allows per node configuration. Currently, only a few parameters are configurable using this file.
+The Node configuration module allows to associate configuration parameters to nodes using their MAC address. Currently, only a few parameters are configurable.
 
-The node configuration file is specified in [[6lbr.conf|6lbr-configuration-file]], using `NODE_CONFIG`. For example :
+## Display
 
-    NODE_CONFIG=/etc/6lbr/node_config.conf
+The current configuration can be seen in the Webserver in the Node Configuration page
 
-Each node entry has the following syntax, all the parameters are optional.
+[[screenshots/Config-Sensors.png]]
 
-    [<MAC Address>]
-    name=<node name>
-    coap=<NAT64 coap port>
-    http=<NAT64 http port>
+## Node name
 
-Example :
+User friendly name of the node, used in the status pages
 
-<pre>
-[00:12:4b:00:06:a0:09:87]
-name=Sensortag-1
-coap=10087
-</pre>
+## NAT64 port mapping
+
+If [[NAT64 static port mapping|NAT64]] is activated, the port mapping can be used to associate a port to CoAP and HTTP connections.
 
 ## Node filtering
 
-If activated, the Border Router will create routes only for the nodes present in the node configuration file and block traffic for the nodes not present.
+If activated, the Border Router will create routes only for the nodes present in the node configuration file and block traffic for the nodes not present. Node filtering can be activated in the [[WSN configuration|WSN]] section
