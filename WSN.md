@@ -2,7 +2,7 @@
 
 The configuration of the WSN network is primarily the configuration of the IP parameters, the physical layer and the RPL parameters are configured in another sections.
 
-[[screenshots/Config-WSN-IP.png]]
+[[screenshots/config-WSN-IP.png]]
 
 * **Prefix** : The prefix is the network wide prefix, all address sharing this prefix are considered on-link.
 * **Prefix length** : Significant bits of the prefix, should be 64 in most configuration.
