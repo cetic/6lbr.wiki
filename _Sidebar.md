@@ -18,7 +18,7 @@
     * [Slip-radio](https://github.com/cetic/6lbr/wiki/6LBR-Slip-Radio)
     * [Runtime configuration](https://github.com/cetic/6lbr/wiki/6LBR-Runtime-Configuration)
     * [Interface configuration](https://github.com/cetic/6lbr/wiki/6LBR-Interface-Configuration)
-    * [Node config](https://github.com/cetic/6lbr/wiki/6LBR-Node-Config)
+    * [[Node config|6LBR-Node-Config-File]]
 * **Deployment**
     * [Connecting to 6LBR](https://github.com/cetic/6lbr/wiki/6LBR-Connection)
     * [Connecting 6LBR to the Internet](https://github.com/cetic/6lbr/wiki/6LBR-Connection-to-the-Internet)
