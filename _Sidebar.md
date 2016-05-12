@@ -36,12 +36,13 @@
     * [[LLSEC]]
     * [[DNS Proxy]]
     * [[DTLS|Dtls]]
-* **Development**
+* **Extensions**
     * [[Ifup/Ifdown|Ifup-ifdown-scripts]]
     * [[Plugins]]
     * [[Webserver|Webserver-extension]]
     * [[Configuration|Configuration-extension]]
     * [[Custom build]]
+    * [[Packaging]]
 * **Tools**
     * [Test Framework](https://github.com/cetic/6lbr/wiki/6LBR-Test-Environment)
     * [NVM Tool](https://github.com/cetic/6lbr/wiki/Nvm-Tool)
