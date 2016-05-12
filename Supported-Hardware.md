@@ -2,6 +2,16 @@ This page enumerates the known working hardware configurations for 6LBR.
 
 ## Embedded routers
 
+### OpenMote
+
+The [**OpenMote**](http://www.openmote.com) platform with an OpenBase can be used as the 6lbr platform itself (available from release 1.4.0).
+
+### Zolertia Ethernet IoT Gateway
+
+![](http://i.imgur.com/nkCFuuKm.jpg)
+
+The **Zolertia Ethernet IoT Gateway** provides a 6lbr platform in a bundle, allowing active POE (power over Ethernet) support.  Instructions on how to Install and configure the device are available in [**Zolertia's 6lbr wiki page**](https://github.com/Zolertia/Resources/wiki/6lbr).  Instructions on how to use an existing [**RE-Mote**](https://github.com/Zolertia/Resources/wiki/RE-Mote) or [**Firefly**](https://github.com/Zolertia/Resources/wiki/Firefly) with an [**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/) module are available as well.  Support for the platform is already available from release 1.4.0.
+
 ### The Redwire IO
 
 The [**Redwire IO**](http://www.redwirellc.com/collections/frontpage/products/io-embedded-router-contiki-based) embedded router can be used as 6LBR, using the integrated ethernet controller
@@ -26,15 +36,9 @@ The [**TI CC2538DK**](http://www.ti.com/tool/cc2538dk) can be used as the 6lbr p
 
 To use the CC2538DK as a Border Router, follow the [**CC2538DK configuration documentation**](https://github.com/cetic/6lbr/wiki/CC2538DK-Software-Configuration).
 
-### OpenMote
+### TI CC2650DK
 
-The [**OpenMote**](http://www.openmote.com) platform with an OpenBase can be used as the 6lbr platform itself (available on the develop branch).
-
-### Zolertia Ethernet IoT Gateway
-
-![](http://i.imgur.com/nkCFuuKm.jpg)
-
-The **Zolertia Ethernet IoT Gateway** provides a 6lbr platform in a bundle, allowing active POE (power over Ethernet) support.  Instructions on how to Install and configure the device are available in [**Zolertia's 6lbr wiki page**](https://github.com/Zolertia/Resources/wiki/6lbr).  Instructions on how to use an existing [**RE-Mote**](https://github.com/Zolertia/Resources/wiki/RE-Mote) or [**Firefly**](https://github.com/Zolertia/Resources/wiki/Firefly) with an [**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/) module are available as well.  Support for the platform is already available in the develop branch.
+The [**TI CC2650DK**](http://www.ti.com/tool/cc2650dk) can be used as the 6lbr platform itself, with an attached Ethernet chip development kit ([**ENC26J80-H**](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/))
 
 ## Linux hosts
 
