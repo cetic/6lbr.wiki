@@ -11,6 +11,7 @@ For the snapshot release, see the [[Snapshot changelog]] page
   * Static port mapping
   * Node Info (PRR, Hop Count, Parent Switch, ...)
 * Platform
+  * Zolertia Zoul/RE-Mote
   * OpenMote
   * CC26xx (experimental)
   * OpenWRT
