@@ -1,26 +1,34 @@
-6LBR should work with any Debian-like Linux distribution or with MacOS-X. If your distribution is not Debian-like, you might have to manually update the startup scripts.
+6LBR should work with any Linux distribution or with MacOS-X. If your distribution is not Debian-like, you might have to manually update the start-up scripts or the dependencies.
 
-h3. Download packaged binaries
+This page describes the generic Linux installation, see the [[RaspberryPi|RaspberryPi-Software-Configuration]] or [[BeagleBone]] pages for platform specific remarks.
 
-We provides binary packages for Debian based BeagleBone and Raspberry. Check the "*releases page*":https://github.com/cetic/6lbr/wiki/Releases for the latest packages.
-<pre>wget https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.3.3_armhf.deb
-or
-wget https://raw.github.com/wiki/cetic/6lbr/releases/rpi/cetic-6lbr_1.3.3_armhf.deb</pre>
-
-h2. Installation from sources
-
-h3. Dependencies
+h2. Dependencies
 
 libncurses is required for building Contiki and bridge-utils for the tap-bridging mode. For example for Debian, you can install it using the following command :
 ```
 apt-get install libncurses5-dev bridge-utils
 ```
 
-On MacOS-X, bridging is only supported from Lion onwards
+On MacOS-X, bridging is only supported from Lion onwards.
 
-h3. Binaries creation from sources
+h2. Binary package installation
+
+6LBR can be installed using .deb packages. You can either build the packages yourself, or download the .deb file hosted on the 6LBR project website.
+
+h3. Download
+
+We provides binary packages for Debian based BeagleBone and Raspberry. Check the "*releases page*":https://github.com/cetic/6lbr/wiki/Releases for the latest packages.
+<pre>wget https://raw.github.com/wiki/cetic/6lbr/releases/rpi/cetic-6lbr_1.4.0_armhf.deb</pre>
+
+h3. installation
+
+<pre>dpkg -i cetic-6lbr_1.3.3_armhf.deb </pre>
+
+h2. Installation from sources
 
 If you prefer to follow the latest updates rather then use the packages, you can build 6lbr from the sources. The **master** branch will always contain the latest tag and is a stable branch. The **develop** is the unstable work-in-progess, use at your own risk. Periodically, more stable snapshots are created for the develop version.
+
+h3. Download
 
 # Obtain the latest version of 6LBR:
 ```
@@ -30,6 +38,9 @@ git submodule update --init --recursive
 cd examples/6lbr
 git checkout develop-xxxxx #optional, if you plan to use a develop snapshot</pre>
 ```
+
+h3. build
+
 # In 6lbr source directory, do the following commands :
 ```
 make all #all_native for version < 1.4
@@ -42,9 +53,10 @@ h3. Installation
 # Install it directly (as root)
 ```
 make install
+make plugins-install
 ```
 
-h3. Configuration
+h2. Configuration
 
 # Chose your run mode, by default 6LBR starts up as Router, but other modes are possible, see [[6LBR-Modes]]
 # Chose your [[interface configuration|6LBR-Interface-Configuration]]
