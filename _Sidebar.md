@@ -10,6 +10,7 @@
     * [Redwire Econotag](https://github.com/cetic/6lbr/wiki/Econotag-Configuration)
     * [TI CC2538DK](https://github.com/cetic/6lbr/wiki/CC2538DK-Software-Configuration)
     * [Zolertia Zoul: ETH-GW/RE-Mote](https://github.com/Zolertia/Resources/wiki/6lbr)
+    * [OpenMote](https://github.com/cetic/6lbr/wiki/OpenMote-Installation)
 * **Configuration**
     * [Modes of Operation](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
     * [6lbr.conf](https://github.com/cetic/6lbr/wiki/6LBR-Configuration-file)
