@@ -8,7 +8,6 @@
     * [RaspberryPi](https://github.com/cetic/6lbr/wiki/RaspberryPi-Software-Configuration)
     * [Redwire IO](https://github.com/cetic/6lbr/wiki/Redwire-IO-Configuration)
     * [Econotag](https://github.com/cetic/6lbr/wiki/Econotag-Configuration)
-    * [BeagleBone](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
     * [CC2538DK](https://github.com/cetic/6lbr/wiki/CC2538DK-Software-Configuration)
     * [Zolertia Zoul: ETH-GW/RE-Mote](https://github.com/Zolertia/Resources/wiki/6lbr)
     * [Linux PC](https://github.com/cetic/6lbr/wiki/Other-Linux-Software-Configuration)
@@ -58,7 +57,8 @@
     * [COAP Server](https://github.com/cetic/6lbr/wiki/Example-4:-Coap-Server)
     * [DTLS-COAP Server](https://github.com/cetic/6lbr/wiki/Example-:-Dtls-Coap-Server)
 * **[Tutorials](https://github.com/cetic/6lbr/wiki/Tutorials)**
-* **Internal**
+* **Internal and old**
+    * [Angstrom installation](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
     * [Packet filter](https://github.com/cetic/6lbr/wiki/Packet-Filter)
     * [ND Proxy](https://github.com/cetic/6lbr/wiki/Nd-Proxy)
     * [Prefix Management](https://github.com/cetic/6lbr/wiki/Prefix-Management)
