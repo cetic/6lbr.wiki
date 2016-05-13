@@ -1,3 +1,24 @@
+### 6LBR-1.4.0 Packages
+
+#### RaspberryPi
+
+* Raspian : -
+
+#### BeagleBone
+
+* Debian : -
+* Ångström : Deprecated
+
+#### Redwire IO
+
+*  -
+
+#### OpenMote
+
+*  -
+
+## Older releases
+
 ### 6LBR-1.3.3 Packages
 
 #### RaspberryPi
@@ -12,8 +33,6 @@
 #### Redwire IO
 
 *  [cetic-6lbr_1.3.3-0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/red-io/cetic-6lbr_1.3.2-0_red-io.zip)
-
-## Older releases
 
 ### 6LBR-1.3.2 Packages
 
