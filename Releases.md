@@ -1,27 +1,25 @@
 ### 6LBR-1.4.0 Packages
 
-**the links are temporarily broken, sorry for the inconvenience**
-
 #### RaspberryPi
 
-* Raspian : [cetic-6lbr-1.4.0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.4.0_armhf.deb)
+* Raspian : [[cetic-6lbr-1.4.0_armhf.deb|releases/bb/cetic-6lbr_1.4.0_armhf.deb]]
 
 #### BeagleBone
 
-* Debian : [cetic-6lbr-1.4.0_armhf.deb](https://raw.github.com/wiki/cetic/6lbr/releases/bb/cetic-6lbr_1.4.0_armhf.deb)
+* Debian : [[cetic-6lbr-1.4.0_armhf.deb|releases/bb/cetic-6lbr_1.4.0_armhf.deb]]
 * Ångström : Deprecated
 
 #### Zoul/RE-Mote
 
-*  [cetic-6lbr_1.4.0_zoul.zip](https://raw.github.com/wiki/cetic/6lbr/releases/zoul/cetic-6lbr_1.4.0_zoul.zip)
+*  [[cetic-6lbr_1.4.0_zoul.zip|releases/zoul/cetic-6lbr_1.4.0_zoul.zip]]
 
 #### OpenMote
 
-*  [cetic-6lbr_1.4.0_openmote.zip](https://raw.github.com/wiki/cetic/6lbr/releases/openmote/cetic-6lbr_1.4.0_openmote.zip)
+*  [[cetic-6lbr_1.4.0_openmote.zip|releases/openmote/cetic-6lbr_1.4.0_openmote.zip]]
 
 #### Redwire IO
 
-*  [cetic-6lbr_1.4.0_red-io.zip](https://raw.github.com/wiki/cetic/6lbr/releases/red-io/cetic-6lbr_1.4.0_red-io.zip)
+*  [[cetic-6lbr_1.4.0_red-io.zip|releases/red-io/cetic-6lbr_1.4.0_red-io.zip]]
 
 ## Older releases
 
