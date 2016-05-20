@@ -1,6 +1,6 @@
 ## Modes Overview
 
-6LBR runs in threee categories of modes: bridge, router and transparent bridge. These two categories are declined into the following modes :
+6LBR runs in threee categories of modes: bridge, router and transparent bridge. These three categories are declined into the following modes :
 * Bridge
  * SmartBridge
 * Router
