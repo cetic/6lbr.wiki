@@ -102,5 +102,5 @@ h3. Watchdog
 h3. Other
 
 * *IP_CONFIG_FILE* contains the file in which 6LBR writes the global address of its Ethernet interface, by default it is not activated.
-* *DEV_TAP_MAC* contains the mac address of the TAP interface, by default it is "02:a:b:c:d:e". Set it to '-' to use the generated mac address instead.
+* *DEV_TAP_MAC* contains the mac address of the TAP interface, by default it is 02:a:b:c:d:e. Set it to '-' to use the generated mac address instead.
 * *EXTRA_PARAMS* may be used to transmit extra parameters to 6LBR executable
