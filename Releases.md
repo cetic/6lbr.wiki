@@ -2,7 +2,7 @@
 
 #### RaspberryPi
 
-* Raspian : [[cetic-6lbr-1.4.0_armhf.deb|releases/bb/cetic-6lbr_1.4.0_armhf.deb]]
+* Raspian :Todo
 
 #### BeagleBone
 
