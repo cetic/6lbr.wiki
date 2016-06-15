@@ -54,6 +54,7 @@ h3. Installation
 ```
 make install
 make plugins-install
+update-rc.d 6lbr defaults
 ```
 
 h2. Configuration
