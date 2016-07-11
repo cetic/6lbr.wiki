@@ -5,7 +5,7 @@
 * [Changelog](https://github.com/cetic/6lbr/wiki/Changelog)
 * [[FAQ]]
 * **Installation**:
-    * [[Linux/Raspberry/BeagleBone_PK|Other-Linux-Software-Configuration]]
+    * [[Linux/Raspberry/BeagleBone|Other-Linux-Software-Configuration]]
     * [Zolertia Zoul: ETH-GW/RE-Mote](https://github.com/Zolertia/Resources/wiki/6lbr)
     * [[OpenMote|OpenMote-Installation]]
     * [[TI CC2538DK|CC2538DK-Software-Configuration]]
