@@ -1,6 +1,6 @@
 6LBR uses its own logging system, different than the one used in Contiki. It is inspired by "*log4cxx*":http://logging.apache.org/log4cxx/.
 
-THis logging system can be either be runtime or compile time for more constrained platform.
+This logging system can be either be runtime or compile time for more constrained platform.
 
 h3. LOG6LBR_ Macros
 
@@ -20,7 +20,7 @@ As opposed to the Contiki PRINTF macros, 6LBR's log system is less optimized for
 
 *LOG_LEVEL*: is the level of verbosity. 
 
-The macros are organized in a hiarchical manner, and the LOG_LEVEL value (multiplied by 10) determines upto which level the macros are activated, the least verbose mode being 0:
+The macros are organized in a hierarchical manner, and the LOG_LEVEL value (multiplied by 10) determines up to which level the macros are activated, the least verbose mode being 0:
 
 <pre>
   Log6lbr_Level_FATAL = 0,      // Unrecoverable error detected
@@ -33,8 +33,8 @@ The macros are organized in a hiarchical manner, and the LOG_LEVEL value (multip
   Log6lbr_Level_TRACE = 70      // Debug traces at packet level
 </pre>
 
-The maximum value is 127, which garantees full verbosity even if more levels are added.
-The default value is 30, which is enough information for a production 6LBR. In that mode, most of the useful logging information of the initilization phase is preserved, and the logging goes relatively silent once the system is running and no errors occur.
+The maximum value is 127, which guarantees full verbosity even if more levels are added.
+The default value is 30, which is enough information for a production 6LBR. In that mode, most of the useful logging information of the initialization phase is preserved, and the logging goes relatively silent once the system is running and no errors occur.
 
 <pre>
   Log6lbr_Level_ALL = 127,
@@ -48,13 +48,13 @@ The default value is 30, which is enough information for a production 6LBR. In t
   Log6lbr_Service_ETH_OUT   = 0x00000004,
   Log6lbr_Service_RADIO_IN  = 0x00000008,
   Log6lbr_Service_RADIO_OUT = 0x00000010,
-  Log6lbr_Service_TAP_IN    = 0x00000012,
-  Log6lbr_Service_TAP_OUT   = 0x00000014,
-  Log6lbr_Service_SLIP_IN   = 0x00000018,
-  Log6lbr_Service_SLIP_OUT  = 0x00000020,
-  Log6lbr_Service_PF_IN     = 0x00000022,
-  Log6lbr_Service_PF_OUT    = 0x00000024,
-  Log6lbr_Service_SLIP_DBG  = 0x00000028
+  Log6lbr_Service_TAP_IN    = 0x00000020,
+  Log6lbr_Service_TAP_OUT   = 0x00000040,
+  Log6lbr_Service_SLIP_IN   = 0x00000080,
+  Log6lbr_Service_SLIP_OUT  = 0x00000100,
+  Log6lbr_Service_PF_IN     = 0x00000200,
+  Log6lbr_Service_PF_OUT    = 0x00000400,
+  Log6lbr_Service_SLIP_DBG  = 0x00000800
 </pre>
 
 All the services are logged with 0xFFFFFFFF (-1), which is also the default value:
