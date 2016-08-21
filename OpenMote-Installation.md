@@ -18,6 +18,9 @@ This command extracts the following files:
 * cetic_6lbr_rpl_relay.bin
 * cetic_6lbr_smart_bridge.bin
 
+
+TODO: explain the purpose of each binary
+
 ## Manual build
 
 ### Obtain the source
