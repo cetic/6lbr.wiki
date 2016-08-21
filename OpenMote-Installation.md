@@ -55,3 +55,8 @@ You can use many tools to upload your binary :
 
 By default, OpenMote images have the full webserver enabled, which allow yo to configure the [**run time parameters**](https://github.com/cetic/6lbr/wiki/6LBR-Runtime-Configuration).
 
+
+TODO
+
+Explain how to setup a working 6LBR will be helpful...
+
