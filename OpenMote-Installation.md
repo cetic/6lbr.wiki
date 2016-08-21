@@ -4,7 +4,17 @@ The OpenMote is a CC2538 based platform that, combined with an OpenBase containi
 
 ## Binary packages
 
-ToDo
+wget https://github.com/cetic/6lbr/wiki/releases/openmote/cetic-6lbr_1.4.0_openmote.zip
+unzip cetic-6lbr_1.4.0_openmote.zip
+
+This command extracts the following files:
+
+* cetic_6lbr_6lr.bin
+* cetic_6lbr_full_transparent_bridge.bin
+* cetic_6lbr_ndp_router.bin
+* cetic_6lbr_router.bin
+* cetic_6lbr_rpl_relay.bin
+* cetic_6lbr_smart_bridge.bin
 
 ## Manual build
 
