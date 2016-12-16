@@ -21,6 +21,8 @@ DEV_ETH=eth0
 
 This mode requires more configuration, but you will be able to communicate to the 6LBR form the Linux Host. In this mode, 6LBR will create a virtual Ethernet interface, usually tap0. You need to bridge it to your Ethernet interface in order to provide connectivity. The created Bridge interface will replace your Ethernet interface for all purposes.
 
+**Important note**: Your Ethernet driver must support Promiscuous mode, if not the bridge won't work properly and you will have intermittent connectivity with 6LBR. The Ethernet driver of the Beaglebone **does not** support promiscuous mode !
+
 ![Bridge](https://github.com/cetic/6lbr/wiki/images/connection/bridge.png)
 
 The configuration needed in your /etc/6lbr/6lbr.conf file is (if your Ethernet interface is eth0) :
@@ -62,7 +64,7 @@ CREATE_BRIDGE=1
 
 ## Routing mode
 
-This mode is the most powerful, but also the most complex. Instead of creating a bridge to connect the tap0 interface and the et0 interface, you rely on the Linux Host stack to do routing between the two interfaces, either at IP level using actual routes or Ethernet level using ebtables. This is only useful when you have several interfaces or complex routing.
+This mode is the most powerful, but also the most complex. Instead of creating a bridge to connect the tap0 interface and the et0 interface, you rely on the Linux Host stack to do routing between the two interfaces, either at IP level using actual routes or Ethernet level using ebtables. This is only useful when you have several interfaces or complex routing or simply when your Ethernet driver does not support Promiscuous mode.
 
 ![Routing](https://github.com/cetic/6lbr/wiki/images/connection/routing.png)
 
@@ -74,6 +76,15 @@ BRIDGE=0
 DEV_ETH=eth0
 DEV_TAP=tap0
 ```
+
+IP Forwarding can be enabled by adding the following two lines in **/etc/sysctl.conf** :
+
+```
+net.ipv4.ip_forward = 1
+net.ipv6.conf.all.forwarding=1
+```
+
+To avoid having a needless subnet between the tap0 and eth0 interfaces, it is better to use the SmartBridge mode without prefix autoconfiguration.
 
 ## More information
 
