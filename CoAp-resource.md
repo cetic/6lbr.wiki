@@ -1,0 +1,1 @@
+![](https://www.google.it/search?q=coap+resources+6lbr&safe=active&biw=1366&bih=662&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi-pJ2MsYLRAhXJIsAKHY2fCWYQ_AUICCgD#imgrc=Qmo2YSS3qSX4mM%3A)
