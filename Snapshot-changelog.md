@@ -1,3 +1,24 @@
+## Snapshot 22-12-2016
+
+### Changelog
+
+* Features
+  * DAO-Ack support
+  * NullMAC support for TSCH Slip-Radio
+  * Updated default parameters
+    * WSN prefix and 6LoWPAN context 0 are now fd00::/64
+    * DAO-Ack enabled by default
+    * Prefix autoconfiguration in SmartBridge mode disabled
+  * PAN-ID configuration on native platform
+
+## Release 1.4.1
+
+See https://github.com/cetic/6lbr/wiki/Changelog#141
+
+## Release 1.4.0
+
+See https://github.com/cetic/6lbr/wiki/Changelog#140
+
 ## Snapshot 21-04-2016
 
 ### Changelog
