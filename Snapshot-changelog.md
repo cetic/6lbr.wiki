@@ -1,3 +1,22 @@
+## Snapshot xx-01-2017
+
+### Changelog
+
+* Features
+  * RPL Non-Storing mode
+  * Merge of Contiki [20170120](https://github.com/cetic/6lbr/tree/contiki-base-develop-20170120)
+
+## Snapshot 20-01-2017
+
+### Changelog
+
+* Features
+  * Slip-Radio CRC-8 support
+  * Option to deactivate NUD on WSN subnet
+  * Merge of Contiki [20160630](https://github.com/cetic/6lbr/tree/contiki-base-develop-20160630)
+* Bugfixes
+  * Fix connectivity loss due to conflicting entries in neighbor table
+
 ## Snapshot 22-12-2016
 
 ### Changelog
