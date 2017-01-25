@@ -59,6 +59,7 @@
     * [COAP Server](https://github.com/cetic/6lbr/wiki/Example-4:-Coap-Server)
     * [DTLS-COAP Server](https://github.com/cetic/6lbr/wiki/Example-:-Dtls-Coap-Server)
 * **[Tutorials](https://github.com/cetic/6lbr/wiki/Tutorials)**
+* **[Publications](https://github.com/cetic/6lbr/wiki/Publications)**
 * **Internal and old**
     * [Angstrom installation](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
     * [Packet filter](https://github.com/cetic/6lbr/wiki/Packet-Filter)
