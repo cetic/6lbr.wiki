@@ -4,7 +4,11 @@
 
 * Features
   * RPL Non-Storing mode
+  * CC26xx/CC13xx Launchpad support (thanks to Márcio Miguel)
   * Merge of Contiki [20170120](https://github.com/cetic/6lbr/tree/contiki-base-develop-20170120)
+* Bugfixes
+  * Fix node-info export configuration
+  * Improve Cooja support
 
 ## Snapshot 20-01-2017
 
