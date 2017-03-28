@@ -4,7 +4,7 @@
 
 In examples/6lbr-demo :
 
-  make TARGET=wismote WITH_TINYDTLS=1 WITH_DTLSECHO=1
+  make TARGET=wismote WITH_TINYDTLS=1 WITH_DTLS_ECHO=1
 
 Upload the firmware to the node :
 
@@ -24,7 +24,7 @@ Once done, you could for example use TinyDTLS client example to test the echo se
 Once build, check in 6LBR webserver that the node is connected (it should appear in the sensors page).
 You can now use the test client : 
 
-    ./tests/dtls-client <node address>
+    ./tests/dtls-client <node address> 20220
 
 Each line typed in the terminal will be send to the node and echoed back to the client.
 
