@@ -1,26 +1,36 @@
-6LBR CoAP library has introduced a generic transport layer in er-coap, allowing to use other transport protocols than UDP. In this example we will show how to replace it with DTLS and communicate from a PC to a node using CoAP over DTLS.
+6LBR CoAP library has introduced a generic transport layer in "er-coap", allowing to use other transport protocols than UDP. In this example we will demonstrate how to use DTLS and communicate from a computer to an embedded node using CoAP over DTLS.
 
-h3. How to build the node
+h3. Compilation of the node firmware
 
-TinyDTLS must be manually configured before use. To do so, navigate to apps/tinydtls and run reconf.sh to create the necessary configuration files.
-The script requires the autoconf package to be installed in your system.
+h4. Configure TinyDTLS
 
-In examples/6lbr-demo :
+TinyDTLS must be manually configured before compilation. To do so navigate to 'apps/tinydtls' and run reconf.sh to create the necessary configuration files. (Note: The script requires the autoconf package to be installed on your system!)
+<pre><code>cd apps/tinydtls
+sh reconf.sh</code></pre>
+If the directory is empty you first need to checkout the submodules:
+<pre>git submodule update --init --recursive</pre>
 
-<pre>make TARGET=wismote WITH_TINYDTLS=1 WITH_COAPSERVER=1 WITH_DTLS_COAP=1</pre>
+h4. Build firmware
 
-Argument WITH_DTLS_COAP=1 must be used in conjunction with WITH_TINYDTLS=1 for TinyDTLS to build.
-This allows diferent DTLS implementations to be developed and dynamically included in the future.
+The argument WITH_DTLS_COAP=1 *must* be used in conjunction with WITH_TINYDTLS=1 for TinyDTLS to build.
+This allows different DTLS implementations to be developed and dynamically included in the future. Replace *TARGET* with your target device.
+<pre><code>cd examples/6lbr-demo
+make TARGET=wismote WITH_TINYDTLS=1 WITH_COAPSERVER=1 WITH_DTLS_COAP=1</code></pre>
 
-Upload the firmware to the node :
+h4. Upload firmware
 
-<pre>Set the node in bootloader mode 
+The last step is to upload the firmware to the target device, i.e. if you use a MSP430:
+<pre><code>Set the node in bootloader mode 
 msp430-bsl5-uart -p /dev/ttyUSB0 --parity-none --erase=0x8000-0x3FFFF 6lbr-demo.wismote
-Reset the node</pre>
+Reset the node</code></pre>
 
-h3. How to build the test client
+h3. Getting the Java client
 
-Once done, you could for example use Californium-0.13.7 cf-client example to test the CoAP server. Download Californium, extract it and go in run directory. There create Californium.properties to set up the identity hint to use :
+To access the CoAP server the client needs to be enabled to use DTLS. Not many CoAP client implementations are DTLS enabled. In this example the Californium CoAP client programmed in Java will be used.
+
+h4. Old Californium client
+
+You could for example use Californium-0.13.7 cf-client example to test the CoAP server. Download Californium, extract it and go in run directory. There create Californium.properties to set up the identity hint to use :
 
 <pre>PSK_Identity=Client_identity</pre>
 
@@ -28,19 +38,40 @@ If you have modified the pre-shared key or using a later version of Californium/
 
 <pre>sharedKeys.put("Client_identity", new byte[] { 0x73, 0x65, 0x63, 0x72, 0x65, 0x74, 0x50, 0x53, 0x4b });</pre>
 
+h4. New Californium client
 
+Check out the current version from git and build the .jar file. To do this make sure your host has *maven* installed.
+<pre><code>git clone https://github.com/eclipse/californium.tools
+cd californium.tools
+mvn clean install</code></pre>
 
-h3. How to tests
+This will place all *.jar*-files in the *run* directory.
 
-Once build, check in 6LBR webserver that the node is connected (it should appear in the sensors page).
-You can now use the test client : 
+You can also just build the example client from the project and copy it to the *run* directory by doing:
+<pre><code>cd cf-client
+mvn clean install
+cp target/cf-client-<version>.jar ../run</code></pre>
 
-<pre>cd Californium/run
-java -jar cf-client-<version>.jar DISCOVER coaps://[<node address>]/</pre>
+h3. Client commands
 
-It will connect to the node server and displays the /.well-known/core resource.
+*Note:* Check the port (5683/5684) the CoAP server is listening on first by checking the UART command line. It it should be added the command line.
 
-You can get a resource directly :
+*Note:* Depending on your configuration you need to add the *-psk* argument to the command line. This will force you to enter the client identity ("Client_identity") and pre-shared key ("secretPSK").
 
-<pre>cd Californium/run
-java -jar cf-client-<version>.jar GET coaps://[<node address>]/dev/mdl/sw</pre>
+h4. CoAP DISCOVER
+
+To connect to the node server and display the /.well-known/core resource, use:
+<pre><code>cd Californium/run
+java -jar cf-client-<version>.jar DISCOVER coaps://[<node address>]:<port>/</code></pre>
+
+h4. CoAP GET
+
+To connect to the node server and display a single resource, use:
+<pre><code>cd Californium/run
+java -jar cf-client-<version>.jar GET coaps://[<node address>]:<port>/dev/runtime</code></pre>
+
+h4. CoAP PUT
+
+To connect to the node server and change a single resource, use:
+<pre><code>cd Californium/run
+java -jar cf-client-<version>.jar PUT coaps://[<node address>]:<port>/dev/runtime <VALUE></code></pre>
