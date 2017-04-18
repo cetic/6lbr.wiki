@@ -46,7 +46,7 @@ If needed, you can also install logrotate to manage 6LBR log files, or disable 6
 
 ## 6LBR Configuration
 
-A proper /etc/6lbr/6lbr.conf file must be created in order to start up 6LBR. You can use :etc/6blr/6lbr.conf.openwrt as basis and update parameters related to your platform.
+A proper /etc/6lbr/6lbr.conf file must be created in order to start up 6LBR. You can use /etc/6blr/6lbr.conf.openwrt as basis and update parameters related to your platform.
 
 Once started, you can open the LuCI interface and create a new virtual interface mapped to tap0 and make it join the bridge.
 
