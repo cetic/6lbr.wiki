@@ -3,11 +3,11 @@ The parameters are stored in this file using the well-known .INI syntax.
 
 ## Sections
 
-### global
+### \[global]
 
 This section is currently not used
 
-### native
+### \[native]
 
 * **select.timeout=\<msec>** : Timeout of the select() call in the main loop, it can be increased to reduce to CPU usage of 6LBR (at the expense of the reactiveness)
 * **slip.xxx=...** : Slip parameters of the default slip-radio configured in 6lbr.conf. The following parameters are supported; see the slip section below for the description of the parameters. (Note that 'slip.' must be prepended to the parameters in this section).
@@ -22,7 +22,7 @@ This section is currently not used
   * null_mac
   * ip
 
-### slip
+### \[slip]
 
 * **device=\<path>** : Path to the serial device used to communicate with the slip-radio. The default value is empty.
 * **baudrate=\<number>** : Baudrate to use to communicate with the slip-radio. The default value is 115200.
@@ -42,7 +42,7 @@ This section is currently not used
 * **null_mac=\<bool>** : Flag to indicate if the slip-radio firmware support the configuration of a null mac address. The default value is 1.
 * **ip=\<bool>** : Flag to select if the slip-radio expect 802.15.4 packets or IPv6 packets. Default value is 0. The corresponding configuration must be properly set in the slip-radio or the packet will be dropped.
 
-### network.route
+### \[network.route]
 
 * **dest=\<ipv6 address>** : IP address of the target host of the route.
 * **via=\<ipv6 address>** : IP address of the next hop to use to reach the target.
