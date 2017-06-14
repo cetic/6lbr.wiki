@@ -26,6 +26,7 @@
     * [Multiple 6LBR](https://github.com/cetic/6lbr/wiki/Multiple-6LBR)
 * **Documentation**
     * [[6lbr.conf|6LBR-Configuration-file]]
+    * [[nvm.conf|Native-Configuration-file]]
     * [[LAN]]
     * [[WSN]]
     * [[Webserver]]
