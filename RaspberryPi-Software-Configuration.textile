@@ -36,9 +36,10 @@ Also, in /etc/dhcpcd/conf, the following line must be added :
 denyinterfaces eth0 tap0
 </pre>
 
-h3. Specific configuration for the UART based radio
+h3. Specific configuration for the UART-based radio
 
 UART radio conflicts with the kernel serial console and the serial login. In order to work properly, they must be disabled.
+Some USB based radio are emulating a UART, this is the case if the system creates a /dev/ttyAMA* device for the radio.
 
 *Automatic method:*
 Use *raspi-config* to disable serial console, (but keep uart interface active) in the Interfaces menu.
