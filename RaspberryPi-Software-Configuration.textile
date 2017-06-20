@@ -47,6 +47,9 @@ Use *raspi-config* to disable serial console, (but keep uart interface active) i
 
 Remove the following parameters from */boot/cmdline.txt*
 <pre>console=serial0,115200</pre>
-Disable the serial console daemon :
+For Raspian Jessie, disable the serial console daemon :
 <pre>systemctl disable serial-getty@ttyAMA0.service</pre>
+For Raspian Wheezy, remove or comment the following line from */etc/inittab* :
+<pre>... respawn:/sbin/getty -L ttyAMA0 115200 vt100</pre>
+
 And reboot your RPi afterwards.
