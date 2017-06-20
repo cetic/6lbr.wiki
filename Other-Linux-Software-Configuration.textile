@@ -4,9 +4,9 @@ This page describes the generic Linux installation, see the [[RaspberryPi|Raspbe
 
 h2. Dependencies
 
-libncurses is required for building Contiki and bridge-utils for the tap-bridging mode. For example for Debian, you can install it using the following command :
+The external package bridge-utils is required for the tap-bridging mode. For example for Debian, you can install it using the following command :
 ```
-apt-get install libncurses5-dev bridge-utils
+apt-get install bridge-utils
 ```
 
 On MacOS-X, bridging is only supported from Lion onwards.
@@ -27,6 +27,13 @@ h3. installation
 h2. Installation from sources
 
 If you prefer to follow the latest updates rather then use the packages, you can build 6lbr from the sources. The **master** branch will always contain the latest tag and is a stable branch. The **develop** is the unstable work-in-progess, use at your own risk. Periodically, more stable snapshots are created for the develop version.
+
+h3. Dependencies
+
+Git and libncurses are required for fetching and building the sources. For example for Debian, you can install them using the following command :
+```
+apt-get install git build-essential libncurses5-dev
+```
 
 h3. Download
 
