@@ -6,18 +6,47 @@ h3. Installation and configuration
 
 See the [[Linux installation|Other-Linux-Software-Configuration]] page.
 
-h3. Specific Configuration for USB Slip-Radio motes
+h3. Interface configuration (Raspian Jessie)
 
-Due to a limitation in the kernel serial driver on some Raspian distributions, you need to modify the system configuration. In the boot partition, open the */boot/cmdline.txt* file and add the following configuration parameter :
-<pre>dwc_otg.speed=1</pre> This  enables the support for the high baudrate usb-serial SLIP connector with the slip-radio mote. This is needed for CC2531 dongle, Telos slip-radio, ...
+Since Rapsian Jessie, the Raspberry Pi uses dhcpcd to configure its interfaces, which conflicts with 6LBR. In order to have a correct configuration, you can either disable dhcpcd and enable vanilla Debian networking or update the configuration as follow :
+
+In /etc/network/interfaces,the line :
+
+<pre>
+iface eth0 inet manual
+</pre>
+
+Must be replaced by :
+
+<pre>
+iface eth0 inet static
+    address 0.0.0.0
+
+auto br0
+iface br0 inet manual
+    bridge_ports eth0
+    bridge_stp off
+    up echo 0 > /sys/devices/virtual/net/br0/bridge/multicast_snooping
+    post-up ip link set br0 address `ip link show eth0 | grep ether | awk '{print $2}'`
+</pre>
+
+Also, in /etc/dhcpcd/conf, the following line must be added :
+
+<pre>
+denyinterfaces eth0 tap0
+</pre>
 
 h3. Specific configuration for the UART based radio
 
-UART radio, like Nooliberry, conflicts with the kernel serial console. In order to remove the conflict, the following actions must be taken :
+UART radio conflicts with the kernel serial console and the serial login. In order to work properly, they must be disabled.
 
-* remove the following parameters from */boot/cmdline.txt*
-<pre>console=ttyAMA0,115200 kgdboc=ttyAMA0,115200</pre>
-* Also, in */etc/inittab* the following line at the bottom of the file should be commented out:
-<pre>#Spawn a getty on Raspberry Pi serial line
-#T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100</pre>
+*Automatic method:*
+Use *raspi-config* to disable serial console, (but keep uart interface active) in the Interfaces menu.
 
+*Manual method:*
+
+Remove the following parameters from */boot/cmdline.txt*
+<pre>console=serial0,115200</pre>
+Disable the serial console daemon :
+<pre>systemctl disable serial-getty@ttyAMA0.service</pre>
+And reboot your RPi afterwards.
