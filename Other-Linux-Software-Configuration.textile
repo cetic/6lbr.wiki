@@ -41,16 +41,16 @@ h3. Download
 ```
 git clone https://github.com/cetic/6lbr
 cd 6lbr
+git checkout develop-xxxxx #optional, if you plan to use a develop snapshot</pre>
 git submodule update --init --recursive
 cd examples/6lbr
-git checkout develop-xxxxx #optional, if you plan to use a develop snapshot</pre>
 ```
 
 h3. build
 
 # In 6lbr source directory, do the following commands :
 ```
-make all #all_native for version < 1.4
+make all
 make plugins
 make tools
 ```
