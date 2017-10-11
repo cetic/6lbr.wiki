@@ -1,17 +1,27 @@
 6LBR is a deployment-ready platform for interconnecting IP and 6LoWPAN networks. It assumes an Ethernet interface on the IP side and an 802.15.4 interface on the 6LoWPAN side.
 
-### IP / 6LoWPAN Interconnection
+### WSN Management
 
-* Synchronizes 6LoWPAN WSNs with IP network
-* RPL (storing mode) and pure 6LoWPAN
+* [RPL](https://tools.ietf.org/html/rfc6550) storing mode and non storing mode
+* [6LoWPAN](https://tools.ietf.org/html/rfc4944)
 * Variety of [network architectures](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
     * **Router**: Real routing between IP and 6LoWPAN, treated as independent networks.
     * **SmartBridge**: Bridged deployment between the 802.15.4 and Ethernet interfaces.
     * **TransparentBridge**: 802.15.4 interface fully-bridged with the Ethernet interface
     * ...
-* Redundant and distributed 6LBR with synchronisation
 * Network autoconfiguration
-* NAT64 to provides bidirectional IPv4 connectivity
+* [Stateful NAT64](https://tools.ietf.org/html/rfc6146) to provides bidirectional IPv4 connectivity
+* DNS Proxy
+* Multicast communication
+
+### Radio
+
+* MAC layers supported :
+    * CSMA
+    * ContikiMAC
+    * TSCH
+* Local or remote slip-radio
+* Multi-radio support
 
 ### Configuration
 
@@ -36,6 +46,7 @@
 ### Security
 
 * Optional 802.15.4 Security Layer
+* Node filtering
 * Webserver configuration and deactivation
 * DTLS examples
 
