@@ -1,5 +1,14 @@
 For the snapshot release, see the [[Snapshot changelog]] page
 
+### 1.5.0
+
+* Features
+  * Multicast routing
+  * RPL Non-Storing mode
+  * DAO-Ack support
+  * AdaptiveSec integration
+  * TSCH SLIP-Radio support
+
 ### 1.4.2
 
 * Features
