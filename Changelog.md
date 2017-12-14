@@ -8,6 +8,7 @@ For the snapshot release, see the [[Snapshot changelog]] page
   * DAO-Ack support
   * AdaptiveSec integration
   * TSCH SLIP-Radio support
+  * Rebased on latest Contiki ([11-Oct-2017](https://github.com/cetic/6lbr/tree/contiki-6lbr-1.5.0))
 
 ### 1.4.2
 
