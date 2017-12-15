@@ -1,7 +1,7 @@
 * [Home](https://github.com/cetic/6lbr/wiki)
 * [[Features|6LBR-in-a-Nutshell]]
 * [[Supported Hardware]]
-* [[Download]|Releases]]
+* [[Download|Releases]]
 * [[Changelog]]
 * [[FAQ]]
 * **Installation**:
