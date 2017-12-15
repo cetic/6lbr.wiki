@@ -22,5 +22,6 @@ The Contiki-NG tree must contains the modifications needed for 6LBR as provided 
 * CoAP Server is disabled
 * Multi-MAC is disabled
 * mDNS is disabled
+* Static routes are disabled
 * CC2538 and CC26xx/CC13xx are building but not tested
 * Econotag platforms are deprecated and not building
