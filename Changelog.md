@@ -9,6 +9,11 @@ For the snapshot release, see the [[Snapshot changelog]] page
   * AdaptiveSec integration
   * TSCH SLIP-Radio support
   * Rebased on latest Contiki ([11-Oct-2017](https://github.com/cetic/6lbr/tree/contiki-6lbr-1.5.0))
+* Default configuration changes
+  * Default WSN prefix is now fd00::/64
+  * Default 6LoWPAN Context 0 is now fd00::/64
+  * SmartBridge mode use static configuration instead of configuration by RA
+  * Startup script does not create bridge by default
 
 ### 1.4.2
 
