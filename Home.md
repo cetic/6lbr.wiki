@@ -16,20 +16,14 @@ CETIC 6LBR is an 6LoWPAN/RPL Border Router solution. 6LBR can work as stand-alon
 
 [**Contiki-NG branch**](https://github.com/cetic/6lbr/tree/contiki-ng) : Stable (December 2017) (See **[[Contiki-NG]]** page for build info)
 
-[**1.4.x Maintenance branch**](https://github.com/cetic/6lbr/tree/dev-1.4.x) : N/A
-
-[**1.5.x Develop branch**](https://github.com/cetic/6lbr/tree/develop) : N/A
-
-[**Contiki merge branch**](https://github.com/cetic/6lbr/tree/contiki-merge) : N/A
-
 [**6LoWPAN-ND branch**](https://github.com/cetic/6lbr/tree/dev-6lowpan-nd) : Simple network OK (14/04/2015)
 
 ## Getting started with 6LBR
 
 These examples will guide you through your first steps with 6LBR. They require one of the supported border router platforms, and assume that you have already gone through the **installation guide**.
 
-* [**First Steps: Hello 6LBR!**](wiki/Example-1:-Hello-6LBR)
-* [**6LBR & Simulated WSN**](wiki/COOJA-Interface)
+* [**First Steps: Hello 6LBR!**](wiki/Example-1:-Hello-6LBR) : Simple setup using RPi and Sky motes
+* [**6LBR Demos**](https://github.com/cetic/6lbr/blob/develop/examples/6lbr/demo/README.md) : Demos using 6LBR and Cooja
 
 ## Contact
 
