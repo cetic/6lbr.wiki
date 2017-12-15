@@ -1,8 +1,8 @@
 * [Home](https://github.com/cetic/6lbr/wiki)
-* [Features](https://github.com/cetic/6lbr/wiki/6LBR-in-a-Nutshell)
-* [Supported Hardware](https://github.com/cetic/6lbr/wiki/Supported-Hardware)
-* [Download](https://github.com/cetic/6lbr/wiki/Releases)
-* [Changelog](https://github.com/cetic/6lbr/wiki/Changelog)
+* [[Features|6LBR-in-a-Nutshell]]
+* [[Supported Hardware]]
+* [[Download]|Releases]]
+* [[Changelog]]
 * [[FAQ]]
 * **Installation**:
     * [[Linux/Raspberry/BeagleBone|Other-Linux-Software-Configuration]]
@@ -13,17 +13,17 @@
     * [[Redwire Econotag|Econotag-Configuration]]
     * [[OpenWRT|OpenWRT-Installation]]
 * **Configuration**
-    * [Modes of Operation](https://github.com/cetic/6lbr/wiki/6LBR-Modes)
-    * [6lbr.conf](https://github.com/cetic/6lbr/wiki/6LBR-Configuration-file)
-    * [Slip-radio](https://github.com/cetic/6lbr/wiki/6LBR-Slip-Radio)
-    * [Runtime configuration](https://github.com/cetic/6lbr/wiki/6LBR-Runtime-Configuration)
-    * [Interface configuration](https://github.com/cetic/6lbr/wiki/6LBR-Interface-Configuration)
+    * [[Modes of Operation|6LBR-Modes]]
+    * [[6lbr.conf|6LBR-Configuration-file]]
+    * [[Slip-radio|6LBR-Slip-Radio]]
+    * [[Runtime configuration|6LBR-Runtime-Configuration]]
+    * [[Interface configuration|6LBR-Interface-Configuration]]
     * [[Node config|6LBR-Node-Config-File]]
 * **Deployment**
-    * [Connecting to 6LBR](https://github.com/cetic/6lbr/wiki/6LBR-Connection)
-    * [Connecting 6LBR to the Internet](https://github.com/cetic/6lbr/wiki/6LBR-Connection-to-the-Internet)
-    * [6LBR-Demo nodes](https://github.com/cetic/6lbr/wiki/6LBR-Node)
-    * [Multiple 6LBR](https://github.com/cetic/6lbr/wiki/Multiple-6LBR)
+    * [[Connecting to 6LBR|6LBR-Connection]]
+    * [[Connecting 6LBR to the Internet|6LBR-Connection-to-the-Internet]]
+    * [[6LBR-Demo nodes|6LBR-Node]]
+    * [[Multiple 6LBR]]
 * **Documentation**
     * [[6lbr.conf|6LBR-Configuration-file]]
     * [[nvm.conf|Native-Configuration-file]]
@@ -46,22 +46,20 @@
     * [[Custom build]]
     * [[Packaging]]
 * **Tools**
-    * [Test Framework](https://github.com/cetic/6lbr/wiki/6LBR-Test-Environment)
-    * [NVM Tool](https://github.com/cetic/6lbr/wiki/Nvm-Tool)
-    * [NVM proxy](https://github.com/cetic/6lbr/wiki/Nvm-Proxy)
+    * [[Test Framework|6LBR-Test-Environment]]
+    * [[NVM Tool]]
+    * [[NVM proxy]]
     * [Foren6](http://cetic.github.io/foren6/)
 * **Examples**
-    * [Hello 6LBR!](https://github.com/cetic/6lbr/wiki/Example-1:-Hello-6LBR)
-    * [Prefix Propagation](https://github.com/cetic/6lbr/wiki/Example-2:-Prefix-Propagation)
-    * [6LBR & Simulated WSN](https://github.com/cetic/6lbr/wiki/COOJA-Interface)
-    * [Multi BR](https://github.com/cetic/6lbr/wiki/Example-3:-Multi-BR)
-    * [Simple UDP CLient](https://github.com/cetic/6lbr/wiki/Example-:-Udp-client)
-    * [DTLS Echo](https://github.com/cetic/6lbr/wiki/Example-:-Dtls-Echo)
-    * [COAP Server](https://github.com/cetic/6lbr/wiki/Example-4:-Coap-Server)
-    * [DTLS-COAP Server](https://github.com/cetic/6lbr/wiki/Example-:-Dtls-Coap-Server)
-* **[Tutorials](https://github.com/cetic/6lbr/wiki/Tutorials)**
-* **[Publications](https://github.com/cetic/6lbr/wiki/Publications)**
-* **[Acknowledgements](https://github.com/cetic/6lbr/wiki/Acknowledgements)**
+    * [[Hello 6LBR!|Example-1:-Hello-6LBR]]
+    * [[Multi BR|Example-3:-Multi-BR]]
+    * [[Simple UDP CLient|Example-:-Udp-client]]
+    * [[DTLS Echo|Example-:-Dtls-Echo]]
+    * [[COAP Server|Example-4:-Coap-Server]]
+    * [[DTLS-COAP Server|Example-:-Dtls-Coap-Server]]
+* **[[Tutorials]]**
+* **[[Publications]]**
+* **[[Acknowledgements]]**
 * **Internal and old**
     * [Angstrom installation](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
     * [Packet filter](https://github.com/cetic/6lbr/wiki/Packet-Filter)
@@ -69,6 +67,7 @@
     * [Prefix Management](https://github.com/cetic/6lbr/wiki/Prefix-Management)
     * [COAP resources](https://github.com/cetic/6lbr/wiki/Coap-Resources)
     * [Logging system](https://github.com/cetic/6lbr/wiki/Log-system)
+    * [6LBR & Simulated WSN](https://github.com/cetic/6lbr/wiki/COOJA-Interface)
     * [SotA Review](https://github.com/cetic/6lbr/wiki/Comparison-to-existing-solutions)
     * [Future Work](https://github.com/cetic/6lbr/wiki/Future-work)
     * [Delta with Contiki](https://github.com/cetic/6lbr/wiki/Contiki-delta)
