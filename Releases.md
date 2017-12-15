@@ -1,25 +1,32 @@
-### 6LBR-1.4.0 Packages
+### 6LBR 1.5.0
 
-#### RaspberryPi
+* Source : [6lbr-1.5.0.zip](https://github.com/cetic/6lbr/archive/6lbr-1.5.0.zip) ([[Changelog|Changelog#150]])
+* RaspberryPi (Raspian) : Todo
+* BeagleBone (Debian) : Todo
+* Zolertia : Todo
+* OpenMote : Todo
 
-* Raspian :Todo
+### 6LBR 1.4.2
 
-#### BeagleBone
+* Source : [6lbr-1.4.2.zip](https://github.com/cetic/6lbr/archive/6lbr-1.4.2.zip) ([[Changelog|Changelog#142]])
+* RaspberryPi (Raspian) : Todo
+* BeagleBone (Debian) : Todo
+* Zolertia : Todo
+* OpenMote : Todo
 
-* Debian : [[cetic-6lbr-1.4.0_armhf.deb|releases/bb/cetic-6lbr_1.4.0_armhf.deb]]
-* Ångström : Deprecated
+### 6LBR 1.4.1
 
-#### Zoul/RE-Mote
+* Source : [6lbr-1.4.1.zip](https://github.com/cetic/6lbr/archive/6lbr-1.4.1.zip) ([[Changelog|Changelog#141]])
 
-*  [[cetic-6lbr_1.4.0_zoul.zip|releases/zoul/cetic-6lbr_1.4.0_zoul.zip]]
+### 6LBR-1.4.0
 
-#### OpenMote
-
-*  [[cetic-6lbr_1.4.0_openmote.zip|releases/openmote/cetic-6lbr_1.4.0_openmote.zip]]
-
-#### Redwire IO
-
-*  [[cetic-6lbr_1.4.0_red-io.zip|releases/red-io/cetic-6lbr_1.4.0_red-io.zip]]
+* Source : [6lbr-1.4.0.zip](https://github.com/cetic/6lbr/archive/6lbr-1.4.0.zip) ([[Changelog|Changelog#140]])
+* RaspberryPi (Raspian) : -
+* BeagleBone (Debian) : [[cetic-6lbr-1.4.0_armhf.deb|releases/bb/cetic-6lbr_1.4.0_armhf.deb]]
+* BeagleBone (Ångström) : Deprecated
+* Zolertia : [[cetic-6lbr_1.4.0_zoul.zip|releases/zoul/cetic-6lbr_1.4.0_zoul.zip]]
+* OpenMote : [[cetic-6lbr_1.4.0_openmote.zip|releases/openmote/cetic-6lbr_1.4.0_openmote.zip]]
+* Redwire IO : [[cetic-6lbr_1.4.0_red-io.zip|releases/red-io/cetic-6lbr_1.4.0_red-io.zip]]
 
 ## Older releases
 
