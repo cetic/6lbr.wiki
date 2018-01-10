@@ -33,3 +33,4 @@ Note: This page is being rewritten
 ### 6LBR is not started after reboot
 ### The log contains endless "Waiting for /dev/xxx"
 ### The log contains endless "Fetching MAC address"
+check module communication issuse with rf module,like baudrate and port etc.
