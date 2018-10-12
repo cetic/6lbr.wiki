@@ -14,7 +14,7 @@ CETIC 6LBR is an 6LoWPAN/RPL Border Router solution. 6LBR can work as stand-alon
 
 ### Development releases :
 
-[**Contiki-NG branch**](https://github.com/cetic/6lbr/tree/contiki-ng) : Stable (December 2017) (See **[[Contiki-NG]]** page for build info)
+[**Develop/ Contiki-NG branch**](https://github.com/cetic/6lbr/tree/develop) : Stable (Octobre 2018) (See **[[Contiki-NG]]** page for Contiki-NG build info)
 
 [**6LoWPAN-ND branch**](https://github.com/cetic/6lbr/tree/dev-6lowpan-nd) : Simple network OK (14/04/2015)
 
