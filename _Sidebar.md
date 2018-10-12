@@ -9,8 +9,6 @@
     * [Zolertia Zoul: ETH-GW/RE-Mote](https://github.com/Zolertia/Resources/wiki/6lbr)
     * [[OpenMote|OpenMote-Installation]]
     * [[TI CC2538DK|CC2538DK-Software-Configuration]]
-    * [[Redwire IO|Redwire-IO-Configuration]]
-    * [[Redwire Econotag|Econotag-Configuration]]
     * [[OpenWRT|OpenWRT-Installation]]
 * **Configuration**
     * [[Modes of Operation|6LBR-Modes]]
@@ -62,6 +60,8 @@
 * **[[Acknowledgements]]**
 * **Internal and old**
     * [Angstrom installation](https://github.com/cetic/6lbr/wiki/BeagleBone-Software-Configuration)
+    * [[Redwire IO|Redwire-IO-Configuration]]
+    * [[Redwire Econotag|Econotag-Configuration]]
     * [Packet filter](https://github.com/cetic/6lbr/wiki/Packet-Filter)
     * [ND Proxy](https://github.com/cetic/6lbr/wiki/Nd-Proxy)
     * [Prefix Management](https://github.com/cetic/6lbr/wiki/Prefix-Management)
