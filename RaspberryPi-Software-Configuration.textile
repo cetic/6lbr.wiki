@@ -30,7 +30,7 @@ iface br0 inet manual
     post-up ip link set br0 address `ip link show eth0 | grep ether | awk '{print $2}'`
 </pre>
 
-Also, in /etc/dhcpcd/conf, the following line must be added :
+Also, in /etc/dhcpcd.conf, the following line must be added :
 
 <pre>
 denyinterfaces eth0 tap0
