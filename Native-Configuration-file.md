@@ -49,8 +49,8 @@ This section is currently not used
 
 ### \[node-info.export]
 
-* **enable=\<0 | 1>** : Enable or disable the functionality at BR startup
-* **global=\<0 | 1>** : Dump date in one global file or a file per node
-* **filename=\<name>** : Name of the dump file if global file is used
-* **path=\<dir path>** : Path of the dump subdirectory if a file per node used
+* **enable=\<bool>** : Enable or disable the functionality at BR startup
+* **global=\<bool>** : Dump date in one global file or a file per node
+* **filename=\<string>** : Name of the dump file if global file is used
+* **path=\<path>** : Path of the dump subdirectory if a file per node used
 * **interval=\<sec>** : Interval between dumps in seconds
